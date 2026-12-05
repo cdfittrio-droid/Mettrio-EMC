@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta httpEquiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+    <title>Mettrio ECT/ALS</title>
+    <meta name="description" content="Offline ECT &amp; ALS paramedic field reference — drug formulary, protocols, calculators, paediatrics and Ask Mettrio." />
+    <link rel="manifest" href="manifest.json" />
+    <meta name="theme-color" content="#C00000" />
+    <!-- iOS "Add to Home Screen" support (iOS ignores manifest.json for this) -->
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Mettrio" />
+    <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+    <!-- The `react-native-web` recommended style reset: https://necolas.github.io/react-native-web/docs/setup/#root-element -->
+    <style id="expo-reset">
+      /* These styles make the body full-height */
+      html,
+      body {
+        height: 100%;
+      }
+      /* These styles disable body scrolling if you are using <ScrollView> */
+      body {
+        overflow: hidden;
+      }
+      /* These styles make the root element full-height */
+      #root {
+        display: flex;
+        height: 100%;
+        flex: 1;
+      }
+    </style>
+    <!--
+      Mettrio laptop/desktop layout: the app's screens are built mobile-first
+      (single narrow column, bottom tab bar). On a wide browser window that
+      column stretched edge-to-edge and looked broken, so on wider viewports
+      we cap it to a comfortable reading width and centre it, like a reading
+      pane — the phone/tablet experience (full-bleed) is untouched below the
+      breakpoint.
+    -->
+    <style id="mettrio-responsive">
+      @media (min-width: 820px) {
+        html,
+        body {
+          background: #2b2b2b;
+        }
+        #root {
+          max-width: 920px;
+          margin: 0 auto;
+          height: 100vh;
+          box-shadow: 0 0 40px rgba(0, 0, 0, 0.35);
+        }
+      }
+    </style>
+  <link rel="icon" href="/Mettrio-EMC/favicon.ico"/></head>
+
+  <body>
+    <!-- Use static rendering with Expo Router to support running without JavaScript. -->
+    <noscript> You need to enable JavaScript to run this app. </noscript>
+    <!-- The root element for your Expo app. -->
+    <div id="root"></div>
+  <script src="/Mettrio-EMC/_expo/static/js/web/index-3c695f64f5abeb6cbe2c67694eb96efc.js" defer></script>
+</body>
+</html>
