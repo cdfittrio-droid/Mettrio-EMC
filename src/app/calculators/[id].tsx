@@ -14,6 +14,7 @@ import {
   GCS_MOTOR,
   BROSELOW_ZONES,
 } from '@/data/calculators';
+import { calculateWaffelsMD } from '@/data/waffles-md';
 
 function NumInput({ label, value, onChange, colors }: { label: string; value: string; onChange: (v: string) => void; colors: any }) {
   return (
@@ -52,6 +53,9 @@ export default function CalculatorDetailScreen() {
   const [eye, setEye] = useState(4);
   const [verbal, setVerbal] = useState(5);
   const [motor, setMotor] = useState(6);
+  const [ageYears, setAgeYears] = useState('');
+  const [ageMonthsExtra, setAgeMonthsExtra] = useState('');
+  const [knownWeight, setKnownWeight] = useState('');
 
   const n = (s: string) => parseFloat(s) || 0;
 
@@ -180,6 +184,94 @@ export default function CalculatorDetailScreen() {
         </View>
       </>
     );
+  } else if (id === 'waffles-md') {
+    const ageMonths = n(ageYears) * 12 + n(ageMonthsExtra);
+    const valid = ageMonths > 0;
+    const r = valid ? calculateWaffelsMD(ageMonths, n(knownWeight) || undefined) : null;
+
+    const Row = ({ letter, label, children }: { letter: string; label: string; children: React.ReactNode }) => (
+      <View style={[styles.waffelRow, { borderColor: colors.border }]}>
+        <View style={[styles.waffelLetter, { backgroundColor: colors.accent }]}>
+          <Text style={styles.waffelLetterText}>{letter}</Text>
+        </View>
+        <View style={{ flex: 1 }}>
+          <Text style={{ color: colors.text, fontWeight: '700', fontSize: 14, marginBottom: 2 }}>{label}</Text>
+          {children}
+        </View>
+      </View>
+    );
+    const Val = ({ children }: { children: React.ReactNode }) => (
+      <Text style={{ color: colors.text, fontSize: 15, fontWeight: '800' }}>{children}</Text>
+    );
+    const Note = ({ children }: { children: React.ReactNode }) => (
+      <Text style={{ color: colors.textMuted, fontSize: 11, marginTop: 2 }}>{children}</Text>
+    );
+
+    body = (
+      <>
+        <View style={[styles.sourceBadge, { borderColor: colors.accent }]}>
+          <Text style={{ color: colors.accent, fontSize: 11, fontWeight: '700' }}>
+            ✓ Verified against your NUST EMC701Y course resource (WAFFLES-MD Paeds reference table) — every value below is transcribed from that document, not a textbook substitute.
+          </Text>
+        </View>
+        <NumInput label="Age — years" value={ageYears} onChange={setAgeYears} colors={colors} />
+        <NumInput label="Age — additional months (0–11)" value={ageMonthsExtra} onChange={setAgeMonthsExtra} colors={colors} />
+        <NumInput label="Known actual weight (kg) — optional, overrides age-estimated weight" value={knownWeight} onChange={setKnownWeight} colors={colors} />
+
+        {!valid && (
+          <Text style={{ color: colors.textMuted, fontSize: 13 }}>Enter an age above to calculate.</Text>
+        )}
+
+        {r && (
+          <>
+            <ResultBox colors={colors}>
+              <Text style={{ color: colors.textMuted, fontSize: 12 }}>{r.ageBand}</Text>
+              <Text style={{ color: colors.text, fontSize: 16, fontWeight: '800', marginTop: 2 }}>
+                Used weight: {n(knownWeight) || r.weightKg} kg
+                {n(knownWeight) ? ' (known weight)' : ` (estimated from age)`}
+              </Text>
+            </ResultBox>
+
+            <Row letter="W" label="Weight">
+              <Val>{r.weightKg} kg (estimated from age)</Val>
+            </Row>
+            <Row letter="A" label="Adrenaline">
+              <Val>{r.adrenaline.ivIoMg} mg IV/IO</Val>
+              <Val>{r.adrenaline.trachealMg} mg Tracheal</Val>
+              <Note>{r.adrenaline.prepNote}</Note>
+            </Row>
+            <Row letter="F" label="Fluid">
+              <Val>{r.fluidBolusMl.low}–{r.fluidBolusMl.high} mL bolus</Val>
+              <Note>NaCl 0.9% via buretrol or three-way stopcock and syringe</Note>
+            </Row>
+            <Row letter="F" label="Fentanyl">
+              <Val>{r.fentanylMcg} mcg IN (pain)</Val>
+              <Note>Administer undiluted via MAD — max 0.3–0.5 mL per nostril</Note>
+            </Row>
+            <Row letter="L" label="Lighting (Shock / Defibrillation)">
+              <Val>{r.defibJoules.low}–{r.defibJoules.high} J</Val>
+              <Note>{r.defibJoules.paddleNote}</Note>
+            </Row>
+            <Row letter="E" label="ET Tube">
+              <Val>Cuffed {r.etTube.cuffedSize} / Uncuffed {r.etTube.uncuffedSize}</Val>
+              <Note>Oral depth {r.etTube.oralDepthCm} cm · Nasal depth {r.etTube.nasalDepthCm} cm</Note>
+            </Row>
+            <Row letter="S" label="Sugar (Dextrose)">
+              <Val>{r.dextrose.dextrose50PercentMl} mL of 50% Dextrose + {r.dextrose.naclDiluentMl} mL NaCl</Val>
+              <Note>Dilutes the dextrose to 12.5%</Note>
+            </Row>
+            <Row letter="M" label="Midazolam">
+              <Val>{r.midazolamMg} mg IN</Val>
+              <Note>Administer undiluted via MAD — max 0.3–0.5 mL per nostril</Note>
+            </Row>
+            <Row letter="D" label="Diazepam">
+              <Val>{r.diazepamMg} mg IV</Val>
+              <Note>Undiluted</Note>
+            </Row>
+          </>
+        )}
+      </>
+    );
   }
 
   return (
@@ -200,4 +292,19 @@ const styles = StyleSheet.create({
   input: { borderWidth: StyleSheet.hairlineWidth, borderRadius: 10, paddingHorizontal: 12, paddingVertical: 8, fontSize: 16 },
   resultBox: { borderRadius: 10, borderWidth: 1.5, padding: 14, marginTop: 4 },
   gcsChip: { paddingVertical: 6, paddingHorizontal: 10, borderRadius: 14, borderWidth: StyleSheet.hairlineWidth },
+  sourceBadge: { borderWidth: 1.5, borderRadius: 10, padding: 10, marginBottom: 14 },
+  waffelRow: {
+    flexDirection: 'row',
+    gap: 10,
+    borderBottomWidth: StyleSheet.hairlineWidth,
+    paddingVertical: 10,
+  },
+  waffelLetter: {
+    width: 28,
+    height: 28,
+    borderRadius: 14,
+    alignItems: 'center',
+    justifyContent: 'center',
+  },
+  waffelLetterText: { color: '#fff', fontWeight: '800', fontSize: 14 },
 });
