@@ -7,12 +7,19 @@
 //
 // This is a DIFFERENT, separate mnemonic from the ALS-scope "WAFFLES MD"
 // found in the EMC701Y (3rd-year) resource — do not confuse or merge them.
-// WAFELS-M has 7 letters (no Amiodarone, no Fentanyl, no Midazolam, no
-// Diazepam), ending in Morphine rather than Midazolam/Diazepam. CD recalled
-// this version verbally as including Amiodarone — the real source document
-// does not mention Amiodarone anywhere; only Morphine appears as the final
-// "M". That discrepancy is reported to CD rather than silently resolved —
-// this file follows the real document, not her recollection.
+// WAFELS-M has 7 core letters, ending in Morphine as the final "M" — the
+// source slide itself does not print Amiodarone under any letter.
+//
+// UPDATE (2026-12-17): CD has confirmed, as the practitioner/student, that
+// Amiodarone is correctly included here because it is one of the drugs
+// given during CPR/cardiac arrest, which is within WAFELS-M's scope. This
+// is now shown as an additional CPR-drug line alongside the 7 lettered
+// items, not slotted into a specific letter (the source slide's own letter
+// mapping is left unchanged). Its dose is NOT invented here — it is taken
+// directly from this app's own verified ECT Drug Formulary entry
+// (`ect-amiodarone`, scope ECT, source: "Emergency Care Technician (ECT)
+// Protocols – Namibia, NECPA/HPCNA, Final draft, Oct 2018"), for
+// consistency with the rest of the app rather than a newly derived figure.
 //
 // Every value below was read directly off that slide, letter for letter:
 //
@@ -40,6 +47,14 @@ export interface WafelsMResult {
   defibJoules: { low: number; high: number };
   dextroseMl: number;
   morphineMg: number;
+  /** Amiodarone (CPR/cardiac arrest) — per CD's confirmed scope, dose from
+   * the app's verified ECT Drug Formulary entry (5 mg/kg initial, max
+   * 300 mg single dose; may repeat x2 to a max of 15 mg/kg total, max
+   * second dose 150 mg). Not part of the source slide's own 7-letter
+   * mapping — reported as an additional CPR-drug line. */
+  amiodaroneInitialMg: number;
+  amiodaroneMaxSecondMg: number;
+  amiodaroneMaxTotalMg: number;
 }
 
 export function wafelsMEstimatedWeightKg(ageYears: number): number {
@@ -72,5 +87,11 @@ export function calculateWafelsM(ageYears: number, weightOverrideKg?: number): W
     defibJoules: { low: round1(2 * weightKg), high: round1(4 * weightKg) },
     dextroseMl: round1(1 * weightKg),
     morphineMg: round2(0.1 * weightKg),
+    // Per the app's verified ECT Drug Formulary Amiodarone entry:
+    // "5mg/kg IVI slowly, may repeat x2 to max 15mg/kg (max single 300mg,
+    // max second 150mg)."
+    amiodaroneInitialMg: Math.min(round2(5 * weightKg), 300),
+    amiodaroneMaxSecondMg: Math.min(round2(5 * weightKg), 150),
+    amiodaroneMaxTotalMg: round2(15 * weightKg),
   };
 }

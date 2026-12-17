@@ -305,7 +305,7 @@ export default function CalculatorDetailScreen() {
         </View>
         <View style={[styles.sourceBadge, { borderColor: colors.border, marginTop: -4 }]}>
           <Text style={{ color: colors.textMuted, fontSize: 11 }}>
-            Note: the source slide lists Morphine as the final "M" — it does not mention Amiodarone. If your notes or a lecturer told you otherwise, double-check with your course material before relying on this for an assessment.
+            Amiodarone is included below as a CPR/cardiac-arrest drug within WAFELS-M's scope, per your confirmation — it isn't slotted into one of the 7 lettered items on the source slide. Its dose is pulled from this app's own verified ECT Drug Formulary entry, not re-derived here.
           </Text>
         </View>
         <NumInput label="Age — years (decimals OK, e.g. 4.5)" value={ageYears} onChange={setAgeYears} colors={colors} />
@@ -352,6 +352,20 @@ export default function CalculatorDetailScreen() {
               <Val>{r.morphineMg} mg</Val>
               <Note>0.1 mg/kg</Note>
             </Row>
+            <View style={[styles.waffelRow, { borderColor: colors.accent, borderStyle: 'dashed' }]}>
+              <View style={[styles.waffelLetter, { backgroundColor: colors.accent }]}>
+                <Text style={styles.waffelLetterText}>+</Text>
+              </View>
+              <View style={{ flex: 1 }}>
+                <Text style={{ color: colors.text, fontWeight: '700', fontSize: 14, marginBottom: 2 }}>Amiodarone (CPR / cardiac arrest)</Text>
+                <Text style={{ color: colors.text, fontSize: 15, fontWeight: '800' }}>
+                  Initial: {r.amiodaroneInitialMg} mg IVI slowly
+                </Text>
+                <Text style={{ color: colors.textMuted, fontSize: 11, marginTop: 2 }}>
+                  5 mg/kg, max single dose 300 mg. May repeat x2, max second dose {r.amiodaroneMaxSecondMg} mg, max total {r.amiodaroneMaxTotalMg} mg (15 mg/kg). Dose per the app's verified ECT Drug Formulary Amiodarone entry.
+                </Text>
+              </View>
+            </View>
           </>
         )}
       </>
