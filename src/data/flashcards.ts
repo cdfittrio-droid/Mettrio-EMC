@@ -3,7 +3,7 @@ import { MEDICATIONS } from './medications';
 import { PROTOCOLS } from './protocols';
 import { MEMORY_AIDS, DRUG_DOSE_SUMMARY } from './memoryAids';
 import { WAFFLES_MD, PAEDIATRIC_DRUG_DOSES } from './paediatrics';
-import { STUDY_LIBRARY } from './studyLibrary';
+import { loadStudyLibrary, type LibraryDocument } from './studyLibrary';
 
 // Recovered from the app's previously deployed build (shuffle/sampling
 // helpers, quiz-question generators, flashcard assembly). A handful of the
@@ -219,8 +219,8 @@ function drugDoseSummaryQuiz(scope: Scope): QuizQuestion | null {
   };
 }
 
-function studyNoteRecallQuiz(scope: Scope): QuizQuestion | null {
-  const pool = STUDY_LIBRARY.filter((d) => d.title && d.module);
+function studyNoteRecallQuiz(scope: Scope, studyLibrary: LibraryDocument[]): QuizQuestion | null {
+  const pool = studyLibrary.filter((d) => d.title && d.module);
   if (pool.length < 4) return null;
   const target = pool[Math.floor(Math.random() * pool.length)];
   const distractors = sample(
@@ -238,16 +238,17 @@ function studyNoteRecallQuiz(scope: Scope): QuizQuestion | null {
   };
 }
 
-const QUIZ_GENERATORS: { fn: (scope: Scope) => QuizQuestion | null; weight: number }[] = [
-  { fn: mnemonicMeaningQuiz, weight: 1 },
-  { fn: wafflesQuiz, weight: 1 },
-  { fn: paedDoseQuiz, weight: 1 },
-  { fn: drugDoseSummaryQuiz, weight: 1 },
-  { fn: studyNoteRecallQuiz, weight: 1 },
-  { fn: protocolReverseQuiz, weight: 1 },
-];
+export async function generateQuiz(count: number = 10, scope: Scope = 'ALL'): Promise<QuizQuestion[]> {
+  const studyLibrary = await loadStudyLibrary().catch(() => [] as LibraryDocument[]);
+  const quizGenerators: { fn: (scope: Scope) => QuizQuestion | null; weight: number }[] = [
+    { fn: mnemonicMeaningQuiz, weight: 1 },
+    { fn: wafflesQuiz, weight: 1 },
+    { fn: paedDoseQuiz, weight: 1 },
+    { fn: drugDoseSummaryQuiz, weight: 1 },
+    { fn: (s: Scope) => studyNoteRecallQuiz(s, studyLibrary), weight: 1 },
+    { fn: protocolReverseQuiz, weight: 1 },
+  ];
 
-export function generateQuiz(count: number = 10, scope: Scope = 'ALL'): QuizQuestion[] {
   const questions: QuizQuestion[] = [];
   const medCount = Math.ceil(0.35 * count);
   const protoCount = Math.ceil(0.3 * count);
@@ -264,7 +265,7 @@ export function generateQuiz(count: number = 10, scope: Scope = 'ALL'): QuizQues
   let guard = 0;
   while (questions.length < count && guard < count * 10) {
     guard++;
-    const gen = QUIZ_GENERATORS[Math.floor(Math.random() * QUIZ_GENERATORS.length)];
+    const gen = quizGenerators[Math.floor(Math.random() * quizGenerators.length)];
     const q = gen.fn(scope);
     if (q && !questions.some((existing) => existing.id === q.id)) questions.push(q);
   }
@@ -288,8 +289,12 @@ export interface Flashcard {
   back: string[];
 }
 
-export function generateFlashcards(scope: Scope = 'ALL', opts: { studyLimit?: number } = {}): Flashcard[] {
+export async function generateFlashcards(
+  scope: Scope = 'ALL',
+  opts: { studyLimit?: number } = {}
+): Promise<Flashcard[]> {
   const studyLimit = opts.studyLimit ?? 60;
+  const studyLibrary = await loadStudyLibrary().catch(() => [] as LibraryDocument[]);
   const cards: Flashcard[] = [];
 
   for (const med of MEDICATIONS) {
@@ -341,7 +346,7 @@ export function generateFlashcards(scope: Scope = 'ALL', opts: { studyLimit?: nu
     }
   }
 
-  const studyDocs = sample(STUDY_LIBRARY, Math.min(studyLimit, STUDY_LIBRARY.length));
+  const studyDocs = sample(studyLibrary, Math.min(studyLimit, studyLibrary.length));
   for (const doc of studyDocs) {
     cards.push({
       id: `study-${doc.id}`,

@@ -1,18 +1,37 @@
-import React, { useLayoutEffect } from 'react';
-import { View, Text, StyleSheet, ScrollView, Image } from 'react-native';
+import React, { useEffect, useLayoutEffect, useState } from 'react';
+import { View, Text, StyleSheet, ScrollView, Image, ActivityIndicator } from 'react-native';
 import { useLocalSearchParams, useNavigation } from 'expo-router';
 import { useAppTheme } from '@/theme/ThemeContext';
-import { getDocument, yearLabel } from '@/data/studyLibrary';
+import { getDocument, yearLabel, type LibraryDocument } from '@/data/studyLibrary';
+import { withBasePath } from '@/lib/basePath';
 
 export default function DocumentDetailScreen() {
   const { id } = useLocalSearchParams<{ id: string }>();
   const { colors } = useAppTheme();
   const navigation = useNavigation();
-  const doc = getDocument(id);
+  const [doc, setDoc] = useState<LibraryDocument | undefined | null>(null);
+
+  useEffect(() => {
+    let active = true;
+    getDocument(id).then((d) => {
+      if (active) setDoc(d ?? undefined);
+    });
+    return () => {
+      active = false;
+    };
+  }, [id]);
 
   useLayoutEffect(() => {
     if (doc) navigation.setOptions({ title: doc.title });
   }, [doc, navigation]);
+
+  if (doc === null) {
+    return (
+      <View style={[styles.center, { backgroundColor: colors.background }]}>
+        <ActivityIndicator color={colors.accent} />
+      </View>
+    );
+  }
 
   if (!doc) {
     return (
@@ -37,7 +56,7 @@ export default function DocumentDetailScreen() {
             ) : null}
             {block.imageUrl ? (
               <Image
-                source={{ uri: block.imageUrl }}
+                source={{ uri: withBasePath(block.imageUrl) }}
                 style={[styles.image, { borderColor: colors.border }]}
                 resizeMode="contain"
               />

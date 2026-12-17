@@ -1,5 +1,5 @@
-import React, { useState } from 'react';
-import { View, Text, StyleSheet, Pressable } from 'react-native';
+import React, { useEffect, useState } from 'react';
+import { View, Text, StyleSheet, Pressable, ActivityIndicator } from 'react-native';
 import { useAppTheme } from '@/theme/ThemeContext';
 import { generateFlashcards, type Scope, type Flashcard } from '@/data/flashcards';
 import { recordEvent } from '@/data/gamification';
@@ -9,17 +9,30 @@ type ScopeFilter = Scope;
 export default function FlashcardsScreen() {
   const { colors } = useAppTheme();
   const [scope, setScope] = useState<ScopeFilter>('ALL');
-  const [deck, setDeck] = useState<Flashcard[]>(() => generateFlashcards('ALL'));
+  const [deck, setDeck] = useState<Flashcard[]>([]);
+  const [loading, setLoading] = useState(true);
   const [index, setIndex] = useState(0);
   const [flipped, setFlipped] = useState(false);
 
   const current = deck[index];
 
+  useEffect(() => {
+    let active = true;
+    setLoading(true);
+    generateFlashcards(scope).then((cards) => {
+      if (!active) return;
+      setDeck(cards);
+      setIndex(0);
+      setFlipped(false);
+      setLoading(false);
+    });
+    return () => {
+      active = false;
+    };
+  }, [scope]);
+
   function newDeck(nextScope: ScopeFilter) {
     setScope(nextScope);
-    setDeck(generateFlashcards(nextScope));
-    setIndex(0);
-    setFlipped(false);
   }
 
   function next() {
@@ -52,9 +65,13 @@ export default function FlashcardsScreen() {
         {chip('ECT', 'ECT')}
       </View>
       <Text style={[styles.progress, { color: colors.textMuted }]}>
-        {deck.length > 0 ? `Card ${index + 1} of ${deck.length}` : 'No cards for this scope'}
+        {loading ? ' ' : deck.length > 0 ? `Card ${index + 1} of ${deck.length}` : 'No cards for this scope'}
       </Text>
-      {current ? (
+      {loading ? (
+        <View style={[styles.card, styles.center, { backgroundColor: colors.card, borderColor: colors.border }]}>
+          <ActivityIndicator color={colors.accent} />
+        </View>
+      ) : current ? (
         <Pressable
           onPress={() => setFlipped((f) => !f)}
           style={[styles.card, { backgroundColor: colors.card, borderColor: colors.border }]}
@@ -91,6 +108,7 @@ export default function FlashcardsScreen() {
 
 const styles = StyleSheet.create({
   screen: { flex: 1, paddingTop: 12 },
+  center: { alignItems: 'center', justifyContent: 'center' },
   chipsRow: { flexDirection: 'row', flexWrap: 'wrap', paddingHorizontal: 16, gap: 8, marginBottom: 10 },
   chip: { paddingVertical: 6, paddingHorizontal: 12, borderRadius: 16, borderWidth: StyleSheet.hairlineWidth },
   progress: { paddingHorizontal: 16, fontSize: 12, marginBottom: 10 },

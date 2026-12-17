@@ -1,14 +1,15 @@
-import React, { useMemo, useState } from 'react';
-import { View, Text, StyleSheet, Pressable, SectionList, TextInput } from 'react-native';
+import React, { useEffect, useMemo, useState } from 'react';
+import { View, Text, StyleSheet, Pressable, SectionList, TextInput, ActivityIndicator } from 'react-native';
 import { useRouter } from 'expo-router';
 import { useAppTheme } from '@/theme/ThemeContext';
 import {
   YEARS,
   YearLevel,
   yearLabel,
-  docsForYear,
+  loadStudyLibrary,
   groupByModule,
-  countsByYear,
+  STUDY_LIBRARY_COUNTS,
+  STUDY_LIBRARY_TOTAL,
   LibraryDocument,
 } from '@/data/studyLibrary';
 
@@ -19,11 +20,20 @@ export default function StudyLibraryScreen() {
   const router = useRouter();
   const [year, setYear] = useState<YearFilter>('all');
   const [query, setQuery] = useState('');
-  const counts = countsByYear();
-  const total = counts['1st'] + counts['2nd'] + counts['3rd'];
+  const [allDocs, setAllDocs] = useState<LibraryDocument[] | null>(null);
+  const [loadError, setLoadError] = useState(false);
+  const counts = STUDY_LIBRARY_COUNTS;
+  const total = STUDY_LIBRARY_TOTAL;
+
+  useEffect(() => {
+    loadStudyLibrary()
+      .then(setAllDocs)
+      .catch(() => setLoadError(true));
+  }, []);
 
   const sections = useMemo(() => {
-    let docs = docsForYear(year);
+    if (!allDocs) return [];
+    let docs = year === 'all' ? allDocs : allDocs.filter((d) => d.year === year);
     if (query.trim()) {
       const q = query.trim().toLowerCase();
       docs = docs.filter(
@@ -31,7 +41,7 @@ export default function StudyLibraryScreen() {
       );
     }
     return groupByModule(docs).map((g) => ({ title: g.module, data: g.documents }));
-  }, [year, query]);
+  }, [allDocs, year, query]);
 
   const resultCount = sections.reduce((n, s) => n + s.data.length, 0);
 
@@ -80,8 +90,20 @@ export default function StudyLibraryScreen() {
       />
 
       <Text style={[styles.resultCount, { color: colors.textMuted }]}>
-        {resultCount} document{resultCount === 1 ? '' : 's'}
+        {allDocs ? `${resultCount} document${resultCount === 1 ? '' : 's'}` : ' '}
       </Text>
+
+      {!allDocs && !loadError && (
+        <View style={styles.loadingBox}>
+          <ActivityIndicator color={colors.accent} />
+          <Text style={[styles.loadingText, { color: colors.textMuted }]}>Loading Study Library…</Text>
+        </View>
+      )}
+      {loadError && (
+        <Text style={[styles.empty, { color: colors.textMuted }]}>
+          Couldn't load the Study Library. Check your connection and try again.
+        </Text>
+      )}
 
       <SectionList
         sections={sections}
@@ -160,4 +182,6 @@ const styles = StyleSheet.create({
   docMeta: { fontSize: 12, marginTop: 2 },
   chevron: { fontSize: 22, marginLeft: 8 },
   empty: { textAlign: 'center', marginTop: 40, fontSize: 14 },
+  loadingBox: { alignItems: 'center', marginTop: 40, gap: 10 },
+  loadingText: { fontSize: 13 },
 });

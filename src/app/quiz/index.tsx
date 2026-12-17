@@ -1,10 +1,10 @@
 import React, { useState } from 'react';
-import { View, Text, StyleSheet, Pressable, ScrollView } from 'react-native';
+import { View, Text, StyleSheet, Pressable, ScrollView, ActivityIndicator } from 'react-native';
 import { useAppTheme } from '@/theme/ThemeContext';
 import { generateQuiz, recordQuizResult, type Scope, type QuizQuestion } from '@/data/flashcards';
 import { recordEvent, type RecordEventResult } from '@/data/gamification';
 
-type Phase = 'setup' | 'playing' | 'results';
+type Phase = 'setup' | 'loading' | 'playing' | 'results';
 
 export default function QuizScreen() {
   const { colors } = useAppTheme();
@@ -16,8 +16,10 @@ export default function QuizScreen() {
   const [correctCount, setCorrectCount] = useState(0);
   const [gamifyResult, setGamifyResult] = useState<RecordEventResult | null>(null);
 
-  function start() {
-    setQuestions(generateQuiz(10, scope));
+  async function start() {
+    setPhase('loading');
+    const qs = await generateQuiz(10, scope);
+    setQuestions(qs);
     setQIndex(0);
     setSelected(null);
     setCorrectCount(0);
@@ -73,6 +75,15 @@ export default function QuizScreen() {
         <Pressable onPress={start} style={[styles.primaryButton, { backgroundColor: colors.accent }]}>
           <Text style={styles.primaryButtonText}>Start quiz</Text>
         </Pressable>
+      </View>
+    );
+  }
+
+  if (phase === 'loading') {
+    return (
+      <View style={[styles.screen, styles.center, { backgroundColor: colors.background }]}>
+        <ActivityIndicator color={colors.accent} />
+        <Text style={[styles.subtext, { color: colors.textMuted, marginTop: 10 }]}>Building your quiz…</Text>
       </View>
     );
   }
@@ -159,6 +170,7 @@ export default function QuizScreen() {
 
 const styles = StyleSheet.create({
   screen: { flex: 1, padding: 16 },
+  center: { alignItems: 'center', justifyContent: 'center' },
   heading: { fontSize: 20, fontWeight: '700', marginBottom: 6 },
   subtext: { fontSize: 13, marginBottom: 14 },
   chipsRow: { flexDirection: 'row', flexWrap: 'wrap', gap: 8, marginBottom: 20 },

@@ -2,7 +2,7 @@ import React from 'react';
 import { View, Text, StyleSheet, Pressable, ScrollView, Image } from 'react-native';
 import { useRouter } from 'expo-router';
 import { useAppTheme } from '@/theme/ThemeContext';
-import { countsByYear } from '@/data/studyLibrary';
+import { STUDY_LIBRARY_TOTAL } from '@/data/studyLibrary';
 import { PROTOCOLS } from '@/data/protocols';
 import { MEDICATIONS } from '@/data/medications';
 import { OSCE_STATIONS } from '@/data/osceStations';
@@ -28,8 +28,7 @@ interface MenuSection {
 export default function HomeScreen() {
   const { colors, mode, toggle } = useAppTheme();
   const router = useRouter();
-  const counts = countsByYear();
-  const total = counts['1st'] + counts['2nd'] + counts['3rd'];
+  const total = STUDY_LIBRARY_TOTAL;
 
   const sections: MenuSection[] = [
     {

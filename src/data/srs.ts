@@ -120,7 +120,7 @@ export async function recordReview(cardId: string, grade: Grade): Promise<CardSt
 }
 
 export async function getReviewUniverse(scope: Scope = 'ALL'): Promise<Flashcard[]> {
-  return generateFlashcards(scope, { studyLimit: 100000 });
+  return await generateFlashcards(scope, { studyLimit: 100000 });
 }
 
 export interface DueCard {
