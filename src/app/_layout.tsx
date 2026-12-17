@@ -19,6 +19,20 @@ function StackWithTheme() {
         <Stack.Screen name="index" options={{ title: 'Mettrio' }} />
         <Stack.Screen name="study-library/index" options={{ title: 'Study Library' }} />
         <Stack.Screen name="study-library/[id]" options={{ title: 'Document' }} />
+        <Stack.Screen name="protocols/index" options={{ title: 'Protocols' }} />
+        <Stack.Screen name="protocols/[id]" options={{ title: 'Protocol' }} />
+        <Stack.Screen name="drugs/index" options={{ title: 'Drug Formulary' }} />
+        <Stack.Screen name="drugs/[id]" options={{ title: 'Medication' }} />
+        <Stack.Screen name="osce/index" options={{ title: 'OSCE Stations' }} />
+        <Stack.Screen name="osce/[id]" options={{ title: 'Station' }} />
+        <Stack.Screen name="scenarios/index" options={{ title: 'Case Simulations' }} />
+        <Stack.Screen name="scenarios/[id]" options={{ title: 'Case' }} />
+        <Stack.Screen name="ekg/index" options={{ title: 'EKG Rhythms' }} />
+        <Stack.Screen name="labs/index" options={{ title: 'Lab Values' }} />
+        <Stack.Screen name="calculators/index" options={{ title: 'Calculators' }} />
+        <Stack.Screen name="calculators/[id]" options={{ title: 'Calculator' }} />
+        <Stack.Screen name="memory-aids/index" options={{ title: 'Memory Aids' }} />
+        <Stack.Screen name="technical-rescue/index" options={{ title: 'Technical Rescue' }} />
       </Stack>
     </>
   );

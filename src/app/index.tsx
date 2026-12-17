@@ -4,6 +4,14 @@ import { useRouter } from 'expo-router';
 import { useAppTheme } from '@/theme/ThemeContext';
 import { countsByYear } from '@/data/studyLibrary';
 import { RED } from '@/theme/theme';
+import { PROTOCOLS } from '@/data/protocols';
+import { MEDICATIONS } from '@/data/medications';
+import { OSCE_STATIONS } from '@/data/osceStations';
+import { SCENARIOS } from '@/data/scenarios';
+import { EKG_RHYTHMS } from '@/data/ekgRhythms';
+import { LAB_PANELS } from '@/data/labValues';
+import { CALCULATORS } from '@/data/calculators';
+import { ROPE_KNOTS } from '@/data/ropeKnots';
 
 interface MenuItem {
   title: string;
@@ -25,11 +33,64 @@ export default function HomeScreen() {
       enabled: true,
       onPress: () => router.push('/study-library'),
     },
-    { title: 'Protocols', subtitle: 'Coming back soon', enabled: false },
-    { title: 'Drug Formulary', subtitle: 'Coming back soon', enabled: false },
-    { title: 'OSCE Stations', subtitle: 'Coming back soon', enabled: false },
+    {
+      title: 'Protocols',
+      subtitle: `${PROTOCOLS.length} treatment guidelines — ALS & ECT`,
+      enabled: true,
+      onPress: () => router.push('/protocols'),
+    },
+    {
+      title: 'Drug Formulary',
+      subtitle: `${MEDICATIONS.length} medications — ALS & ECT`,
+      enabled: true,
+      onPress: () => router.push('/drugs'),
+    },
+    {
+      title: 'OSCE Stations',
+      subtitle: `${OSCE_STATIONS.length} stations — real NUST mark sheets, by year`,
+      enabled: true,
+      onPress: () => router.push('/osce'),
+    },
+    {
+      title: 'Case Simulations',
+      subtitle: `${SCENARIOS.length} branching patient scenarios`,
+      enabled: true,
+      onPress: () => router.push('/scenarios'),
+    },
+    {
+      title: 'EKG Rhythms',
+      subtitle: `${EKG_RHYTHMS.length} rhythms with treatment`,
+      enabled: true,
+      onPress: () => router.push('/ekg'),
+    },
+    {
+      title: 'Lab Values',
+      subtitle: `${LAB_PANELS.length} reference panels`,
+      enabled: true,
+      onPress: () => router.push('/labs'),
+    },
+    {
+      title: 'Calculators',
+      subtitle: `${CALCULATORS.length} clinical calculators`,
+      enabled: true,
+      onPress: () => router.push('/calculators'),
+    },
+    {
+      title: 'Memory Aids',
+      subtitle: 'Mnemonics & quick-reference dose tables',
+      enabled: true,
+      onPress: () => router.push('/memory-aids'),
+    },
+    {
+      title: 'Technical Rescue',
+      subtitle: `${ROPE_KNOTS.length} rope knots + High Angle Rescue stations`,
+      enabled: true,
+      onPress: () => router.push('/technical-rescue'),
+    },
     { title: 'Flashcards & Quizzes', subtitle: 'Coming back soon', enabled: false },
     { title: 'Daily Review', subtitle: 'Coming back soon', enabled: false },
+    { title: 'Protocol Sequencing Drill', subtitle: 'Coming back soon', enabled: false },
+    { title: 'Gamification (XP, badges)', subtitle: 'Coming back soon', enabled: false },
   ];
 
   return (
@@ -82,7 +143,8 @@ export default function HomeScreen() {
 
       <Text style={[styles.footerNote, { color: colors.textMuted }]}>
         This app is being rebuilt module by module after the previous project's source
-        code was lost. Study Library is back first — the rest are on the way.
+        code was lost. Flashcards/Quizzes, Daily Review, Protocol Sequencing, and
+        Gamification are still on the way.
       </Text>
     </ScrollView>
   );
