@@ -20,108 +20,138 @@ interface MenuItem {
   onPress?: () => void;
 }
 
+interface MenuSection {
+  heading: string;
+  blurb: string;
+  items: MenuItem[];
+}
+
 export default function HomeScreen() {
   const { colors, mode, toggle } = useAppTheme();
   const router = useRouter();
   const counts = countsByYear();
   const total = counts['1st'] + counts['2nd'] + counts['3rd'];
 
-  const items: MenuItem[] = [
+  const sections: MenuSection[] = [
     {
-      title: 'Study Library',
-      subtitle: `${total} documents — pick your year`,
-      enabled: true,
-      onPress: () => router.push('/study-library'),
+      heading: 'Study',
+      blurb: 'Learn and reference the content',
+      items: [
+        {
+          title: 'Study Library',
+          subtitle: `${total} documents — pick your year`,
+          enabled: true,
+          onPress: () => router.push('/study-library'),
+        },
+        {
+          title: 'Protocols',
+          subtitle: `${PROTOCOLS.length} treatment guidelines — ALS, ECT & ILS`,
+          enabled: true,
+          onPress: () => router.push('/protocols'),
+        },
+        {
+          title: 'Drug Formulary',
+          subtitle: `${MEDICATIONS.length} medications — ALS, ECT & ILS`,
+          enabled: true,
+          onPress: () => router.push('/drugs'),
+        },
+        {
+          title: 'Memory Aids',
+          subtitle: 'Mnemonics & quick-reference dose tables',
+          enabled: true,
+          onPress: () => router.push('/memory-aids'),
+        },
+        {
+          title: 'Paediatrics',
+          subtitle: 'Vitals, calculations, GCS, FLACC, WAFFLES MD & WAFELS-M',
+          enabled: true,
+          onPress: () => router.push('/paediatrics'),
+        },
+      ],
     },
     {
-      title: 'Protocols',
-      subtitle: `${PROTOCOLS.length} treatment guidelines — ALS, ECT & ILS`,
-      enabled: true,
-      onPress: () => router.push('/protocols'),
+      heading: 'Practice',
+      blurb: 'Test and drill what you know',
+      items: [
+        {
+          title: 'Flashcards',
+          subtitle: 'Flip through drugs, protocols, mnemonics & notes',
+          enabled: true,
+          onPress: () => router.push('/flashcards'),
+        },
+        {
+          title: 'Quiz',
+          subtitle: '10-question rounds, scored, by scope',
+          enabled: true,
+          onPress: () => router.push('/quiz'),
+        },
+        {
+          title: 'Daily Review',
+          subtitle: 'Spaced repetition — never lose your streak',
+          enabled: true,
+          onPress: () => router.push('/review'),
+        },
+        {
+          title: 'Protocol Sequencing Drill',
+          subtitle: 'Put the real steps back in the right order',
+          enabled: true,
+          onPress: () => router.push('/sequencing'),
+        },
+        {
+          title: 'Case Simulations',
+          subtitle: `${SCENARIOS.length} branching patient scenarios`,
+          enabled: true,
+          onPress: () => router.push('/scenarios'),
+        },
+        {
+          title: 'OSCE Stations',
+          subtitle: `${OSCE_STATIONS.length} stations — real NUST mark sheets, by year`,
+          enabled: true,
+          onPress: () => router.push('/osce'),
+        },
+      ],
     },
     {
-      title: 'Drug Formulary',
-      subtitle: `${MEDICATIONS.length} medications — ALS, ECT & ILS`,
-      enabled: true,
-      onPress: () => router.push('/drugs'),
+      heading: 'Reference',
+      blurb: 'Look things up fast on scene or in revision',
+      items: [
+        {
+          title: 'Calculators',
+          subtitle: `${CALCULATORS.length} clinical calculators`,
+          enabled: true,
+          onPress: () => router.push('/calculators'),
+        },
+        {
+          title: 'EKG Rhythms',
+          subtitle: `${EKG_RHYTHMS.length} rhythms with treatment`,
+          enabled: true,
+          onPress: () => router.push('/ekg'),
+        },
+        {
+          title: 'Lab Values',
+          subtitle: `${LAB_PANELS.length} reference panels`,
+          enabled: true,
+          onPress: () => router.push('/labs'),
+        },
+        {
+          title: 'Technical Rescue',
+          subtitle: `${ROPE_KNOTS.length} rope knots + High Angle Rescue stations`,
+          enabled: true,
+          onPress: () => router.push('/technical-rescue'),
+        },
+      ],
     },
     {
-      title: 'OSCE Stations',
-      subtitle: `${OSCE_STATIONS.length} stations — real NUST mark sheets, by year`,
-      enabled: true,
-      onPress: () => router.push('/osce'),
-    },
-    {
-      title: 'Case Simulations',
-      subtitle: `${SCENARIOS.length} branching patient scenarios`,
-      enabled: true,
-      onPress: () => router.push('/scenarios'),
-    },
-    {
-      title: 'EKG Rhythms',
-      subtitle: `${EKG_RHYTHMS.length} rhythms with treatment`,
-      enabled: true,
-      onPress: () => router.push('/ekg'),
-    },
-    {
-      title: 'Lab Values',
-      subtitle: `${LAB_PANELS.length} reference panels`,
-      enabled: true,
-      onPress: () => router.push('/labs'),
-    },
-    {
-      title: 'Calculators',
-      subtitle: `${CALCULATORS.length} clinical calculators`,
-      enabled: true,
-      onPress: () => router.push('/calculators'),
-    },
-    {
-      title: 'Memory Aids',
-      subtitle: 'Mnemonics & quick-reference dose tables',
-      enabled: true,
-      onPress: () => router.push('/memory-aids'),
-    },
-    {
-      title: 'Technical Rescue',
-      subtitle: `${ROPE_KNOTS.length} rope knots + High Angle Rescue stations`,
-      enabled: true,
-      onPress: () => router.push('/technical-rescue'),
-    },
-    {
-      title: 'Paediatrics',
-      subtitle: 'Vitals, calculations, GCS, FLACC, WAFFLES MD',
-      enabled: true,
-      onPress: () => router.push('/paediatrics'),
-    },
-    {
-      title: 'Flashcards',
-      subtitle: 'Flip through drugs, protocols, mnemonics & notes',
-      enabled: true,
-      onPress: () => router.push('/flashcards'),
-    },
-    {
-      title: 'Quiz',
-      subtitle: '10-question rounds, scored, by scope',
-      enabled: true,
-      onPress: () => router.push('/quiz'),
-    },
-    {
-      title: 'Daily Review',
-      subtitle: 'Spaced repetition — never lose your streak',
-      enabled: true,
-      onPress: () => router.push('/review'),
-    },
-    {
-      title: 'Protocol Sequencing Drill',
-      subtitle: 'Put the real steps back in the right order',
-      enabled: true,
-      onPress: () => router.push('/sequencing'),
-    },
-    {
-      title: 'Achievements',
-      subtitle: 'Level, XP and badges',
-      enabled: true,
-      onPress: () => router.push('/achievements'),
+      heading: 'Progress',
+      blurb: 'Track how you are doing',
+      items: [
+        {
+          title: 'Achievements',
+          subtitle: 'Level, XP and badges',
+          enabled: true,
+          onPress: () => router.push('/achievements'),
+        },
+      ],
     },
   ];
 
@@ -151,26 +181,32 @@ export default function HomeScreen() {
         </Text>
       </Pressable>
 
-      {items.map((item) => (
-        <Pressable
-          key={item.title}
-          disabled={!item.enabled}
-          onPress={item.onPress}
-          style={[
-            styles.card,
-            {
-              backgroundColor: colors.card,
-              borderColor: colors.border,
-              opacity: item.enabled ? 1 : 0.5,
-            },
-          ]}
-        >
-          <View style={[styles.cardAccent, { backgroundColor: item.enabled ? RED : colors.border }]} />
-          <View style={styles.cardBody}>
-            <Text style={[styles.cardTitle, { color: colors.text }]}>{item.title}</Text>
-            <Text style={[styles.cardSubtitle, { color: colors.textMuted }]}>{item.subtitle}</Text>
-          </View>
-        </Pressable>
+      {sections.map((section) => (
+        <View key={section.heading} style={styles.section}>
+          <Text style={[styles.sectionHeading, { color: colors.text }]}>{section.heading}</Text>
+          <Text style={[styles.sectionBlurb, { color: colors.textMuted }]}>{section.blurb}</Text>
+          {section.items.map((item) => (
+            <Pressable
+              key={item.title}
+              disabled={!item.enabled}
+              onPress={item.onPress}
+              style={[
+                styles.card,
+                {
+                  backgroundColor: colors.card,
+                  borderColor: colors.border,
+                  opacity: item.enabled ? 1 : 0.5,
+                },
+              ]}
+            >
+              <View style={[styles.cardAccent, { backgroundColor: item.enabled ? RED : colors.border }]} />
+              <View style={styles.cardBody}>
+                <Text style={[styles.cardTitle, { color: colors.text }]}>{item.title}</Text>
+                <Text style={[styles.cardSubtitle, { color: colors.textMuted }]}>{item.subtitle}</Text>
+              </View>
+            </Pressable>
+          ))}
+        </View>
       ))}
 
       <Text style={[styles.footerNote, { color: colors.textMuted }]}>
@@ -195,6 +231,9 @@ const styles = StyleSheet.create({
     borderWidth: StyleSheet.hairlineWidth,
     marginBottom: 20,
   },
+  section: { marginBottom: 8 },
+  sectionHeading: { fontSize: 13, fontWeight: '800', textTransform: 'uppercase', letterSpacing: 0.5, marginBottom: 2, marginTop: 4 },
+  sectionBlurb: { fontSize: 12, marginBottom: 10 },
   card: {
     flexDirection: 'row',
     borderRadius: 14,

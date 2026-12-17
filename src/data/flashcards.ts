@@ -48,6 +48,7 @@ export interface QuizQuestion {
   prompt: string;
   options: string[];
   correctIndex: number;
+  explanation?: string;
 }
 
 function classificationQuiz(scope: Scope): QuizQuestion | null {
@@ -64,6 +65,9 @@ function classificationQuiz(scope: Scope): QuizQuestion | null {
     prompt: `What is the classification of ${target.name}?`,
     options,
     correctIndex: options.indexOf(target.classification),
+    explanation: `${target.name} is classified as ${target.classification}.${
+      target.pharmacologicalAction ? ` Pharmacological action: ${firstClause(target.pharmacologicalAction)}.` : ''
+    } (${target.scope} scope formulary)`,
   };
 }
 
@@ -83,6 +87,9 @@ function indicationQuiz(scope: Scope): QuizQuestion | null {
     prompt: `Which of these is an indication for ${target.name}?`,
     options,
     correctIndex: options.indexOf(targetText),
+    explanation: `${target.name} (${target.classification}) is indicated for: ${joinOrText(target.indications)}.${
+      target.contraindications?.length ? ` Contraindicated in: ${joinOrText(target.contraindications)}.` : ''
+    }`,
   };
 }
 
@@ -102,6 +109,7 @@ function protocolStepQuiz(scope: Scope): QuizQuestion | null {
     prompt: `What is the first step of the ${target.title} protocol?`,
     options,
     correctIndex: options.indexOf(targetStep),
+    explanation: `In the ${target.title} protocol (${target.scope} scope), the ${target.sections[0].heading} section opens with: "${targetStep}". Source: ${target.source}.`,
   };
 }
 
@@ -121,6 +129,7 @@ function protocolReverseQuiz(scope: Scope): QuizQuestion | null {
     prompt: `Which protocol opens with: "${targetStep}"?`,
     options,
     correctIndex: options.indexOf(target.title),
+    explanation: `That first step belongs to the ${target.title} protocol (${target.scope} scope). Source: ${target.source}.`,
   };
 }
 
@@ -138,6 +147,7 @@ function mnemonicMeaningQuiz(scope: Scope): QuizQuestion | null {
     prompt: `What does the mnemonic "${target.mnemonic}" stand for?`,
     options,
     correctIndex: options.indexOf(target.meaning),
+    explanation: `"${target.mnemonic}" stands for: ${target.meaning}.`,
   };
 }
 
@@ -159,6 +169,9 @@ function wafflesQuiz(scope: Scope): QuizQuestion | null {
     } dosing/formula?`,
     options,
     correctIndex: options.indexOf(correctText),
+    explanation: `WAFFLES MD is the ALS-scope paediatric resuscitation mnemonic (EMC701Y). "${target.letter}" = ${target.topic}. ${
+      useInfant ? 'Infant' : 'Older child'
+    } value: ${correctText}.`,
   };
 }
 
@@ -176,6 +189,7 @@ function paedDoseQuiz(scope: Scope): QuizQuestion | null {
     prompt: `What is the paediatric dose of ${target.drug}?`,
     options,
     correctIndex: options.indexOf(target.dose),
+    explanation: `Paediatric dose of ${target.drug}: ${target.dose}.`,
   };
 }
 
@@ -197,6 +211,7 @@ function drugDoseSummaryQuiz(scope: Scope): QuizQuestion | null {
     }?`,
     options,
     correctIndex: options.indexOf(doseText),
+    explanation: `${target.drug} — adult dose: ${target.adult}. Paediatric dose: ${target.paediatric}.`,
   };
 }
 
@@ -215,6 +230,7 @@ function studyNoteRecallQuiz(scope: Scope): QuizQuestion | null {
     prompt: `Which module does "${target.title}" belong to?`,
     options,
     correctIndex: options.indexOf(target.module),
+    explanation: `"${target.title}" is filed under the ${target.module} module in the Study Library.`,
   };
 }
 

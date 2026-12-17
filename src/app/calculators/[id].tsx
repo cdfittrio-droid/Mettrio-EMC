@@ -15,6 +15,7 @@ import {
   BROSELOW_ZONES,
 } from '@/data/calculators';
 import { calculateWaffelsMD } from '@/data/waffles-md';
+import { calculateWafelsM } from '@/data/wafels-m';
 
 function NumInput({ label, value, onChange, colors }: { label: string; value: string; onChange: (v: string) => void; colors: any }) {
   return (
@@ -267,6 +268,89 @@ export default function CalculatorDetailScreen() {
             <Row letter="D" label="Diazepam">
               <Val>{r.diazepamMg} mg IV</Val>
               <Note>Undiluted</Note>
+            </Row>
+          </>
+        )}
+      </>
+    );
+  } else if (id === 'wafels-m') {
+    const ageY = n(ageYears);
+    const valid = ageY > 0;
+    const r = valid ? calculateWafelsM(ageY, n(knownWeight) || undefined) : null;
+
+    const Row = ({ letter, label, children }: { letter: string; label: string; children: React.ReactNode }) => (
+      <View style={[styles.waffelRow, { borderColor: colors.border }]}>
+        <View style={[styles.waffelLetter, { backgroundColor: colors.accent }]}>
+          <Text style={styles.waffelLetterText}>{letter}</Text>
+        </View>
+        <View style={{ flex: 1 }}>
+          <Text style={{ color: colors.text, fontWeight: '700', fontSize: 14, marginBottom: 2 }}>{label}</Text>
+          {children}
+        </View>
+      </View>
+    );
+    const Val = ({ children }: { children: React.ReactNode }) => (
+      <Text style={{ color: colors.text, fontSize: 15, fontWeight: '800' }}>{children}</Text>
+    );
+    const Note = ({ children }: { children: React.ReactNode }) => (
+      <Text style={{ color: colors.textMuted, fontSize: 11, marginTop: 2 }}>{children}</Text>
+    );
+
+    body = (
+      <>
+        <View style={[styles.sourceBadge, { borderColor: colors.accent }]}>
+          <Text style={{ color: colors.accent, fontSize: 11, fontWeight: '700' }}>
+            ✓ ECT scope — verified against your NUST EMC601Y course resource (Emergency Medical Care II, Paediatrics lecture slide "WAFELS-M"). This is a DIFFERENT mnemonic from the ALS "WAFFLES MD" calculator above — do not mix the two up.
+          </Text>
+        </View>
+        <View style={[styles.sourceBadge, { borderColor: colors.border, marginTop: -4 }]}>
+          <Text style={{ color: colors.textMuted, fontSize: 11 }}>
+            Note: the source slide lists Morphine as the final "M" — it does not mention Amiodarone. If your notes or a lecturer told you otherwise, double-check with your course material before relying on this for an assessment.
+          </Text>
+        </View>
+        <NumInput label="Age — years (decimals OK, e.g. 4.5)" value={ageYears} onChange={setAgeYears} colors={colors} />
+        <NumInput label="Known actual weight (kg) — optional, overrides age-estimated weight" value={knownWeight} onChange={setKnownWeight} colors={colors} />
+
+        {!valid && (
+          <Text style={{ color: colors.textMuted, fontSize: 13 }}>Enter an age above to calculate.</Text>
+        )}
+
+        {r && (
+          <>
+            <ResultBox colors={colors}>
+              <Text style={{ color: colors.text, fontSize: 16, fontWeight: '800' }}>
+                Used weight: {n(knownWeight) || r.weightKg} kg
+                {n(knownWeight) ? ' (known weight)' : ' (estimated: (age + 4) × 2)'}
+              </Text>
+            </ResultBox>
+
+            <Row letter="W" label="Weight">
+              <Val>{r.weightKg} kg</Val>
+              <Note>Formula per source slide: (age + 4) × 2</Note>
+            </Row>
+            <Row letter="A" label="Adrenaline">
+              <Val>{r.adrenalineMg} mg</Val>
+              <Note>0.01 mg/kg, 1:10 000</Note>
+            </Row>
+            <Row letter="F" label="Fluids">
+              <Val>{r.fluidBolusMl.low}–{r.fluidBolusMl.high} mL bolus</Val>
+              <Note>10–20 mL/kg</Note>
+            </Row>
+            <Row letter="E" label="Extra-glottic device">
+              <Val>Size per weight</Val>
+              <Note>The source slide gives no numeric sizing chart — check the device's own weight-based sizing chart for the exact size.</Note>
+            </Row>
+            <Row letter="L" label="Lightening (Defibrillation)">
+              <Val>{r.defibJoules.low}–{r.defibJoules.high} J</Val>
+              <Note>2–4 joules/kg</Note>
+            </Row>
+            <Row letter="S" label="Sugar">
+              <Val>{r.dextroseMl} mL of 12.5% solution</Val>
+              <Note>1 mL/kg</Note>
+            </Row>
+            <Row letter="M" label="Morphine">
+              <Val>{r.morphineMg} mg</Val>
+              <Note>0.1 mg/kg</Note>
             </Row>
           </>
         )}

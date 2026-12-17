@@ -139,9 +139,19 @@ export default function QuizScreen() {
         );
       })}
       {selected !== null && (
-        <Pressable onPress={nextQuestion} style={[styles.primaryButton, { backgroundColor: colors.accent }]}>
-          <Text style={styles.primaryButtonText}>{qIndex + 1 < questions.length ? 'Next question' : 'See results'}</Text>
-        </Pressable>
+        <>
+          {q.explanation && (
+            <View style={[styles.explanationBox, { backgroundColor: colors.card, borderColor: colors.border }]}>
+              <Text style={[styles.explanationLabel, { color: colors.accent }]}>
+                {selected === q.correctIndex ? '✓ Correct — why' : '✗ Not quite — why'}
+              </Text>
+              <Text style={{ color: colors.text, fontSize: 13, lineHeight: 19, marginTop: 4 }}>{q.explanation}</Text>
+            </View>
+          )}
+          <Pressable onPress={nextQuestion} style={[styles.primaryButton, { backgroundColor: colors.accent }]}>
+            <Text style={styles.primaryButtonText}>{qIndex + 1 < questions.length ? 'Next question' : 'See results'}</Text>
+          </Pressable>
+        </>
       )}
     </View>
   );
@@ -158,6 +168,8 @@ const styles = StyleSheet.create({
   option: { padding: 14, borderRadius: 10, borderWidth: StyleSheet.hairlineWidth, marginBottom: 10 },
   primaryButton: { paddingVertical: 14, borderRadius: 10, alignItems: 'center', marginTop: 10 },
   primaryButtonText: { color: '#FFFFFF', fontWeight: '700', fontSize: 15 },
+  explanationBox: { borderRadius: 10, borderWidth: StyleSheet.hairlineWidth, padding: 12, marginTop: 4 },
+  explanationLabel: { fontSize: 12, fontWeight: '800' },
   card: { borderRadius: 10, borderWidth: StyleSheet.hairlineWidth, padding: 14, marginBottom: 16 },
   cardLine: { fontSize: 14, marginBottom: 4 },
 });
