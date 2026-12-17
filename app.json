@@ -28,7 +28,8 @@
       "expo-router"
     ],
     "experiments": {
-      "typedRoutes": true
+      "typedRoutes": true,
+      "baseUrl": "/Mettrio-EMC"
     },
     "splash": {
       "backgroundColor": "#0F766E",
