@@ -14,7 +14,12 @@ export default function DrugsScreen() {
 
   const data = useMemo(() => {
     let list = MEDICATIONS;
-    if (scope !== 'ALL') list = list.filter((m) => m.scope === scope);
+    if (scope === 'ALS') {
+      // ALS scope of practice includes everything ECT covers, plus ALS-only drugs.
+      list = list.filter((m) => m.scope === 'ALS' || m.scope === 'ECT');
+    } else if (scope !== 'ALL') {
+      list = list.filter((m) => m.scope === scope);
+    }
     if (query.trim()) {
       const q = query.trim().toLowerCase();
       list = list.filter((m) => m.name.toLowerCase().includes(q) || m.classification.toLowerCase().includes(q));
@@ -37,7 +42,7 @@ export default function DrugsScreen() {
     );
   };
 
-  const alsCount = MEDICATIONS.filter((m) => m.scope === 'ALS').length;
+  const alsCount = MEDICATIONS.filter((m) => m.scope === 'ALS' || m.scope === 'ECT').length;
   const ectCount = MEDICATIONS.filter((m) => m.scope === 'ECT').length;
   const ilsCount = MEDICATIONS.filter((m) => m.scope === 'ILS').length;
 

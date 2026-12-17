@@ -39,7 +39,11 @@ function joinOrText(val: string | string[] | undefined): string {
 
 function inScope(itemScope: string | undefined, scope: Scope): boolean {
   if (scope === 'ALL' || !itemScope) return true;
-  return itemScope === scope || itemScope === 'ALL';
+  if (itemScope === scope || itemScope === 'ALL') return true;
+  // ALS scope of practice covers everything ECT does, plus ALS-only content,
+  // so an ALS-scope quiz/deck can also draw on ECT-scope items.
+  if (scope === 'ALS' && itemScope === 'ECT') return true;
+  return false;
 }
 
 export interface QuizQuestion {
