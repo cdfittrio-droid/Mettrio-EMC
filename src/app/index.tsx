@@ -35,13 +35,13 @@ export default function HomeScreen() {
     },
     {
       title: 'Protocols',
-      subtitle: `${PROTOCOLS.length} treatment guidelines — ALS & ECT`,
+      subtitle: `${PROTOCOLS.length} treatment guidelines — ALS, ECT & ILS`,
       enabled: true,
       onPress: () => router.push('/protocols'),
     },
     {
       title: 'Drug Formulary',
-      subtitle: `${MEDICATIONS.length} medications — ALS & ECT`,
+      subtitle: `${MEDICATIONS.length} medications — ALS, ECT & ILS`,
       enabled: true,
       onPress: () => router.push('/drugs'),
     },

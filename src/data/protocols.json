@@ -1,1 +1,1331 @@
-[{"id": "primary-survey", "title": "The Primary Survey", "scope": "ALL", "summary": "A systematic approach ensuring optimal and rapid assessment of all life-threatening concerns.", "sections": [{"heading": "HHAABCDE Approach", "lines": ["HAZARDS: Assess the scene and environment for any hazards toward the practitioner, emergency care practitioners, patient(s) and bystanders. Attempt to mitigate/eliminate any hazards present.", "HELLO: Assess responsiveness using the AVPU Score.", "HELP: Request Advanced Life Support or alternative resources (Police, Fire and Rescue, etc.) as required for the safety and care of the patient(s).", "AIRWAY: Assess airway patency and ensure an open, maintained and protected airway, place patient into a neutral position and ensure manual control of C-spine as indicated.", "BREATHING: Assess for presence and quality (Rate, Rhythm, Depth) of breathing, ensuring optimal ventilation and supplemental oxygenation administration as indicated.", "CIRCULATION: Assess for presence and quality (Rate, Rhythm, Volume) of the pulse, perform a quick BP assessment, stop any severe haemorrhaging.", "DEFIBRILLATION/DISABILITY: Assess for the need and provide automated external OR manual defibrillation as indicated. Assess the trauma patient for the possibly disabling injury involving the brain, spine or limbs.", "EXPOSURE: Expose the patient whilst maintaining their dignity and examine the patient for any unfound injury or occult bleeding (internal/external).", "CHEST EXAMINATION: Auscultate, Percuss, Palpate and Inspect the chest for any abnormalities."]}], "notes": ["The approach to the unconscious patient should follow the principles set out by the American Heart Association and determined as the best approach through research collected and analysed by the International Liaison Committee on Resuscitation.", "In order to minimize delays to the start of chest compressions the CABC (Circulation/Chest Compressions, Airway, Breathing, Circulation) approach should be used.", "The Primary Survey is usually followed by the Secondary Survey."], "source": "Advanced Life Support (ALS) Protocols \u2013 Namibia, NECPA/HPCNA, Revised 2022, Clinical Treatment Guidelines & Emergency Care Technician (ECT) Protocols \u2013 Namibia, NECPA/HPCNA, Final draft, Clinical Treatment Guidelines"}, {"id": "secondary-survey", "title": "The Secondary Survey & On-going Assessment", "scope": "ALL", "summary": "Vital signs, physical examination (head-to-toe) and patient history, with ongoing reassessment.", "sections": [{"heading": "Systematic Approach", "lines": ["VITAL SIGNS: Assess all vital signs for a base line and continue regular reassessment as indicated by the condition of the patient.", "HISTORY: Perform a detailed examination of the patient and family history following the pneumonic CAMP(crenso)LE and ensure accurate documentation.", "HEAD-TO-TOE PHYSICAL ASSESSMENT: Perform a complete Medical or Trauma Head-to-Toe, as is appropriate, and ensure accurate documentation."]}, {"heading": "On-going Assessment", "lines": ["Reassessment of the patient's primary survey and vital signs are essential in determining the progressive condition of the patient and the benefit of any treatment provided.", "As such, follow-up assessments are expected for all patients in the care of the emergency care technician.", "Timing of follow-up assessments is at the discretion of the practitioner and should be of a clinically sound justification."]}], "source": "Advanced Life Support (ALS) Protocols \u2013 Namibia, NECPA/HPCNA, Revised 2022, Clinical Treatment Guidelines & Emergency Care Technician (ECT) Protocols \u2013 Namibia, NECPA/HPCNA, Final draft, Clinical Treatment Guidelines"}, {"id": "airway-management", "title": "Airway Management", "scope": "ALL", "summary": "Flowchart from primary survey through basic manoeuvres to advanced/surgical airway escalation.", "sections": [{"heading": "Assess Primary Survey and Respiratory Patency", "lines": ["Adequate \u2192 Supplemental O2 as indicated \u2192 Provide further management.", "Inadequate \u2192 Basic Airway Manoeuvres (OPA or NPA) \u2192 Bag-Valve-Mask Ventilation as indicated."]}, {"heading": "Patent Airway", "lines": ["Oxygenation & Ventilation.", "Predicted Clinical Course.", "Consider Extraglottic device OR Consider ETT."]}, {"heading": "Obstructed Airway", "lines": ["See Foreign Body Airway Obstruction Protocol.", "Consider Emergency Needle Cricothyroidotomy & Request ALS, OR Consider Surgical Cricothyroidotomy."]}, {"heading": "Then", "lines": ["Continue Further Management as indicated.", "Transport to the Nearest Facility."]}], "notes": ["Monitoring of ECG and SpO2 are essential during placement of Advanced Airway Devices.", "Basic airway manoeuvres and adjuncts must be used prior to placement of Advanced Airway Devices.", "Maintain manual C-Spine immobilisation for patients with a suspected spinal injury.", "Consider emergency needle or surgical cricothyroidotomy for failure to place an advanced airway, Basic techniques and ventilation (Failed Airway), in which case request ALS assistance."], "source": "Advanced Life Support (ALS) Protocols \u2013 Namibia, NECPA/HPCNA, Revised 2022, Clinical Treatment Guidelines & Emergency Care Technician (ECT) Protocols \u2013 Namibia, NECPA/HPCNA, Final draft, Clinical Treatment Guidelines"}, {"id": "fbao-adult-child", "title": "Foreign Body Airway Obstruction \u2014 Adult/Child", "scope": "ALL", "summary": "Conscious choking patient: encourage coughing \u2192 alternating back blows/abdominal thrusts \u2192 unconscious \u2192 CPR + AED (updated to the 2025 AHA Guidelines for CPR and ECC, Mettrio's followed CPR standard).", "sections": [{"heading": "Hazards; Check responsiveness & Breathing", "lines": ["Conscious \u2192 Not Choking \u2192 Continue further assessment and treatment as indicated.", "Conscious \u2192 Choking \u2192 Encourage the patient to cough. Call for help early \u2014 severe obstruction can progress quickly to cardiac arrest."]}, {"heading": "Choking \u2014 Coughing / No Coughing", "lines": ["Coughing effectively \u2192 Continue coughing until FBAO removed.", "Cough ineffective / severe obstruction \u2192 Give 5 back blows, then 5 abdominal thrusts (Heimlich manoeuvre). Repeat this 5-and-5 alternating cycle until the obstruction clears or the person becomes unresponsive.", "Late pregnancy, or rescuer cannot encircle the abdomen \u2192 Use 5 chest thrusts in place of abdominal thrusts.", "FBAO Removed \u2192 continue further assessment and treatment as indicated."]}, {"heading": "Collapse / Unconscious", "lines": ["Call ALS and get AED.", "30 Chest Compressions.", "Open Airway, Check in mouth for a visible object \u2014 give 2 breaths.", "Provide Automated / Manual Defibrillation as indicated."]}], "source": "American Heart Association 2025 Guidelines for CPR and ECC (Mettrio's followed CPR standard) \u2014 updates the back-blow/abdominal-thrust sequence of the original Resuscitation Council of Southern Africa algorithm, as reproduced verbatim in both the NECPA/HPCNA ALS and ECT Protocols, as transcribed in the NECPA/HPCNA ALS and ECT Protocols", "images": ["fbao-adult-child-1"]}, {"id": "fbao-infant", "title": "Foreign Body Airway Obstruction \u2014 Infant", "scope": "ALL", "summary": "Back slaps and chest thrusts (never abdominal thrusts) alternating with mouth checks; CPR if unresponsive.", "sections": [{"heading": "Hazards; Hello", "lines": ["Responsive \u2192 Look inside mouth for FBAO.", "Unresponsive \u2192 Begin CPR."]}, {"heading": "Look Inside Mouth for FBAO", "lines": ["Visible \u2192 Perform finger sweep under direct visualisation.", "Removes FBAO? Yes \u2192 Continue further management as indicated.", "Removes FBAO? No \u2192 Unresponsive at any point \u2192 Begin CPR; otherwise Repeat.", "Not Visible \u2192 Five Back Slaps \u2014 head in downward position."]}, {"heading": "After Five Back Slaps", "lines": ["Look inside mouth for visible FBAO.", "Visible (Yes) \u2192 Repeat the cycle (finger sweep / continue as above).", "Not Visible (No) \u2192 Five Chest Thrusts \u2014 head in downward position \u2192 Look inside mouth again \u2192 repeat cycle."]}], "source": "Advanced Life Support (ALS) Protocols \u2013 Namibia, NECPA/HPCNA, Revised 2022, Clinical Treatment Guidelines & Emergency Care Technician (ECT) Protocols \u2013 Namibia, NECPA/HPCNA, Final draft, Clinical Treatment Guidelines", "images": ["fbao-infant-1"], "notes": ["Checked against the 2025 ILCOR/AHA international update: your existing back-slaps-alternating-with-chest-thrusts sequence already matches the current global guidance for infant FBAO \u2014 no change needed here.", "One related item from that same update worth flagging: for infant chest compressions specifically (not FBAO), the 2-finger technique is no longer recommended internationally \u2014 only the heel-of-one-hand or 2-thumb-encircling techniques are. Some of your own uploaded lecture material still lists 2-finger as an option (pre-2025 guidance); worth confirming with your programme whether NECPA has updated this."]}, {"id": "anaphylaxis", "title": "Anaphylaxis", "scope": "ALL", "summary": "Graded Mild / Moderate / Severe management \u2014 adrenaline and promethazine as early as possible.", "sections": [{"heading": "Primary Survey \u2014 ECG, SpO2, Vital Signs, History", "lines": ["Mild: Rash, itching. NO difficulty breathing or itching of throat. Normotensive.", "Moderate: Rash, itching, wheezing, throat irritation/tightening, swelling. Normotensive.", "Severe: Rash, itching, airway compromise, wheezing OR stridor & swelling. Hypotension."]}, {"heading": "Mild", "lines": ["Supplemental Oxygen as indicated.", "Treat as per Moderate or Severe should the condition progress/worsen."]}, {"heading": "Moderate", "lines": ["High Concentration Oxygen.", "\u03b22 Nebulisation & Consider addition of Ipratropium Bromide.", "IMI Adrenaline every 15-20 min \u2014 Ad = 0.5mg, Ch = 0.01mg/kg.", "IMI Promethazine once \u2014 Ad = 25mg, >12yrs = 25mg, 6-12yrs = 12.5mg, 2-5yrs = 6.25mg.", "IVI Access \u2014 Consider administration of Crystalloid Fluids at 500ml Boluses and reassessment.", "Corticosteroids \u2014 Methylprednisolone Ad = 125mg, Ch = 1mg/kg, OR Hydrocortisone Ad = 200-500mg, Ch = 5mg/kg."]}, {"heading": "Severe", "lines": ["Airway Management.", "High Concentration Oxygen.", "\u03b22 Nebulisation & Consider addition of Ipratropium Bromide.", "Administer IMI Adrenaline every 15-20 min \u2014 Ad = 0.5mg, Ch = 0.01mg/kg.", "IMI Promethazine once \u2014 Ad = 25mg, >12yrs = 25mg, 6-12yrs = 12.5mg, 2-5yrs = 6.25mg.", "IVI Access \u2014 Consider administration of Crystalloid Fluids at 500ml Boluses and reassessment.", "Corticosteroids \u2014 Methylprednisolone Ad = 125mg, Ch = 1mg/kg, OR Hydrocortisone Ad = 200-500mg, Ch = 5mg/kg."]}, {"heading": "Then", "lines": ["Treat any further complicating medical conditions."]}], "notes": ["Initiate transport as EARLY AS POSSIBLE in the treatment process and request Advanced Life Support (ALS) to meet you en route.", "Adrenaline and Promethazine should be administered as early as possible in treatment (ideally in the primary survey)."], "source": "Advanced Life Support (ALS) Protocols \u2013 Namibia, NECPA/HPCNA, Revised 2022, Clinical Treatment Guidelines & Emergency Care Technician (ECT) Protocols \u2013 Namibia, NECPA/HPCNA, Final draft, Clinical Treatment Guidelines", "images": ["anaphylaxis-official-1"]}, {"id": "asthma", "title": "Asthma \u2014 Mild / Moderate / Severe", "scope": "ALL", "summary": "Graded bronchospasm management from nebulised \u03b22 alone through adrenaline + magnesium sulphate in severe cases.", "sections": [{"heading": "Primary Survey \u2014 Monitor, SpO2, Vitals, History", "lines": ["Grades: Mild / Moderate / Severe."]}, {"heading": "Mild", "lines": ["Supplemental Oxygen.", "\u03b22 UDV Nebulisation.", "Consider: Ipratropium Bromide & IV Access.", "Monitor for deterioration."]}, {"heading": "Moderate", "lines": ["Supplemental Oxygen.", "\u03b22 UDV + Ipratropium Bromide.", "Initiate IV Access. Fluid and rate patient dependent.", "Corticosteroids \u2014 Methylprednisolone Ad = 125mg, Ch = 1mg/kg, OR Hydrocortisone Ad = 200-500mg, Ch = 5mg/kg.", "Consider Magnesium Sulphate \u2014 Ad = 1-2g diluted IVI SLOW, Ch = 25-50mg/kg diluted IVI SLOW."]}, {"heading": "Severe", "lines": ["Supplemental Oxygen.", "\u03b22 UDV + Ipratropium Bromide.", "Initiate IV Access. Fluid and rate patient dependent.", "Adrenaline IMI every 20min \u2014 Ad = 0.3mg (Tot. Max 0.01mg/kg), Ch = 0.01mg/kg (0.3mg max single), Total Max of 3 doses.", "Corticosteroids \u2014 Methylprednisolone Ad = 125mg, Ch = 1mg/kg, OR Hydrocortisone Ad = 200-500mg, Ch = 5mg/kg.", "Magnesium Sulphate \u2014 Ad = 1-2g diluted IVI SLOW, Ch = 25-50mg/kg diluted IVI SLOW."]}], "notes": ["Consider repeat administration of \u03b22 &/or Ipratropium Bromide Nebulisation as per the drug formulary.", "Initiate early transport and request of ALS in severe Asthma."], "source": "Advanced Life Support (ALS) Protocols \u2013 Namibia, NECPA/HPCNA, Revised 2022, Clinical Treatment Guidelines & Emergency Care Technician (ECT) Protocols \u2013 Namibia, NECPA/HPCNA, Final draft, Clinical Treatment Guidelines"}, {"id": "pulmonary-oedema", "title": "Pulmonary Oedema", "scope": "ALL", "summary": "High-flow O2, reposition, GTN first-line, morphine if GTN fails to relieve.", "sections": [{"heading": "Primary Survey", "lines": ["High % Oxygen.", "Monitor, SpO2.", "Call ALS."]}, {"heading": "Then", "lines": ["Reposition patient & Consider Assist Ventilation as indicated.", "Initiate IV Access \u2014 Crystalloid TKVO.", "GTN \u2014 1 tablet/spray every 5 min (max 3 doses).", "If no response to GTN: Consider Morphine \u2014 1-1.5mg increments slowly, repeat as indicated."]}], "notes": ["Early ALS and Transport must be considered.", "Ensure High concentration of Oxygen and assist ventilation in severe cases."], "source": "Advanced Life Support (ALS) Protocols \u2013 Namibia, NECPA/HPCNA, Revised 2022, Clinical Treatment Guidelines & Emergency Care Technician (ECT) Protocols \u2013 Namibia, NECPA/HPCNA, Final draft, Clinical Treatment Guidelines"}, {"id": "rsi", "title": "Rapid Sequence Intubation (RSI)", "scope": "ALS", "summary": "ALS-only advanced airway procedure: preparation, pre-oxygenation, induction + paralysis, placement, post-intubation management.", "sections": [{"heading": "Assess Need", "lines": ["BSI.", "ETT indicated.", "Contraindications.", "Inadequate access.", "Entrapped patient.", "Difficult / failure (predicted).", "Airway opened & maintained."]}, {"heading": "Preparation (whilst pre-oxygenating)", "lines": ["Establish large IV line.", "Assemble equipment for ETI.", "Position patient, practitioner and equipment."]}, {"heading": "Pre-oxygenation", "lines": ["8 Vital Capacity breaths.", "High flow O2 for 2-3 min."]}, {"heading": "Positioning", "lines": ["Patient's head & neck in sniffing position.", "180\u00ba access to patient's head.", "C-spine in neutral position."]}, {"heading": "Paralysis with Induction", "lines": ["Induction agent administered.", "Paralytic agent administered."]}, {"heading": "Placement", "lines": ["ETT (30 sec after Suxamethonium).", "Assess depth.", "Confirm ETT (visual & EtCO2 / EDD)."]}, {"heading": "Post Intubation Management", "lines": ["Bolus.", "Maintenance Infusion."]}, {"heading": "Plan for Failure", "lines": ["Alternative devices \u2014 have ready at every step."]}, {"heading": "Note", "lines": ["Induction: Etomidate (0.1-0.3mg/kg); Ketamine (2mg/kg).", "Paralytic: Suxamethonium (2mg/kg) OR Rocuronium (0.6mg/kg) OR Vecuronium (0.1mg/kg).", "Drug combination is dependent on patient's condition."]}], "notes": ["RSI, the RSI medication guide and post-intubation sedation are ALS (Paramedic) scope only \u2014 not in the ECT scope of practice."], "source": "Advanced Life Support (ALS) Protocols \u2013 Namibia, NECPA/HPCNA, Revised 2022, Clinical Treatment Guidelines"}, {"id": "rsi-medication-guide", "title": "RSI Medication Guide", "scope": "ALS", "summary": "Onset/duration/side-effects and haemodynamic-stability guidance for each RSI drug, adult and paediatric dosing by Broselow weight band.", "sections": [{"heading": "Onset, Duration, Key Side Effect", "lines": ["Fentanyl 0.02-0.03mcg/kg \u2014 onset 30sec, duration 2-4hrs \u2014 hypotension & respiratory depression.", "Atropine 0.02mg/kg (max 0.5mg) \u2014 onset 2-16min, duration 2-3hrs \u2014 tachycardia.", "Lignocaine 1.5mg/kg \u2014 onset 45-90sec, duration 7-30min \u2014 bradycardia.", "Ketamine 1-2mg/kg stable / 0.5-1mg/kg unstable \u2014 onset 45-60sec, duration 10-20min \u2014 hypertension & increased secretions.", "Etomidate 0.3mg/kg \u2014 onset 15-45sec, duration 3-12min \u2014 adrenal suppression & seizures.", "Suxamethonium 1-2mg/kg \u2014 onset 30-60sec, duration 6-10min \u2014 malignant hyperthermia & hyperkalaemia.", "Rocuronium 0.6-1.2mg/kg \u2014 onset 1-2min, duration 30-67min \u2014 long-duration paralysis."]}, {"heading": "Haemodynamic Stability Guidance", "lines": ["Fentanyl \u2014 Recommended (not routine) if stable; NOT recommended if unstable.", "Atropine \u2014 Recommended in both stable and unstable patients.", "Lignocaine \u2014 Not routine in either stable or unstable patients.", "Ketamine \u2014 Recommended in both stable and unstable patients.", "Etomidate \u2014 Recommended in both stable and unstable patients.", "Suxamethonium \u2014 Recommended if stable; not recommended if unstable AND Rocuronium is available.", "Rocuronium \u2014 Recommended in both stable and unstable patients."]}], "source": "Advanced Life Support (ALS) Protocols \u2013 Namibia, NECPA/HPCNA, Revised 2022, Clinical Treatment Guidelines"}, {"id": "post-intubation-sedation", "title": "Post-Intubation Sedation Protocol", "scope": "ALS", "summary": "Morphine/Midazolam infusion as first line, Ketamine infusion if haemodynamically unstable.", "sections": [{"heading": "Maintain Analgesia & Sedation", "lines": ["Morphine & Midazolam 50mg/50mg + 50ml NS.", "Bolus 0.05mg/kg.", "Rate 0.05-0.1mg/kg/hr (70kg Adult = 5ml/hr)."]}, {"heading": "Haemodynamically Unstable", "lines": ["Ketamine 200mg/50ml NS.", "0.5mg/kg Bolus.", "Rate 0.5mg/kg/hr (70kg Adult = 9ml/hr)."]}, {"heading": "Transport Time", "lines": ["If receiving facility is <20 min away, consider IV bolus.", "If receiving facility is >20 min away, consider infusion."]}], "source": "Advanced Life Support (ALS) Protocols \u2013 Namibia, NECPA/HPCNA, Revised 2022, Clinical Treatment Guidelines"}, {"id": "acs", "title": "Acute Coronary Syndrome", "scope": "ALL", "summary": "Aspirin + Clopidogrel, IV access, GTN (unless right-ventricular AMI), morphine if pain persists.", "sections": [{"heading": "Primary Survey", "lines": ["Supplemental Oxygen.", "Monitor ECG, SpO2.", "Call ALS."]}, {"heading": "Then", "lines": ["Reposition patient \u2014 Comfort.", "Calm and Reassure patient.", "Check for possible right ventricular infarction.", "Administer 300mg Aspirin; Chewed, crushed or dissolved.", "Administer 300mg Clopidogrel; swallowed with water.", "Initiate IV Therapy \u2014 Left sided AMI: TKVO. Right sided AMI: Consider SMALL fluid challenges and reassess.", "Administer GTN (LV infarct) \u2014 1 tablet / spray every 5 min (max 3 doses).", "If no pain relief after GTN: Morphine \u2014 3-5mg bolus SLOW IVI."]}], "notes": ["Early ALS and Transport must be considered ASAP.", "ECT scope: Clopidogrel administered after consultation with cardiologist where possible. ALS scope: no such consultation requirement is stated in the document.", "Transport/consultation with Cardiac Facility where possible.", "GTN is Contraindicated in Right Ventricular AMI.", "Recommended to have IV access PRIOR to GTN administration."], "source": "Advanced Life Support (ALS) Protocols \u2013 Namibia, NECPA/HPCNA, Revised 2022, Clinical Treatment Guidelines & Emergency Care Technician (ECT) Protocols \u2013 Namibia, NECPA/HPCNA, Final draft, Clinical Treatment Guidelines"}, {"id": "tachycardia", "title": "Cardiac Arrhythmia Management: Tachycardia", "scope": "ALS", "summary": "Resuscitation Council of Southern Africa Tachycardia Management Algorithm \u2014 vagal manoeuvres/adenosine/amiodarone (stable) vs synchronised cardioversion (unstable).", "sections": [{"heading": "Assessment", "lines": ["AIRWAY: Open, maintain and protect as necessary.", "BREATHING: Administer oxygen if required. Target Saturation 94-98%. Ventilate if necessary.", "CIRCULATION: Assess pulse, blood pressure and perfusion. Attach ECG monitor, pulse oximeter and vital signs monitor if available.", "DRIP: Establish IV access.", "ECG RHYTHM: Run rhythm strip to confirm dysrhythmia. 12 lead ECG if possible. Identify and treat underlying causes.", "SPECIALIST MEDICAL ADVICE SHOULD BE SOUGHT WHENEVER POSSIBLE.", "SIGNS OF INSTABILITY: Hypotension. Acutely altered mental state. Signs of shock. Ischaemic chest discomfort. Acute heart failure.", "TACHYCARDIA: HR > 150/min (*See Paediatric Tachycardia Rates)."]}, {"heading": "Stable \u2014 Narrow Complex Tachycardia (Supraventricular Tachycardia, HR > 150/min with QRS < 0.12 sec)", "lines": ["VAGAL STIMULATION (NOT if varying R-R intervals / Atrial fibrillation) \u2014 Preferable: Valsalva (Modified). Alternatives: Ice water applied to face; Coughing/Breath-holding; Carotid Sinus Massage (C/I if bruits, CVS disease, elderly).", "If ineffective \u2192 ADENOSINE (NOT if varying R-R intervals/Atrial fibrillation) 6mg IV rapidly, then 12mg after 1-2min PRN. Alternatives (esp. irregular rhythms): BB or CCB.", "If ineffective \u2192 AMIODARONE 150mg in 5% D/W over 10 minutes IV (15mg/min) then 1mg/min infusion. Alternatives (esp. irregular rhythms): BB or CCB."]}, {"heading": "Stable \u2014 Wide Complex Tachycardia (Ventricular Tachycardia, generally HR > 150/min with QRS > 0.12 sec)", "lines": ["AMIODARONE 150mg in 5% D/W over 10 min IV (15 mg/min), then 1 mg/min infusion.", "If Torsades de Pointes \u2192 Defibrillation (Asynchronous) + Magnesium (2g IV over 10min) + Correct Electrolytes and consider toxins/drugs."]}, {"heading": "Unstable \u2014 Synchronised Cardioversion", "lines": ["Consider procedural sedation.", "Start with 100J initially (monophasic or biphasic).", "Paediatric: start 0.5-1J/kg then 2J/kg (Max 4J/kg)."]}, {"heading": "Paediatric Tachycardia Rates & Doses", "lines": ["Narrow complex > 180 child / > 220 infant, QRS < 0.08sec. Wide complex > 200, QRS > 0.08 sec.", "Adenosine 0.1mg/kg rapidly, followed by 0.2mg/kg.", "Amiodarone 5mg/kg over 20-60min (max 300mg).", "Magnesium 50mg/kg."]}], "notes": ["*BB = Beta Blockers, *CCB = Calcium Channel Blockers.", "Specialist medical advice should be sought whenever possible.", "ECT scope does not include pharmacological tachycardia management \u2014 request ALS."], "source": "Resuscitation Council of Southern Africa algorithm, as reproduced verbatim in both the NECPA/HPCNA ALS and ECT Protocols", "images": ["tachycardia-algorithm-1"]}, {"id": "bradycardia", "title": "Cardiac Arrhythmia Management: Bradycardia", "scope": "ALS", "summary": "Resuscitation Council of Southern Africa Bradycardia Management Algorithm \u2014 atropine/adrenaline/pacing in adults; CPR-first approach in unstable paediatrics.", "sections": [{"heading": "Assessment", "lines": ["AIRWAY: Open, maintain and protect as necessary.", "BREATHING: Administer oxygen if required. Target Saturation 94-98%. Ventilate if necessary.", "CIRCULATION: Assess pulse, blood pressure and perfusion. Attach ECG monitor, pulse oximeter and vital signs monitor if available.", "DRIP: Establish IV access.", "ECG RHYTHM: Run rhythm strip to confirm dysrhythmia. 12 lead ECG if possible. Identify and treat underlying causes.", "SPECIALIST MEDICAL ADVICE SHOULD BE SOUGHT WHENEVER POSSIBLE.", "SIGNS OF INSTABILITY: Hypotension. Acutely altered mental state. Signs of shock. Ischaemic chest discomfort. Acute heart failure."]}, {"heading": "Adult \u2014 Bradycardia HR < 50/min, Unstable", "lines": ["ATROPINE (Exclude Hypoxia/Hypothermia/Head injury) 0.5mg IV bolus, can repeat every 3-5 minutes, up to 3mg.", "If ineffective \u2192 ADRENALINE (0.05\u00b5g/kg/min \u2192 0.5\u00b5g/kg/min infusion) OR TRANSCUTANEOUS PACING.", "If still ineffective \u2192 Transvenous pacing; High dose Insulin (1 U/kg if BB or CCB overdose); Glucagon (if BB or CCB overdose)."]}, {"heading": "Paediatric \u2014 Bradycardia HR < 60/min despite effective oxygenation and ventilation, Unstable", "lines": ["START CPR: 1 Rescuer = 30 compressions : 2 breaths. 2 Rescuers = 15 compressions : 2 breaths.", "Give ADRENALINE 0.1 ml/kg IV of 1:10,000 dilution (Max 1mg) every 3-5 minutes.", "If vagal tone or 1st-degree AV block \u2192 ATROPINE 0.02mg/kg IV (Maximum 0.5mg).", "If still bradycardic \u2192 CONSIDER PACING."]}, {"heading": "Look for and treat contributory causes of Bradycardia", "lines": ["Hypoxia. Hypothermia. Head Injury. Hyperkalaemia. Heart Block. Hydrogen Ion (Acidosis). Hypotension.", "Toxins (e.g. organophosphates). Therapeutic Agents (e.g. beta blocker overdose or calcium channel blocker overdose)."]}], "notes": ["*BB = Beta Blockers, *CCB = Calcium Channel Blockers.", "Specialist medical advice should be sought whenever possible.", "ECT scope does not include pharmacological bradycardia management \u2014 request ALS."], "source": "Resuscitation Council of Southern Africa algorithm, as reproduced verbatim in both the NECPA/HPCNA ALS and ECT Protocols", "images": ["bradycardia-algorithm-1"]}, {"id": "cardiac-arrest-basic", "title": "Cardiac Arrest Management: Basic Life Support", "scope": "ALL", "summary": "Basic Life Support Algorithm \u2014 hazards, responsiveness, compressions, breaths, defibrillation. Updated to the 2025 AHA Guidelines for CPR and ECC, Mettrio's followed CPR standard.", "sections": [{"heading": "Hazards / Hello / Help", "lines": ["HAZARDS: Ensure the scene is safe. Don appropriate PPE.", "HELLO: Unresponsive? Not breathing or only gasping? Pulse? \u2192 No Pulse or not sure. Pulse rate <60/min in children and infants.", "HELP: Call for assistance and AED/Defibrillator. (Emergency No: ___)"]}, {"heading": "Has Pulse and Breathing", "lines": ["Place in recovery position \u2192 Check for continued breathing \u2192 Reassess continuously."]}, {"heading": "Has Pulse but No Effective Breathing", "lines": ["Give rescue breaths \u2014 Adult: every 6 seconds. Child: every 3 seconds. Infant: every 2 seconds \u2192 Reassess continuously.", "Recheck pulse every 2 minutes; start CPR if no pulse is found.", "If opioid overdose is suspected, give an opioid antagonist (e.g. naloxone) if available, without delaying rescue breaths."]}, {"heading": "No Pulse / Not Sure", "lines": ["START CHEST COMPRESSIONS: Compress the chest fast (100-120/min). Push hard \u2014 depth at least 5cm but not more than 6cm (2-2.4 inches) | Ensure full chest recoil | Minimise interruptions.", "BREATHS: Attempt 2 breaths at 1 breath/second (with O2 if available) after every 30 compressions. Adult ratio 30:2 | Children/Infants 30:2 (2-rescuer 15:2). Continue until AED/Defibrillator arrives.", "If unable/unwilling to perform breaths, do continuous compressions until equipment arrives.", "If opioid overdose is suspected, consider an opioid antagonist (e.g. naloxone) without interrupting high-quality CPR.", "Attach AED/Defibrillator immediately \u2192 Analyse Rhythm."]}, {"heading": "Shock Advised (VF/VT)", "lines": ["Give 1 Shock \u2014 Monophasic 360J, Biphasic 120-360J, Paediatric 4J/kg, AED energy \u2014 factory preset.", "\u2192 Immediately resume CPR starting with compressions. Continue for 2 minutes or until the AED re-analyses."]}, {"heading": "No Shock Advised (PEA/Asystole)", "lines": ["If signs of life present \u2192 monitor and provide post-ROSC care.", "If absent \u2192 continue CPR.", "\u2192 Immediately resume CPR starting with compressions. Continue for 2 minutes or until the AED re-analyses."]}], "source": "American Heart Association 2025 Guidelines for CPR and ECC (Mettrio's followed CPR standard) \u2014 builds on the original Resuscitation Council of Southern Africa algorithm, as reproduced verbatim in both the NECPA/HPCNA ALS and ECT Protocols, as transcribed in the NECPA/HPCNA ALS and ECT Protocols (ECT document titles this \"Cardiac Arrest Management: Basic\")", "images": ["bls-algorithm-1"], "notes": ["The adult/paediatric and in-/out-of-hospital Chains of Survival are now one unified chain per AHA 2025: prevention & preparedness \u2192 recognition & activation \u2192 high-quality CPR \u2192 defibrillation \u2192 advanced resuscitation \u2192 post-arrest care \u2192 recovery."]}, {"id": "cardiac-arrest-advanced", "title": "Advanced Cardiac Arrest Algorithm (Adult & Paediatric)", "scope": "ALL", "summary": "BLS flow plus high-quality CPR metrics, IV/IO access, antiarrhythmics and adrenaline, and the reversible-causes checklist. Updated to the 2025 AHA Guidelines for CPR and ECC, Mettrio's followed CPR standard.", "sections": [{"heading": "Hazards / Hello / Help", "lines": ["HAZARDS: Ensure the scene is safe.", "HELLO: Unresponsive? Not breathing or only gasping? Pulse?", "HELP: Call for assistance and AED/Defibrillator.", "No Pulse or not sure. Pulse rate <60 in children and infants."]}, {"heading": "Has Pulse and Breathing / No Effective Breathing", "lines": ["Has Pulse and Breathing \u2192 Place in recovery position \u2192 Check for continued breathing \u2192 Reassess continuously.", "Has Pulse but No Effective Breathing \u2192 Give rescue breaths \u2014 Adult: every 6 seconds. Child: every 3 seconds. Infant: every 2 seconds \u2192 Reassess continuously. Recheck pulse every 2 minutes.", "If opioid overdose is suspected at any point, give an opioid antagonist (e.g. naloxone) if available, without delaying ventilation/CPR."]}, {"heading": "Start Chest Compressions / Breaths", "lines": ["Compress the chest fast (100-120/min). Push hard \u2014 depth at least 5cm but not more than 6cm (2-2.4 inches) | Ensure full chest recoil | Minimise interruptions.", "Attempt 2 breaths at 1 breath/second (with O2 if available) after every 30 compressions. Adult ratio 30:2 | Children/Infants 30:2 (2-rescuer 15:2). Continue until AED/Defibrillator arrives.", "If unable to perform breaths, do continuous compressions until equipment arrives."]}, {"heading": "High Quality CPR", "lines": ["Compression rate 100-120 per minute, depth 5-6cm (2-2.4 inches).", "Avoid excessive ventilation.", "1 breath every 6 seconds if advanced airway in place.", "Change or switch compressors every two minutes.", "Use continuous waveform capnography to confirm and monitor advanced airway placement; consider arterial monitoring."]}, {"heading": "Advanced Considerations", "lines": ["Correct contributory causes.", "IV access is the preferred first attempt; use IO if IV cannot be obtained quickly. Take ABG/VBG.", "Give high levels of FiO2 and consider advanced airway (ET intubation or supraglottic) if required.", "Continuous chest compressions after advanced airway in place.", "Consider Adrenaline and antiarrhythmics (VF/pVT): Adrenaline 1mg every 3-5 min (0.01mg/kg in paediatrics) \u2014 remains the standard and only recommended vasopressor. Amiodarone 300mg followed by 150mg (5mg/kg in paediatrics). OR Lignocaine 1.5mg/kg initial, followed by 0.5mg/kg (max 3mg/kg).", "Sodium bicarbonate, calcium and magnesium are not given routinely \u2014 reserve for specific indications (e.g. known hyperkalaemia, hypomagnesaemia, or toxicologic arrest)."]}, {"heading": "Attach AED/Defibrillator Immediately \u2192 Analyse Rhythm", "lines": ["Shock Advised (VF/pVT) \u2192 Give 1 Shock \u2014 Monophasic 360J, Biphasic 120-360J, Paediatric 4J/kg, AED energy \u2014 factory preset \u2192 Immediately resume CPR starting with compressions. Continue for 2 minutes. Administer Adrenaline as soon as vascular access obtained.", "No Shock Advised (PEA/Asystole) \u2192 If signs of life present, monitor and provide post-ROSC care; if absent, continue CPR \u2192 Immediately resume CPR starting with compressions. Continue for 2 minutes.", "Refractory VF/pVT after 3+ shocks \u2192 continue standard single-pad defibrillation, high-quality CPR and antiarrhythmics; double-sequential or vector-change defibrillation is not recommended for routine use \u2014 evidence of added benefit remains insufficient."]}, {"heading": "Contributory Causes", "lines": ["Hypoxia. Hypovolaemia. Hydrogen Ion (Acidosis). Hypo/Hyperkalaemia. Hypoglycaemia. Hypothermia.", "Tension Pneumothorax. Tamponade (Cardiac). Thrombosis (Coronary). Thrombosis (Pulmonary). Toxins. Trauma."]}, {"heading": "Additional Considerations", "lines": ["Mechanical CPR devices are not used routinely \u2014 no evidence of benefit over high-quality manual CPR.", "VA-ECMO might be considered in appropriate centres when available.", "Ultrasound can be considered as a diagnostic and procedural tool where training and resources exist."]}], "source": "American Heart Association 2025 Guidelines for CPR and ECC (Mettrio's followed CPR standard) \u2014 builds on the original Resuscitation Council of Southern Africa algorithm, as reproduced verbatim in both the NECPA/HPCNA ALS and ECT Protocols, as transcribed in the NECPA/HPCNA ALS and ECT Protocols (document titles this page \"Advanced Cardiac Life Support\" / \"Advanced Cardiac Arrest Algorithm \u2013 Adult and Paediatric\")", "images": ["aca-algorithm-1"], "notes": ["The adult/paediatric and in-/out-of-hospital Chains of Survival are now one unified chain per AHA 2025: prevention & preparedness \u2192 recognition & activation \u2192 high-quality CPR \u2192 defibrillation \u2192 advanced resuscitation \u2192 post-arrest care \u2192 recovery."]}, {"id": "post-cardiac-arrest-care", "title": "Post Cardiac Arrest Care (Return of Spontaneous Circulation)", "scope": "ALL", "summary": "A-B-C-D-E-F/G-H structured approach after ROSC: airway, breathing, circulation, differential diagnosis, evaluation, temperature/glucose/neuro management.", "sections": [{"heading": "A \u2014 Airway Management", "lines": ["Open and maintain.", "Intubate if required.", "Use capnography when available."]}, {"heading": "B \u2014 Breathing Support", "lines": ["If required, ventilate every 6 seconds.", "Target normoxia; oxygen saturation 94-98%.", "Target normocarbia (CO2 35-45mmHg).", "Apply protective lung ventilation when appropriate.", "Suggested Initial Ventilation: Tidal Vol of 6ml/kg (ideal weight); PEEP of \u22655cmH2O; Target pH of >7.20."]}, {"heading": "C \u2014 Circulatory Control", "lines": ["Maintain and monitor perfusion.", "Initially target SBP > 90mmHg (MAP > 65mmHg).", "Urine output.", "Lactate levels.", "Advanced monitoring: Monitor HR, BP, capillary refill. Consider appropriate fluid administration. Consider inotrope infusion.", "Inotrope Administration: Start Adrenaline at 0.05\u00b5g/kg/min and titrate to effect."]}, {"heading": "D \u2014 Differential Diagnosis (Search for Contributory Causes)", "lines": ["Hypoxia. Hypovolaemia. Hypo/hyperkalaemia. Hydrogen Ion imbalance (Acidosis). Hypoglycaemia. Hypothermia.", "Tension Pneumothorax. Tamponade (Cardiac). Thrombosis (Coronary). Thrombosis (Pulmonary). Toxins and drugs. Trauma."]}, {"heading": "E \u2014 Evaluation", "lines": ["12 lead ECG (including right-sided).", "Coronary angiography if arrest of suspected cardiac origin.", "Early Reperfusion if indicated (especially STEMI or LBBB).", "Continuous ECG monitoring.", "Haemodynamic monitoring.", "Appropriate Laboratory investigations."]}, {"heading": "Unresponsive Pathway \u2014 F: 'Freezing' (Targeted Temperature Management)", "lines": ["Using established cooling strategies and existing protocols.", "Maintain a constant targeted T\u00b0 between 32-36\u00b0C for >24 hours.", "Monitor glucose, electrolytes (especially K, Ca, Mg, PO4), and Haemodynamic status.", "Rewarm at 0.25\u00b0C per hour.", "Avoid rebound hyperthermia (T\u00b0 > 37.5\u00b0C)."]}, {"heading": "Responsive Pathway \u2014 G: Glucose Control", "lines": ["Maintain blood glucose at 8-10 mmol/l.", "Avoid hypoglycaemia."]}, {"heading": "Responsive Pathway \u2014 H: Head/Neuro Evaluation", "lines": ["Treat seizures aggressively.", "Consider EEG monitoring.", "Consider brain imaging.", "Delay prognostication for at least 72 hours post-normothermia."]}], "source": "Resuscitation Council of Southern Africa algorithm, as reproduced verbatim in both the NECPA/HPCNA ALS and ECT Protocols", "images": ["post-cardiac-arrest-care-1"]}, {"id": "newborn-resuscitation", "title": "Resuscitation of the Newborn / Neonate", "scope": "ALL", "summary": "The \"Golden Minute\" algorithm \u2014 warm, dry, stimulate, assess, ventilate, compress, drugs \u2014 with pre-ductal SpO2 targets by minute.", "sections": [{"heading": "Birth \u2014 Term gestation? Breathing? Good Tone?", "lines": ["Yes to all \u2192 Cry/breathe well & good tone \u2192 Routine Care with Mother.", "No \u2192 Provide warmth. Clear airway if necessary. Dry and stimulate (Don't dry if <30 weeks \u2014 Wrap preterm baby's torso in plastic bag). Note the time."]}, {"heading": "Assess Breathing/Crying and/or Heart Rate", "lines": ["If ongoing Respiratory Distress \u2192 consider CPAP.", "If gasping, apnoeic or HR <100 \u2192 start ventilating (see below)."]}, {"heading": "HR < 100 / Gasping / Apnoeic", "lines": ["Start ventilating with room air (Rate: 30-40/min).", "Use oxygen if preterm, starting at 30-40%.", "Connect to pulse oximeter if available, avoid hyperoxia.", "Ensure chest rise with each breath.", "Oxygen Administration: Use blended O2 if available to achieve targeted pre-ductal sats. Alternatively: Bag with no O2 \u2248 21%; Bag with O2 \u2248 40%; Bag with O2 + Reservoir \u2248 100%.", "If chest NOT moving \u2014 M: Mask seal adequate? O: Obstruction? (Secretions/Positional) V: Ventilate more firmly? I: Intubate if needed? N: Nasal choanal atresia? G: Gastric distension?", "Assess breathing, heart rate and sats/colour every 30-60 seconds."]}, {"heading": "HR < 100", "lines": ["Ventilate with supplemental oxygen as required.", "Assess breathing, heart rate and sats/colour every 30-60 seconds \u2192 if HR drops below 60, proceed below."]}, {"heading": "HR < 60", "lines": ["Continue ventilating with supplemental oxygen as required.", "Consider intubation.", "Start chest compressions with coordinated ventilation (3 compressions : 1 breath). Each cycle should take 2 seconds.", "Assess breathing, heart rate and sats/colour \u2192 if HR remains below 60, proceed below."]}, {"heading": "HR Remains < 60", "lines": ["Continue compressions and ventilation.", "Give 0.1-0.3 ml/kg Adrenaline IV (1:10,000 dilution) \u2014 1 ml/kg Adrenaline ETT (1:10,000 dilution) ONLY if no IV access.", "May repeat Adrenaline IV after 3-5 min.", "Correct hypovolaemia if necessary (10ml/kg NS IV over 5-10 min).", "Consider pneumothorax / Check glucose."]}, {"heading": "Normal Pre-Ductal SpO2 Targets After Birth (right hand or ear)", "lines": ["1 min: >60%. 2 min: >65%. 3 min: >70%. 4 min: >75%. 5 min: >80%. >10 min: 90-95%."]}, {"heading": "Post-Resuscitation Care", "lines": ["Maintain normothermia 36.5\u00b0-37.5\u00b0C.", "Consider Induced Hypothermia where available, according to protocol.", "If ongoing respiratory distress \u2014 consider nasal CPAP and surfactant as required, according to protocol.", "Maintain sats 90-95%."]}], "notes": ["The whole algorithm runs within the \"Golden Minute\" \u2014 the first 60 seconds from birth \u2014 while maintaining normothermia throughout."], "source": "Resuscitation Council of Southern Africa algorithm, as reproduced verbatim in both the NECPA/HPCNA ALS and ECT Protocols", "images": ["newborn-resus-algorithm-1"]}, {"id": "shock", "title": "Shock \u2014 Hypovolaemic / Cardiogenic / Neurogenic / Septic", "scope": "ALL", "summary": "Four shock categories, each with fluid resuscitation targets and adrenaline-infusion fallback (last resort, not for cardiogenic shock).", "sections": [{"heading": "Primary Survey", "lines": ["Supplemental Oxygen.", "Monitor ECG, SpO2.", "Call ALS."]}, {"heading": "Then", "lines": ["Assess Vital Signs and History.", "Initiate IV / IO access as indicated."]}, {"heading": "Hypovolaemic Shock", "lines": ["Initiate treatment of the cause of hypovolaemia (Haemorrhagic & or Metabolic).", "IF SBP <80-90mmHg: IV Saline 0.9% or Ringer's Lactate Bolus 500ml.", "REASSESS: Vital signs. Chest Exam. HGT. Treatment of the cause of fluid losses."]}, {"heading": "Cardiogenic Shock", "lines": ["Begin treating the cause. Request ALS as indicated.", "IV Saline 0.9% TKVO (1ml/min).", "Monitoring of ECG continuously."]}, {"heading": "Neurogenic Shock", "lines": ["Spinal immobilization as indicated. Request ALS as indicated.", "IF BP <90 SYSTOLIC: IV Saline 0.9% or Ringer's Lactate Bolus 500ml.", "REASSESS: Vital signs. Chest Exam. Treatment of the cause of fluid losses."]}, {"heading": "Septic Shock", "lines": ["IF BP <90 SYSTOLIC: IV Saline 0.9% or Ringer's Lactate Bolus 500ml.", "Monitor ECG continuously.", "REASSESS: Vital signs. Chest Exam. HGT."]}, {"heading": "All Four Categories", "lines": ["Consider adrenaline infusion (SBP <70mmHg & NO CONTRAINDICATION)."]}], "notes": ["Adrenaline infusions are not well recommended for cardiogenic shock and as such should be a last resort.", "Continue further management as indicated, continuously monitor BP and other Vital Signs.", "Transport as early as possible, ALS to meet en route."], "source": "Advanced Life Support (ALS) Protocols \u2013 Namibia, NECPA/HPCNA, Revised 2022, Clinical Treatment Guidelines & Emergency Care Technician (ECT) Protocols \u2013 Namibia, NECPA/HPCNA, Final draft, Clinical Treatment Guidelines"}, {"id": "seizures", "title": "Seizures", "scope": "ALL", "summary": "Protect/position, treat hypoglycaemia if present, benzodiazepine during active convulsions only, or magnesium sulphate for eclamptic seizures.", "sections": [{"heading": "Primary Survey", "lines": ["Protect head, prevent injury & keep lateral.", "Supplemental Oxygen, Monitor ECG, SpO2."]}, {"heading": "Then", "lines": ["Assess Vital Signs and History.", "Assess HGT & treat Hypoglycaemia if indicated.", "Assess for and treat other causes of seizure."]}, {"heading": "Administer Diazepam (during active convulsions)", "lines": ["Ad = 5mg slow IVI, repeat as indicated every 2-5min (Max 20mg) OR Rectal 10mg (Max: 20mg).", "Ch = 0.2mg/kg slow IVI, repeat as indicated every 2-5min (Max <5yrs = 5mg & >5yrs = 10mg) OR Rectal <3yrs \u2014 5mg and >3yrs 10mg once."]}, {"heading": "Lorazepam Adults (ALS scope)", "lines": ["2-4mg IVI slowly. Additional 4mg if needed after 10 min.", "Child (0.005-0.1mg/kg slowly IVI) in status epilepticus. Repeat after 10 min if needed."]}, {"heading": "Midazolam Adults (ALS scope)", "lines": ["0.15mg/kg IVI; max 0.3mg/kg.", "Child: 0.15mg/kg IVI; 0.4-1mg/kg Rectally; 0.4mg/kg Nasally/Buccally."]}, {"heading": "Convulsions of Toxaemia of Pregnancy \u2014 Magnesium Sulphate (ECT dosing)", "lines": ["Bolus: 4g of a 20% solution (4g/8ml + 12ml sterile water for injection = 20% solution) administered SLOWLY IVI at 1ml/min.", "Infusion: 1-2g per hour: add 2g/4ml in 200ml sodium chloride 0.9% administered at a rate NOT exceeding 3ml per minute."]}, {"heading": "Convulsions of Toxaemia of Pregnancy \u2014 Magnesium Sulphate (ALS dosing)", "lines": ["Bolus: 2-4g of a 10% solution (1g/2ml + 8ml sterile water for injection = 10% solution) administered SLOWLY IVI not exceeding 1.5ml per minute.", "Infusion: 3g (3x1g/2ml) in 200ml sodium chloride 0.9% administered at a rate NOT exceeding 3ml per minute."]}], "notes": ["Lorazepam and Midazolam for seizure control are ALS scope only \u2014 ECT uses Diazepam or Magnesium Sulphate (eclampsia)."], "source": "Advanced Life Support (ALS) Protocols \u2013 Namibia, NECPA/HPCNA, Revised 2022, Clinical Treatment Guidelines & Emergency Care Technician (ECT) Protocols \u2013 Namibia, NECPA/HPCNA, Final draft, Clinical Treatment Guidelines"}, {"id": "massive-bleeding", "title": "Massive Bleeding Management", "scope": "ALS", "summary": "Haemorrhage control, shock-index-guided resuscitation, and Tranexamic Acid (TXA) for qualifying traumatic/obstetric/GI/epistaxis bleeding.", "sections": [{"heading": "Control Bleeding", "lines": ["Control visible extensive bleeding \u2014 conventional methods, wound packing, application of limb tourniquets & pelvic binder.", "Assess ABC, establish degree of blood loss & shock stage.", "Provide supplemental Oxygen as required.", "Control bleeding non-invasive measures: PPH \u2014 attempt oxytocin or other uterotonics if available. Severe GI Bleeding \u2014 attempt fluid resuscitation. Severe epistaxis \u2014 rhino-rapid if available."]}, {"heading": "Access & Resuscitation", "lines": ["Establishment of IV or IO access \u2014 recommended larger bore IV cannula for fluid resuscitation as required.", "Bolus Ringer's Lactate 500ml, maintain haemodynamic state \u2014 SBP 85 to 90mmHg, Tachycardia <110, SpO2 >95%, ETCO2 >35mmHg.", "Prevent hypothermia at all costs, maintain normothermic temperature.", "Inform receiving facility of need for blood transfusion. Whole blood & Plasma (1:1)."]}, {"heading": "TXA \u2014 If Invasive Measures Completed", "lines": ["If invasive (direct active haemorrhage control) & less invasive measures have been completed, administer TXA: 1g slowly over 10 minutes in Ringer's Lactate or Sodium Chloride.", "Second dose ONLY if bleeding persists & after fluid resuscitation \u2014 1g over 8 hours."]}, {"heading": "TXA Indications", "lines": ["Haemorrhagic Shock States \u2014 Shock Index Score > 1.0.", "One or more amputations, penetrating/blunt torso or abdominal trauma & evidence of severe bleeding (<3 hours from injury), BP<90mmHg, HR>110bpm.", "Severe post-partum haemorrhage (<3 hours of delivery).", "Severe GI bleeding.", "Severe epistaxis."]}], "notes": ["Massive Bleeding Management / TXA appears only in the ALS document \u2014 outside ECT scope of practice."], "source": "Advanced Life Support (ALS) Protocols \u2013 Namibia, NECPA/HPCNA, Revised 2022, Clinical Treatment Guidelines"}, {"id": "declaration-of-death", "title": "Declaration of Death", "scope": "ALL", "summary": "Criteria for obvious death, criteria for declaration in its absence, and termination-of-resuscitation requirements (ALS practitioner only).", "sections": [{"heading": "1. Obvious Death", "lines": ["Decapitation.", "Mortal disfigurement.", "Generalized, extensive full thickness burns illustrated by general charring of tissues.", "Morbid Lividity.", "Putrefaction (Decay).", "Rigor Mortis."]}, {"heading": "2. Criteria for Declaration in Absence of Obvious Death", "lines": ["Death may be declared ONLY if ALL conditions below are found and have been considered in relation to hypothermia, poisoning and drug overdose:", "No palpable pulses are present and;", "No audible heart sounds are heard on auscultation and;", "No spontaneous breathing has occurred in the last 5 minutes and;", "Asystole is found in leads I, II, III AND has been recorded by printing a strip and;", "Absence of the oculocephalic reflex and;", "Bilateral fixed dilated pupils are present and;", "Absent gag and corneal reflexes."]}, {"heading": "3. Termination of Resuscitation", "lines": ["Further, should the ALS practitioner wish to terminate cardiopulmonary resuscitative efforts, the following must be adhered to:", "Intravenous therapy lines are correctly placed and;", "If an advanced airway is used (ETT or extraglottic airway) it must be correctly placed and confirmed and;", "There is NO hypothermia, poisoning or drug overdose and;", "A minimum of two rounds of ACLS medications have been administered and;", "ALL conditions laid out under point 2 have been met.", "Should any of the above be present, the ALS practitioner may contact a MO to discuss the termination of resuscitation and declaration."]}], "notes": ["A patient may be declared dead by an emergency care practitioner (ALS) under the above stated requirements.", "IT IS HIGHLY RECOMMENDED THAT THE ALS PRACTITIONER CONTACTS ANOTHER PARAMEDIC OR MO PRIOR TO DECLARATION OF A PATIENT FOR CONSULTATION PURPOSES."], "source": "Advanced Life Support (ALS) Protocols \u2013 Namibia, NECPA/HPCNA, Revised 2022, Clinical Treatment Guidelines & Emergency Care Technician (ECT) Protocols \u2013 Namibia, NECPA/HPCNA, Final draft, Clinical Treatment Guidelines"}]
+[
+  {
+    "id": "primary-survey",
+    "title": "The Primary Survey",
+    "scope": "ALL",
+    "summary": "A systematic approach ensuring optimal and rapid assessment of all life-threatening concerns.",
+    "sections": [
+      {
+        "heading": "HHAABCDE Approach",
+        "lines": [
+          "HAZARDS: Assess the scene and environment for any hazards toward the practitioner, emergency care practitioners, patient(s) and bystanders. Attempt to mitigate/eliminate any hazards present.",
+          "HELLO: Assess responsiveness using the AVPU Score.",
+          "HELP: Request Advanced Life Support or alternative resources (Police, Fire and Rescue, etc.) as required for the safety and care of the patient(s).",
+          "AIRWAY: Assess airway patency and ensure an open, maintained and protected airway, place patient into a neutral position and ensure manual control of C-spine as indicated.",
+          "BREATHING: Assess for presence and quality (Rate, Rhythm, Depth) of breathing, ensuring optimal ventilation and supplemental oxygenation administration as indicated.",
+          "CIRCULATION: Assess for presence and quality (Rate, Rhythm, Volume) of the pulse, perform a quick BP assessment, stop any severe haemorrhaging.",
+          "DEFIBRILLATION/DISABILITY: Assess for the need and provide automated external OR manual defibrillation as indicated. Assess the trauma patient for the possibly disabling injury involving the brain, spine or limbs.",
+          "EXPOSURE: Expose the patient whilst maintaining their dignity and examine the patient for any unfound injury or occult bleeding (internal/external).",
+          "CHEST EXAMINATION: Auscultate, Percuss, Palpate and Inspect the chest for any abnormalities."
+        ]
+      }
+    ],
+    "notes": [
+      "The approach to the unconscious patient should follow the principles set out by the American Heart Association and determined as the best approach through research collected and analysed by the International Liaison Committee on Resuscitation.",
+      "In order to minimize delays to the start of chest compressions the CABC (Circulation/Chest Compressions, Airway, Breathing, Circulation) approach should be used.",
+      "The Primary Survey is usually followed by the Secondary Survey."
+    ],
+    "source": "Advanced Life Support (ALS) Protocols – Namibia, NECPA/HPCNA, Revised 2022, Clinical Treatment Guidelines & Emergency Care Technician (ECT) Protocols – Namibia, NECPA/HPCNA, Final draft, Clinical Treatment Guidelines"
+  },
+  {
+    "id": "secondary-survey",
+    "title": "The Secondary Survey & On-going Assessment",
+    "scope": "ALL",
+    "summary": "Vital signs, physical examination (head-to-toe) and patient history, with ongoing reassessment.",
+    "sections": [
+      {
+        "heading": "Systematic Approach",
+        "lines": [
+          "VITAL SIGNS: Assess all vital signs for a base line and continue regular reassessment as indicated by the condition of the patient.",
+          "HISTORY: Perform a detailed examination of the patient and family history following the pneumonic CAMP(crenso)LE and ensure accurate documentation.",
+          "HEAD-TO-TOE PHYSICAL ASSESSMENT: Perform a complete Medical or Trauma Head-to-Toe, as is appropriate, and ensure accurate documentation."
+        ]
+      },
+      {
+        "heading": "On-going Assessment",
+        "lines": [
+          "Reassessment of the patient's primary survey and vital signs are essential in determining the progressive condition of the patient and the benefit of any treatment provided.",
+          "As such, follow-up assessments are expected for all patients in the care of the emergency care technician.",
+          "Timing of follow-up assessments is at the discretion of the practitioner and should be of a clinically sound justification."
+        ]
+      }
+    ],
+    "source": "Advanced Life Support (ALS) Protocols – Namibia, NECPA/HPCNA, Revised 2022, Clinical Treatment Guidelines & Emergency Care Technician (ECT) Protocols – Namibia, NECPA/HPCNA, Final draft, Clinical Treatment Guidelines"
+  },
+  {
+    "id": "airway-management",
+    "title": "Airway Management",
+    "scope": "ALL",
+    "summary": "Flowchart from primary survey through basic manoeuvres to advanced/surgical airway escalation.",
+    "sections": [
+      {
+        "heading": "Assess Primary Survey and Respiratory Patency",
+        "lines": [
+          "Adequate → Supplemental O2 as indicated → Provide further management.",
+          "Inadequate → Basic Airway Manoeuvres (OPA or NPA) → Bag-Valve-Mask Ventilation as indicated."
+        ]
+      },
+      {
+        "heading": "Patent Airway",
+        "lines": [
+          "Oxygenation & Ventilation.",
+          "Predicted Clinical Course.",
+          "Consider Extraglottic device OR Consider ETT."
+        ]
+      },
+      {
+        "heading": "Obstructed Airway",
+        "lines": [
+          "See Foreign Body Airway Obstruction Protocol.",
+          "Consider Emergency Needle Cricothyroidotomy & Request ALS, OR Consider Surgical Cricothyroidotomy."
+        ]
+      },
+      {
+        "heading": "Then",
+        "lines": [
+          "Continue Further Management as indicated.",
+          "Transport to the Nearest Facility."
+        ]
+      }
+    ],
+    "notes": [
+      "Monitoring of ECG and SpO2 are essential during placement of Advanced Airway Devices.",
+      "Basic airway manoeuvres and adjuncts must be used prior to placement of Advanced Airway Devices.",
+      "Maintain manual C-Spine immobilisation for patients with a suspected spinal injury.",
+      "Consider emergency needle or surgical cricothyroidotomy for failure to place an advanced airway, Basic techniques and ventilation (Failed Airway), in which case request ALS assistance."
+    ],
+    "source": "Advanced Life Support (ALS) Protocols – Namibia, NECPA/HPCNA, Revised 2022, Clinical Treatment Guidelines & Emergency Care Technician (ECT) Protocols – Namibia, NECPA/HPCNA, Final draft, Clinical Treatment Guidelines"
+  },
+  {
+    "id": "fbao-adult-child",
+    "title": "Foreign Body Airway Obstruction — Adult/Child",
+    "scope": "ALL",
+    "summary": "Conscious choking patient: encourage coughing → alternating back blows/abdominal thrusts → unconscious → CPR + AED (updated to the 2025 AHA Guidelines for CPR and ECC, Mettrio's followed CPR standard).",
+    "sections": [
+      {
+        "heading": "Hazards; Check responsiveness & Breathing",
+        "lines": [
+          "Conscious → Not Choking → Continue further assessment and treatment as indicated.",
+          "Conscious → Choking → Encourage the patient to cough. Call for help early — severe obstruction can progress quickly to cardiac arrest."
+        ]
+      },
+      {
+        "heading": "Choking — Coughing / No Coughing",
+        "lines": [
+          "Coughing effectively → Continue coughing until FBAO removed.",
+          "Cough ineffective / severe obstruction → Give 5 back blows, then 5 abdominal thrusts (Heimlich manoeuvre). Repeat this 5-and-5 alternating cycle until the obstruction clears or the person becomes unresponsive.",
+          "Late pregnancy, or rescuer cannot encircle the abdomen → Use 5 chest thrusts in place of abdominal thrusts.",
+          "FBAO Removed → continue further assessment and treatment as indicated."
+        ]
+      },
+      {
+        "heading": "Collapse / Unconscious",
+        "lines": [
+          "Call ALS and get AED.",
+          "30 Chest Compressions.",
+          "Open Airway, Check in mouth for a visible object — give 2 breaths.",
+          "Provide Automated / Manual Defibrillation as indicated."
+        ]
+      }
+    ],
+    "source": "American Heart Association 2025 Guidelines for CPR and ECC (Mettrio's followed CPR standard) — updates the back-blow/abdominal-thrust sequence of the original Resuscitation Council of Southern Africa algorithm, as reproduced verbatim in both the NECPA/HPCNA ALS and ECT Protocols, as transcribed in the NECPA/HPCNA ALS and ECT Protocols",
+    "images": [
+      "fbao-adult-child-1"
+    ]
+  },
+  {
+    "id": "fbao-infant",
+    "title": "Foreign Body Airway Obstruction — Infant",
+    "scope": "ALL",
+    "summary": "Back slaps and chest thrusts (never abdominal thrusts) alternating with mouth checks; CPR if unresponsive.",
+    "sections": [
+      {
+        "heading": "Hazards; Hello",
+        "lines": [
+          "Responsive → Look inside mouth for FBAO.",
+          "Unresponsive → Begin CPR."
+        ]
+      },
+      {
+        "heading": "Look Inside Mouth for FBAO",
+        "lines": [
+          "Visible → Perform finger sweep under direct visualisation.",
+          "Removes FBAO? Yes → Continue further management as indicated.",
+          "Removes FBAO? No → Unresponsive at any point → Begin CPR; otherwise Repeat.",
+          "Not Visible → Five Back Slaps — head in downward position."
+        ]
+      },
+      {
+        "heading": "After Five Back Slaps",
+        "lines": [
+          "Look inside mouth for visible FBAO.",
+          "Visible (Yes) → Repeat the cycle (finger sweep / continue as above).",
+          "Not Visible (No) → Five Chest Thrusts — head in downward position → Look inside mouth again → repeat cycle."
+        ]
+      }
+    ],
+    "source": "Advanced Life Support (ALS) Protocols – Namibia, NECPA/HPCNA, Revised 2022, Clinical Treatment Guidelines & Emergency Care Technician (ECT) Protocols – Namibia, NECPA/HPCNA, Final draft, Clinical Treatment Guidelines",
+    "images": [
+      "fbao-infant-1"
+    ],
+    "notes": [
+      "Checked against the 2025 ILCOR/AHA international update: your existing back-slaps-alternating-with-chest-thrusts sequence already matches the current global guidance for infant FBAO — no change needed here.",
+      "One related item from that same update worth flagging: for infant chest compressions specifically (not FBAO), the 2-finger technique is no longer recommended internationally — only the heel-of-one-hand or 2-thumb-encircling techniques are. Some of your own uploaded lecture material still lists 2-finger as an option (pre-2025 guidance); worth confirming with your programme whether NECPA has updated this."
+    ]
+  },
+  {
+    "id": "anaphylaxis",
+    "title": "Anaphylaxis",
+    "scope": "ALL",
+    "summary": "Graded Mild / Moderate / Severe management — adrenaline and promethazine as early as possible.",
+    "sections": [
+      {
+        "heading": "Primary Survey — ECG, SpO2, Vital Signs, History",
+        "lines": [
+          "Mild: Rash, itching. NO difficulty breathing or itching of throat. Normotensive.",
+          "Moderate: Rash, itching, wheezing, throat irritation/tightening, swelling. Normotensive.",
+          "Severe: Rash, itching, airway compromise, wheezing OR stridor & swelling. Hypotension."
+        ]
+      },
+      {
+        "heading": "Mild",
+        "lines": [
+          "Supplemental Oxygen as indicated.",
+          "Treat as per Moderate or Severe should the condition progress/worsen."
+        ]
+      },
+      {
+        "heading": "Moderate",
+        "lines": [
+          "High Concentration Oxygen.",
+          "β2 Nebulisation & Consider addition of Ipratropium Bromide.",
+          "IMI Adrenaline every 15-20 min — Ad = 0.5mg, Ch = 0.01mg/kg.",
+          "IMI Promethazine once — Ad = 25mg, >12yrs = 25mg, 6-12yrs = 12.5mg, 2-5yrs = 6.25mg.",
+          "IVI Access — Consider administration of Crystalloid Fluids at 500ml Boluses and reassessment.",
+          "Corticosteroids — Methylprednisolone Ad = 125mg, Ch = 1mg/kg, OR Hydrocortisone Ad = 200-500mg, Ch = 5mg/kg."
+        ]
+      },
+      {
+        "heading": "Severe",
+        "lines": [
+          "Airway Management.",
+          "High Concentration Oxygen.",
+          "β2 Nebulisation & Consider addition of Ipratropium Bromide.",
+          "Administer IMI Adrenaline every 15-20 min — Ad = 0.5mg, Ch = 0.01mg/kg.",
+          "IMI Promethazine once — Ad = 25mg, >12yrs = 25mg, 6-12yrs = 12.5mg, 2-5yrs = 6.25mg.",
+          "IVI Access — Consider administration of Crystalloid Fluids at 500ml Boluses and reassessment.",
+          "Corticosteroids — Methylprednisolone Ad = 125mg, Ch = 1mg/kg, OR Hydrocortisone Ad = 200-500mg, Ch = 5mg/kg."
+        ]
+      },
+      {
+        "heading": "Then",
+        "lines": [
+          "Treat any further complicating medical conditions."
+        ]
+      }
+    ],
+    "notes": [
+      "Initiate transport as EARLY AS POSSIBLE in the treatment process and request Advanced Life Support (ALS) to meet you en route.",
+      "Adrenaline and Promethazine should be administered as early as possible in treatment (ideally in the primary survey)."
+    ],
+    "source": "Advanced Life Support (ALS) Protocols – Namibia, NECPA/HPCNA, Revised 2022, Clinical Treatment Guidelines & Emergency Care Technician (ECT) Protocols – Namibia, NECPA/HPCNA, Final draft, Clinical Treatment Guidelines",
+    "images": [
+      "anaphylaxis-official-1"
+    ]
+  },
+  {
+    "id": "asthma",
+    "title": "Asthma — Mild / Moderate / Severe",
+    "scope": "ALL",
+    "summary": "Graded bronchospasm management from nebulised β2 alone through adrenaline + magnesium sulphate in severe cases.",
+    "sections": [
+      {
+        "heading": "Primary Survey — Monitor, SpO2, Vitals, History",
+        "lines": [
+          "Grades: Mild / Moderate / Severe."
+        ]
+      },
+      {
+        "heading": "Mild",
+        "lines": [
+          "Supplemental Oxygen.",
+          "β2 UDV Nebulisation.",
+          "Consider: Ipratropium Bromide & IV Access.",
+          "Monitor for deterioration."
+        ]
+      },
+      {
+        "heading": "Moderate",
+        "lines": [
+          "Supplemental Oxygen.",
+          "β2 UDV + Ipratropium Bromide.",
+          "Initiate IV Access. Fluid and rate patient dependent.",
+          "Corticosteroids — Methylprednisolone Ad = 125mg, Ch = 1mg/kg, OR Hydrocortisone Ad = 200-500mg, Ch = 5mg/kg.",
+          "Consider Magnesium Sulphate — Ad = 1-2g diluted IVI SLOW, Ch = 25-50mg/kg diluted IVI SLOW."
+        ]
+      },
+      {
+        "heading": "Severe",
+        "lines": [
+          "Supplemental Oxygen.",
+          "β2 UDV + Ipratropium Bromide.",
+          "Initiate IV Access. Fluid and rate patient dependent.",
+          "Adrenaline IMI every 20min — Ad = 0.3mg (Tot. Max 0.01mg/kg), Ch = 0.01mg/kg (0.3mg max single), Total Max of 3 doses.",
+          "Corticosteroids — Methylprednisolone Ad = 125mg, Ch = 1mg/kg, OR Hydrocortisone Ad = 200-500mg, Ch = 5mg/kg.",
+          "Magnesium Sulphate — Ad = 1-2g diluted IVI SLOW, Ch = 25-50mg/kg diluted IVI SLOW."
+        ]
+      }
+    ],
+    "notes": [
+      "Consider repeat administration of β2 &/or Ipratropium Bromide Nebulisation as per the drug formulary.",
+      "Initiate early transport and request of ALS in severe Asthma."
+    ],
+    "source": "Advanced Life Support (ALS) Protocols – Namibia, NECPA/HPCNA, Revised 2022, Clinical Treatment Guidelines & Emergency Care Technician (ECT) Protocols – Namibia, NECPA/HPCNA, Final draft, Clinical Treatment Guidelines"
+  },
+  {
+    "id": "pulmonary-oedema",
+    "title": "Pulmonary Oedema",
+    "scope": "ALL",
+    "summary": "High-flow O2, reposition, GTN first-line, morphine if GTN fails to relieve.",
+    "sections": [
+      {
+        "heading": "Primary Survey",
+        "lines": [
+          "High % Oxygen.",
+          "Monitor, SpO2.",
+          "Call ALS."
+        ]
+      },
+      {
+        "heading": "Then",
+        "lines": [
+          "Reposition patient & Consider Assist Ventilation as indicated.",
+          "Initiate IV Access — Crystalloid TKVO.",
+          "GTN — 1 tablet/spray every 5 min (max 3 doses).",
+          "If no response to GTN: Consider Morphine — 1-1.5mg increments slowly, repeat as indicated."
+        ]
+      }
+    ],
+    "notes": [
+      "Early ALS and Transport must be considered.",
+      "Ensure High concentration of Oxygen and assist ventilation in severe cases."
+    ],
+    "source": "Advanced Life Support (ALS) Protocols – Namibia, NECPA/HPCNA, Revised 2022, Clinical Treatment Guidelines & Emergency Care Technician (ECT) Protocols – Namibia, NECPA/HPCNA, Final draft, Clinical Treatment Guidelines"
+  },
+  {
+    "id": "rsi",
+    "title": "Rapid Sequence Intubation (RSI)",
+    "scope": "ALS",
+    "summary": "ALS-only advanced airway procedure: preparation, pre-oxygenation, induction + paralysis, placement, post-intubation management.",
+    "sections": [
+      {
+        "heading": "Assess Need",
+        "lines": [
+          "BSI.",
+          "ETT indicated.",
+          "Contraindications.",
+          "Inadequate access.",
+          "Entrapped patient.",
+          "Difficult / failure (predicted).",
+          "Airway opened & maintained."
+        ]
+      },
+      {
+        "heading": "Preparation (whilst pre-oxygenating)",
+        "lines": [
+          "Establish large IV line.",
+          "Assemble equipment for ETI.",
+          "Position patient, practitioner and equipment."
+        ]
+      },
+      {
+        "heading": "Pre-oxygenation",
+        "lines": [
+          "8 Vital Capacity breaths.",
+          "High flow O2 for 2-3 min."
+        ]
+      },
+      {
+        "heading": "Positioning",
+        "lines": [
+          "Patient's head & neck in sniffing position.",
+          "180º access to patient's head.",
+          "C-spine in neutral position."
+        ]
+      },
+      {
+        "heading": "Paralysis with Induction",
+        "lines": [
+          "Induction agent administered.",
+          "Paralytic agent administered."
+        ]
+      },
+      {
+        "heading": "Placement",
+        "lines": [
+          "ETT (30 sec after Suxamethonium).",
+          "Assess depth.",
+          "Confirm ETT (visual & EtCO2 / EDD)."
+        ]
+      },
+      {
+        "heading": "Post Intubation Management",
+        "lines": [
+          "Bolus.",
+          "Maintenance Infusion."
+        ]
+      },
+      {
+        "heading": "Plan for Failure",
+        "lines": [
+          "Alternative devices — have ready at every step."
+        ]
+      },
+      {
+        "heading": "Note",
+        "lines": [
+          "Induction: Etomidate (0.1-0.3mg/kg); Ketamine (2mg/kg).",
+          "Paralytic: Suxamethonium (2mg/kg) OR Rocuronium (0.6mg/kg) OR Vecuronium (0.1mg/kg).",
+          "Drug combination is dependent on patient's condition."
+        ]
+      }
+    ],
+    "notes": [
+      "RSI, the RSI medication guide and post-intubation sedation are ALS (Paramedic) scope only — not in the ECT scope of practice."
+    ],
+    "source": "Advanced Life Support (ALS) Protocols – Namibia, NECPA/HPCNA, Revised 2022, Clinical Treatment Guidelines"
+  },
+  {
+    "id": "rsi-medication-guide",
+    "title": "RSI Medication Guide",
+    "scope": "ALS",
+    "summary": "Onset/duration/side-effects and haemodynamic-stability guidance for each RSI drug, adult and paediatric dosing by Broselow weight band.",
+    "sections": [
+      {
+        "heading": "Onset, Duration, Key Side Effect",
+        "lines": [
+          "Fentanyl 0.02-0.03mcg/kg — onset 30sec, duration 2-4hrs — hypotension & respiratory depression.",
+          "Atropine 0.02mg/kg (max 0.5mg) — onset 2-16min, duration 2-3hrs — tachycardia.",
+          "Lignocaine 1.5mg/kg — onset 45-90sec, duration 7-30min — bradycardia.",
+          "Ketamine 1-2mg/kg stable / 0.5-1mg/kg unstable — onset 45-60sec, duration 10-20min — hypertension & increased secretions.",
+          "Etomidate 0.3mg/kg — onset 15-45sec, duration 3-12min — adrenal suppression & seizures.",
+          "Suxamethonium 1-2mg/kg — onset 30-60sec, duration 6-10min — malignant hyperthermia & hyperkalaemia.",
+          "Rocuronium 0.6-1.2mg/kg — onset 1-2min, duration 30-67min — long-duration paralysis."
+        ]
+      },
+      {
+        "heading": "Haemodynamic Stability Guidance",
+        "lines": [
+          "Fentanyl — Recommended (not routine) if stable; NOT recommended if unstable.",
+          "Atropine — Recommended in both stable and unstable patients.",
+          "Lignocaine — Not routine in either stable or unstable patients.",
+          "Ketamine — Recommended in both stable and unstable patients.",
+          "Etomidate — Recommended in both stable and unstable patients.",
+          "Suxamethonium — Recommended if stable; not recommended if unstable AND Rocuronium is available.",
+          "Rocuronium — Recommended in both stable and unstable patients."
+        ]
+      }
+    ],
+    "source": "Advanced Life Support (ALS) Protocols – Namibia, NECPA/HPCNA, Revised 2022, Clinical Treatment Guidelines"
+  },
+  {
+    "id": "post-intubation-sedation",
+    "title": "Post-Intubation Sedation Protocol",
+    "scope": "ALS",
+    "summary": "Morphine/Midazolam infusion as first line, Ketamine infusion if haemodynamically unstable.",
+    "sections": [
+      {
+        "heading": "Maintain Analgesia & Sedation",
+        "lines": [
+          "Morphine & Midazolam 50mg/50mg + 50ml NS.",
+          "Bolus 0.05mg/kg.",
+          "Rate 0.05-0.1mg/kg/hr (70kg Adult = 5ml/hr)."
+        ]
+      },
+      {
+        "heading": "Haemodynamically Unstable",
+        "lines": [
+          "Ketamine 200mg/50ml NS.",
+          "0.5mg/kg Bolus.",
+          "Rate 0.5mg/kg/hr (70kg Adult = 9ml/hr)."
+        ]
+      },
+      {
+        "heading": "Transport Time",
+        "lines": [
+          "If receiving facility is <20 min away, consider IV bolus.",
+          "If receiving facility is >20 min away, consider infusion."
+        ]
+      }
+    ],
+    "source": "Advanced Life Support (ALS) Protocols – Namibia, NECPA/HPCNA, Revised 2022, Clinical Treatment Guidelines"
+  },
+  {
+    "id": "acs",
+    "title": "Acute Coronary Syndrome",
+    "scope": "ALL",
+    "summary": "Aspirin + Clopidogrel, IV access, GTN (unless right-ventricular AMI), morphine if pain persists.",
+    "sections": [
+      {
+        "heading": "Primary Survey",
+        "lines": [
+          "Supplemental Oxygen.",
+          "Monitor ECG, SpO2.",
+          "Call ALS."
+        ]
+      },
+      {
+        "heading": "Then",
+        "lines": [
+          "Reposition patient — Comfort.",
+          "Calm and Reassure patient.",
+          "Check for possible right ventricular infarction.",
+          "Administer 300mg Aspirin; Chewed, crushed or dissolved.",
+          "Administer 300mg Clopidogrel; swallowed with water.",
+          "Initiate IV Therapy — Left sided AMI: TKVO. Right sided AMI: Consider SMALL fluid challenges and reassess.",
+          "Administer GTN (LV infarct) — 1 tablet / spray every 5 min (max 3 doses).",
+          "If no pain relief after GTN: Morphine — 3-5mg bolus SLOW IVI."
+        ]
+      }
+    ],
+    "notes": [
+      "Early ALS and Transport must be considered ASAP.",
+      "ECT scope: Clopidogrel administered after consultation with cardiologist where possible. ALS scope: no such consultation requirement is stated in the document.",
+      "Transport/consultation with Cardiac Facility where possible.",
+      "GTN is Contraindicated in Right Ventricular AMI.",
+      "Recommended to have IV access PRIOR to GTN administration."
+    ],
+    "source": "Advanced Life Support (ALS) Protocols – Namibia, NECPA/HPCNA, Revised 2022, Clinical Treatment Guidelines & Emergency Care Technician (ECT) Protocols – Namibia, NECPA/HPCNA, Final draft, Clinical Treatment Guidelines"
+  },
+  {
+    "id": "tachycardia",
+    "title": "Cardiac Arrhythmia Management: Tachycardia",
+    "scope": "ALS",
+    "summary": "Resuscitation Council of Southern Africa Tachycardia Management Algorithm — vagal manoeuvres/adenosine/amiodarone (stable) vs synchronised cardioversion (unstable).",
+    "sections": [
+      {
+        "heading": "Assessment",
+        "lines": [
+          "AIRWAY: Open, maintain and protect as necessary.",
+          "BREATHING: Administer oxygen if required. Target Saturation 94-98%. Ventilate if necessary.",
+          "CIRCULATION: Assess pulse, blood pressure and perfusion. Attach ECG monitor, pulse oximeter and vital signs monitor if available.",
+          "DRIP: Establish IV access.",
+          "ECG RHYTHM: Run rhythm strip to confirm dysrhythmia. 12 lead ECG if possible. Identify and treat underlying causes.",
+          "SPECIALIST MEDICAL ADVICE SHOULD BE SOUGHT WHENEVER POSSIBLE.",
+          "SIGNS OF INSTABILITY: Hypotension. Acutely altered mental state. Signs of shock. Ischaemic chest discomfort. Acute heart failure.",
+          "TACHYCARDIA: HR > 150/min (*See Paediatric Tachycardia Rates)."
+        ]
+      },
+      {
+        "heading": "Stable — Narrow Complex Tachycardia (Supraventricular Tachycardia, HR > 150/min with QRS < 0.12 sec)",
+        "lines": [
+          "VAGAL STIMULATION (NOT if varying R-R intervals / Atrial fibrillation) — Preferable: Valsalva (Modified). Alternatives: Ice water applied to face; Coughing/Breath-holding; Carotid Sinus Massage (C/I if bruits, CVS disease, elderly).",
+          "If ineffective → ADENOSINE (NOT if varying R-R intervals/Atrial fibrillation) 6mg IV rapidly, then 12mg after 1-2min PRN. Alternatives (esp. irregular rhythms): BB or CCB.",
+          "If ineffective → AMIODARONE 150mg in 5% D/W over 10 minutes IV (15mg/min) then 1mg/min infusion. Alternatives (esp. irregular rhythms): BB or CCB."
+        ]
+      },
+      {
+        "heading": "Stable — Wide Complex Tachycardia (Ventricular Tachycardia, generally HR > 150/min with QRS > 0.12 sec)",
+        "lines": [
+          "AMIODARONE 150mg in 5% D/W over 10 min IV (15 mg/min), then 1 mg/min infusion.",
+          "If Torsades de Pointes → Defibrillation (Asynchronous) + Magnesium (2g IV over 10min) + Correct Electrolytes and consider toxins/drugs."
+        ]
+      },
+      {
+        "heading": "Unstable — Synchronised Cardioversion",
+        "lines": [
+          "Consider procedural sedation.",
+          "Start with 100J initially (monophasic or biphasic).",
+          "Paediatric: start 0.5-1J/kg then 2J/kg (Max 4J/kg)."
+        ]
+      },
+      {
+        "heading": "Paediatric Tachycardia Rates & Doses",
+        "lines": [
+          "Narrow complex > 180 child / > 220 infant, QRS < 0.08sec. Wide complex > 200, QRS > 0.08 sec.",
+          "Adenosine 0.1mg/kg rapidly, followed by 0.2mg/kg.",
+          "Amiodarone 5mg/kg over 20-60min (max 300mg).",
+          "Magnesium 50mg/kg."
+        ]
+      }
+    ],
+    "notes": [
+      "*BB = Beta Blockers, *CCB = Calcium Channel Blockers.",
+      "Specialist medical advice should be sought whenever possible.",
+      "ECT scope does not include pharmacological tachycardia management — request ALS."
+    ],
+    "source": "Resuscitation Council of Southern Africa algorithm, as reproduced verbatim in both the NECPA/HPCNA ALS and ECT Protocols",
+    "images": [
+      "tachycardia-algorithm-1"
+    ]
+  },
+  {
+    "id": "bradycardia",
+    "title": "Cardiac Arrhythmia Management: Bradycardia",
+    "scope": "ALS",
+    "summary": "Resuscitation Council of Southern Africa Bradycardia Management Algorithm — atropine/adrenaline/pacing in adults; CPR-first approach in unstable paediatrics.",
+    "sections": [
+      {
+        "heading": "Assessment",
+        "lines": [
+          "AIRWAY: Open, maintain and protect as necessary.",
+          "BREATHING: Administer oxygen if required. Target Saturation 94-98%. Ventilate if necessary.",
+          "CIRCULATION: Assess pulse, blood pressure and perfusion. Attach ECG monitor, pulse oximeter and vital signs monitor if available.",
+          "DRIP: Establish IV access.",
+          "ECG RHYTHM: Run rhythm strip to confirm dysrhythmia. 12 lead ECG if possible. Identify and treat underlying causes.",
+          "SPECIALIST MEDICAL ADVICE SHOULD BE SOUGHT WHENEVER POSSIBLE.",
+          "SIGNS OF INSTABILITY: Hypotension. Acutely altered mental state. Signs of shock. Ischaemic chest discomfort. Acute heart failure."
+        ]
+      },
+      {
+        "heading": "Adult — Bradycardia HR < 50/min, Unstable",
+        "lines": [
+          "ATROPINE (Exclude Hypoxia/Hypothermia/Head injury) 0.5mg IV bolus, can repeat every 3-5 minutes, up to 3mg.",
+          "If ineffective → ADRENALINE (0.05µg/kg/min → 0.5µg/kg/min infusion) OR TRANSCUTANEOUS PACING.",
+          "If still ineffective → Transvenous pacing; High dose Insulin (1 U/kg if BB or CCB overdose); Glucagon (if BB or CCB overdose)."
+        ]
+      },
+      {
+        "heading": "Paediatric — Bradycardia HR < 60/min despite effective oxygenation and ventilation, Unstable",
+        "lines": [
+          "START CPR: 1 Rescuer = 30 compressions : 2 breaths. 2 Rescuers = 15 compressions : 2 breaths.",
+          "Give ADRENALINE 0.1 ml/kg IV of 1:10,000 dilution (Max 1mg) every 3-5 minutes.",
+          "If vagal tone or 1st-degree AV block → ATROPINE 0.02mg/kg IV (Maximum 0.5mg).",
+          "If still bradycardic → CONSIDER PACING."
+        ]
+      },
+      {
+        "heading": "Look for and treat contributory causes of Bradycardia",
+        "lines": [
+          "Hypoxia. Hypothermia. Head Injury. Hyperkalaemia. Heart Block. Hydrogen Ion (Acidosis). Hypotension.",
+          "Toxins (e.g. organophosphates). Therapeutic Agents (e.g. beta blocker overdose or calcium channel blocker overdose)."
+        ]
+      }
+    ],
+    "notes": [
+      "*BB = Beta Blockers, *CCB = Calcium Channel Blockers.",
+      "Specialist medical advice should be sought whenever possible.",
+      "ECT scope does not include pharmacological bradycardia management — request ALS."
+    ],
+    "source": "Resuscitation Council of Southern Africa algorithm, as reproduced verbatim in both the NECPA/HPCNA ALS and ECT Protocols",
+    "images": [
+      "bradycardia-algorithm-1"
+    ]
+  },
+  {
+    "id": "cardiac-arrest-basic",
+    "title": "Cardiac Arrest Management: Basic Life Support",
+    "scope": "ALL",
+    "summary": "Basic Life Support Algorithm — hazards, responsiveness, compressions, breaths, defibrillation. Updated to the 2025 AHA Guidelines for CPR and ECC, Mettrio's followed CPR standard.",
+    "sections": [
+      {
+        "heading": "Hazards / Hello / Help",
+        "lines": [
+          "HAZARDS: Ensure the scene is safe. Don appropriate PPE.",
+          "HELLO: Unresponsive? Not breathing or only gasping? Pulse? → No Pulse or not sure. Pulse rate <60/min in children and infants.",
+          "HELP: Call for assistance and AED/Defibrillator. (Emergency No: ___)"
+        ]
+      },
+      {
+        "heading": "Has Pulse and Breathing",
+        "lines": [
+          "Place in recovery position → Check for continued breathing → Reassess continuously."
+        ]
+      },
+      {
+        "heading": "Has Pulse but No Effective Breathing",
+        "lines": [
+          "Give rescue breaths — Adult: every 6 seconds. Child: every 3 seconds. Infant: every 2 seconds → Reassess continuously.",
+          "Recheck pulse every 2 minutes; start CPR if no pulse is found.",
+          "If opioid overdose is suspected, give an opioid antagonist (e.g. naloxone) if available, without delaying rescue breaths."
+        ]
+      },
+      {
+        "heading": "No Pulse / Not Sure",
+        "lines": [
+          "START CHEST COMPRESSIONS: Compress the chest fast (100-120/min). Push hard — depth at least 5cm but not more than 6cm (2-2.4 inches) | Ensure full chest recoil | Minimise interruptions.",
+          "BREATHS: Attempt 2 breaths at 1 breath/second (with O2 if available) after every 30 compressions. Adult ratio 30:2 | Children/Infants 30:2 (2-rescuer 15:2). Continue until AED/Defibrillator arrives.",
+          "If unable/unwilling to perform breaths, do continuous compressions until equipment arrives.",
+          "If opioid overdose is suspected, consider an opioid antagonist (e.g. naloxone) without interrupting high-quality CPR.",
+          "Attach AED/Defibrillator immediately → Analyse Rhythm."
+        ]
+      },
+      {
+        "heading": "Shock Advised (VF/VT)",
+        "lines": [
+          "Give 1 Shock — Monophasic 360J, Biphasic 120-360J, Paediatric 4J/kg, AED energy — factory preset.",
+          "→ Immediately resume CPR starting with compressions. Continue for 2 minutes or until the AED re-analyses."
+        ]
+      },
+      {
+        "heading": "No Shock Advised (PEA/Asystole)",
+        "lines": [
+          "If signs of life present → monitor and provide post-ROSC care.",
+          "If absent → continue CPR.",
+          "→ Immediately resume CPR starting with compressions. Continue for 2 minutes or until the AED re-analyses."
+        ]
+      }
+    ],
+    "source": "American Heart Association 2025 Guidelines for CPR and ECC (Mettrio's followed CPR standard) — builds on the original Resuscitation Council of Southern Africa algorithm, as reproduced verbatim in both the NECPA/HPCNA ALS and ECT Protocols, as transcribed in the NECPA/HPCNA ALS and ECT Protocols (ECT document titles this \"Cardiac Arrest Management: Basic\")",
+    "images": [
+      "bls-algorithm-1"
+    ],
+    "notes": [
+      "The adult/paediatric and in-/out-of-hospital Chains of Survival are now one unified chain per AHA 2025: prevention & preparedness → recognition & activation → high-quality CPR → defibrillation → advanced resuscitation → post-arrest care → recovery."
+    ]
+  },
+  {
+    "id": "cardiac-arrest-advanced",
+    "title": "Advanced Cardiac Arrest Algorithm (Adult & Paediatric)",
+    "scope": "ALL",
+    "summary": "BLS flow plus high-quality CPR metrics, IV/IO access, antiarrhythmics and adrenaline, and the reversible-causes checklist. Updated to the 2025 AHA Guidelines for CPR and ECC, Mettrio's followed CPR standard.",
+    "sections": [
+      {
+        "heading": "Hazards / Hello / Help",
+        "lines": [
+          "HAZARDS: Ensure the scene is safe.",
+          "HELLO: Unresponsive? Not breathing or only gasping? Pulse?",
+          "HELP: Call for assistance and AED/Defibrillator.",
+          "No Pulse or not sure. Pulse rate <60 in children and infants."
+        ]
+      },
+      {
+        "heading": "Has Pulse and Breathing / No Effective Breathing",
+        "lines": [
+          "Has Pulse and Breathing → Place in recovery position → Check for continued breathing → Reassess continuously.",
+          "Has Pulse but No Effective Breathing → Give rescue breaths — Adult: every 6 seconds. Child: every 3 seconds. Infant: every 2 seconds → Reassess continuously. Recheck pulse every 2 minutes.",
+          "If opioid overdose is suspected at any point, give an opioid antagonist (e.g. naloxone) if available, without delaying ventilation/CPR."
+        ]
+      },
+      {
+        "heading": "Start Chest Compressions / Breaths",
+        "lines": [
+          "Compress the chest fast (100-120/min). Push hard — depth at least 5cm but not more than 6cm (2-2.4 inches) | Ensure full chest recoil | Minimise interruptions.",
+          "Attempt 2 breaths at 1 breath/second (with O2 if available) after every 30 compressions. Adult ratio 30:2 | Children/Infants 30:2 (2-rescuer 15:2). Continue until AED/Defibrillator arrives.",
+          "If unable to perform breaths, do continuous compressions until equipment arrives."
+        ]
+      },
+      {
+        "heading": "High Quality CPR",
+        "lines": [
+          "Compression rate 100-120 per minute, depth 5-6cm (2-2.4 inches).",
+          "Avoid excessive ventilation.",
+          "1 breath every 6 seconds if advanced airway in place.",
+          "Change or switch compressors every two minutes.",
+          "Use continuous waveform capnography to confirm and monitor advanced airway placement; consider arterial monitoring."
+        ]
+      },
+      {
+        "heading": "Advanced Considerations",
+        "lines": [
+          "Correct contributory causes.",
+          "IV access is the preferred first attempt; use IO if IV cannot be obtained quickly. Take ABG/VBG.",
+          "Give high levels of FiO2 and consider advanced airway (ET intubation or supraglottic) if required.",
+          "Continuous chest compressions after advanced airway in place.",
+          "Consider Adrenaline and antiarrhythmics (VF/pVT): Adrenaline 1mg every 3-5 min (0.01mg/kg in paediatrics) — remains the standard and only recommended vasopressor. Amiodarone 300mg followed by 150mg (5mg/kg in paediatrics). OR Lignocaine 1.5mg/kg initial, followed by 0.5mg/kg (max 3mg/kg).",
+          "Sodium bicarbonate, calcium and magnesium are not given routinely — reserve for specific indications (e.g. known hyperkalaemia, hypomagnesaemia, or toxicologic arrest)."
+        ]
+      },
+      {
+        "heading": "Attach AED/Defibrillator Immediately → Analyse Rhythm",
+        "lines": [
+          "Shock Advised (VF/pVT) → Give 1 Shock — Monophasic 360J, Biphasic 120-360J, Paediatric 4J/kg, AED energy — factory preset → Immediately resume CPR starting with compressions. Continue for 2 minutes. Administer Adrenaline as soon as vascular access obtained.",
+          "No Shock Advised (PEA/Asystole) → If signs of life present, monitor and provide post-ROSC care; if absent, continue CPR → Immediately resume CPR starting with compressions. Continue for 2 minutes.",
+          "Refractory VF/pVT after 3+ shocks → continue standard single-pad defibrillation, high-quality CPR and antiarrhythmics; double-sequential or vector-change defibrillation is not recommended for routine use — evidence of added benefit remains insufficient."
+        ]
+      },
+      {
+        "heading": "Contributory Causes",
+        "lines": [
+          "Hypoxia. Hypovolaemia. Hydrogen Ion (Acidosis). Hypo/Hyperkalaemia. Hypoglycaemia. Hypothermia.",
+          "Tension Pneumothorax. Tamponade (Cardiac). Thrombosis (Coronary). Thrombosis (Pulmonary). Toxins. Trauma."
+        ]
+      },
+      {
+        "heading": "Additional Considerations",
+        "lines": [
+          "Mechanical CPR devices are not used routinely — no evidence of benefit over high-quality manual CPR.",
+          "VA-ECMO might be considered in appropriate centres when available.",
+          "Ultrasound can be considered as a diagnostic and procedural tool where training and resources exist."
+        ]
+      }
+    ],
+    "source": "American Heart Association 2025 Guidelines for CPR and ECC (Mettrio's followed CPR standard) — builds on the original Resuscitation Council of Southern Africa algorithm, as reproduced verbatim in both the NECPA/HPCNA ALS and ECT Protocols, as transcribed in the NECPA/HPCNA ALS and ECT Protocols (document titles this page \"Advanced Cardiac Life Support\" / \"Advanced Cardiac Arrest Algorithm – Adult and Paediatric\")",
+    "images": [
+      "aca-algorithm-1"
+    ],
+    "notes": [
+      "The adult/paediatric and in-/out-of-hospital Chains of Survival are now one unified chain per AHA 2025: prevention & preparedness → recognition & activation → high-quality CPR → defibrillation → advanced resuscitation → post-arrest care → recovery."
+    ]
+  },
+  {
+    "id": "post-cardiac-arrest-care",
+    "title": "Post Cardiac Arrest Care (Return of Spontaneous Circulation)",
+    "scope": "ALL",
+    "summary": "A-B-C-D-E-F/G-H structured approach after ROSC: airway, breathing, circulation, differential diagnosis, evaluation, temperature/glucose/neuro management.",
+    "sections": [
+      {
+        "heading": "A — Airway Management",
+        "lines": [
+          "Open and maintain.",
+          "Intubate if required.",
+          "Use capnography when available."
+        ]
+      },
+      {
+        "heading": "B — Breathing Support",
+        "lines": [
+          "If required, ventilate every 6 seconds.",
+          "Target normoxia; oxygen saturation 94-98%.",
+          "Target normocarbia (CO2 35-45mmHg).",
+          "Apply protective lung ventilation when appropriate.",
+          "Suggested Initial Ventilation: Tidal Vol of 6ml/kg (ideal weight); PEEP of ≥5cmH2O; Target pH of >7.20."
+        ]
+      },
+      {
+        "heading": "C — Circulatory Control",
+        "lines": [
+          "Maintain and monitor perfusion.",
+          "Initially target SBP > 90mmHg (MAP > 65mmHg).",
+          "Urine output.",
+          "Lactate levels.",
+          "Advanced monitoring: Monitor HR, BP, capillary refill. Consider appropriate fluid administration. Consider inotrope infusion.",
+          "Inotrope Administration: Start Adrenaline at 0.05µg/kg/min and titrate to effect."
+        ]
+      },
+      {
+        "heading": "D — Differential Diagnosis (Search for Contributory Causes)",
+        "lines": [
+          "Hypoxia. Hypovolaemia. Hypo/hyperkalaemia. Hydrogen Ion imbalance (Acidosis). Hypoglycaemia. Hypothermia.",
+          "Tension Pneumothorax. Tamponade (Cardiac). Thrombosis (Coronary). Thrombosis (Pulmonary). Toxins and drugs. Trauma."
+        ]
+      },
+      {
+        "heading": "E — Evaluation",
+        "lines": [
+          "12 lead ECG (including right-sided).",
+          "Coronary angiography if arrest of suspected cardiac origin.",
+          "Early Reperfusion if indicated (especially STEMI or LBBB).",
+          "Continuous ECG monitoring.",
+          "Haemodynamic monitoring.",
+          "Appropriate Laboratory investigations."
+        ]
+      },
+      {
+        "heading": "Unresponsive Pathway — F: 'Freezing' (Targeted Temperature Management)",
+        "lines": [
+          "Using established cooling strategies and existing protocols.",
+          "Maintain a constant targeted T° between 32-36°C for >24 hours.",
+          "Monitor glucose, electrolytes (especially K, Ca, Mg, PO4), and Haemodynamic status.",
+          "Rewarm at 0.25°C per hour.",
+          "Avoid rebound hyperthermia (T° > 37.5°C)."
+        ]
+      },
+      {
+        "heading": "Responsive Pathway — G: Glucose Control",
+        "lines": [
+          "Maintain blood glucose at 8-10 mmol/l.",
+          "Avoid hypoglycaemia."
+        ]
+      },
+      {
+        "heading": "Responsive Pathway — H: Head/Neuro Evaluation",
+        "lines": [
+          "Treat seizures aggressively.",
+          "Consider EEG monitoring.",
+          "Consider brain imaging.",
+          "Delay prognostication for at least 72 hours post-normothermia."
+        ]
+      }
+    ],
+    "source": "Resuscitation Council of Southern Africa algorithm, as reproduced verbatim in both the NECPA/HPCNA ALS and ECT Protocols",
+    "images": [
+      "post-cardiac-arrest-care-1"
+    ]
+  },
+  {
+    "id": "newborn-resuscitation",
+    "title": "Resuscitation of the Newborn / Neonate",
+    "scope": "ALL",
+    "summary": "The \"Golden Minute\" algorithm — warm, dry, stimulate, assess, ventilate, compress, drugs — with pre-ductal SpO2 targets by minute.",
+    "sections": [
+      {
+        "heading": "Birth — Term gestation? Breathing? Good Tone?",
+        "lines": [
+          "Yes to all → Cry/breathe well & good tone → Routine Care with Mother.",
+          "No → Provide warmth. Clear airway if necessary. Dry and stimulate (Don't dry if <30 weeks — Wrap preterm baby's torso in plastic bag). Note the time."
+        ]
+      },
+      {
+        "heading": "Assess Breathing/Crying and/or Heart Rate",
+        "lines": [
+          "If ongoing Respiratory Distress → consider CPAP.",
+          "If gasping, apnoeic or HR <100 → start ventilating (see below)."
+        ]
+      },
+      {
+        "heading": "HR < 100 / Gasping / Apnoeic",
+        "lines": [
+          "Start ventilating with room air (Rate: 30-40/min).",
+          "Use oxygen if preterm, starting at 30-40%.",
+          "Connect to pulse oximeter if available, avoid hyperoxia.",
+          "Ensure chest rise with each breath.",
+          "Oxygen Administration: Use blended O2 if available to achieve targeted pre-ductal sats. Alternatively: Bag with no O2 ≈ 21%; Bag with O2 ≈ 40%; Bag with O2 + Reservoir ≈ 100%.",
+          "If chest NOT moving — M: Mask seal adequate? O: Obstruction? (Secretions/Positional) V: Ventilate more firmly? I: Intubate if needed? N: Nasal choanal atresia? G: Gastric distension?",
+          "Assess breathing, heart rate and sats/colour every 30-60 seconds."
+        ]
+      },
+      {
+        "heading": "HR < 100",
+        "lines": [
+          "Ventilate with supplemental oxygen as required.",
+          "Assess breathing, heart rate and sats/colour every 30-60 seconds → if HR drops below 60, proceed below."
+        ]
+      },
+      {
+        "heading": "HR < 60",
+        "lines": [
+          "Continue ventilating with supplemental oxygen as required.",
+          "Consider intubation.",
+          "Start chest compressions with coordinated ventilation (3 compressions : 1 breath). Each cycle should take 2 seconds.",
+          "Assess breathing, heart rate and sats/colour → if HR remains below 60, proceed below."
+        ]
+      },
+      {
+        "heading": "HR Remains < 60",
+        "lines": [
+          "Continue compressions and ventilation.",
+          "Give 0.1-0.3 ml/kg Adrenaline IV (1:10,000 dilution) — 1 ml/kg Adrenaline ETT (1:10,000 dilution) ONLY if no IV access.",
+          "May repeat Adrenaline IV after 3-5 min.",
+          "Correct hypovolaemia if necessary (10ml/kg NS IV over 5-10 min).",
+          "Consider pneumothorax / Check glucose."
+        ]
+      },
+      {
+        "heading": "Normal Pre-Ductal SpO2 Targets After Birth (right hand or ear)",
+        "lines": [
+          "1 min: >60%. 2 min: >65%. 3 min: >70%. 4 min: >75%. 5 min: >80%. >10 min: 90-95%."
+        ]
+      },
+      {
+        "heading": "Post-Resuscitation Care",
+        "lines": [
+          "Maintain normothermia 36.5°-37.5°C.",
+          "Consider Induced Hypothermia where available, according to protocol.",
+          "If ongoing respiratory distress — consider nasal CPAP and surfactant as required, according to protocol.",
+          "Maintain sats 90-95%."
+        ]
+      }
+    ],
+    "notes": [
+      "The whole algorithm runs within the \"Golden Minute\" — the first 60 seconds from birth — while maintaining normothermia throughout."
+    ],
+    "source": "Resuscitation Council of Southern Africa algorithm, as reproduced verbatim in both the NECPA/HPCNA ALS and ECT Protocols",
+    "images": [
+      "newborn-resus-algorithm-1"
+    ]
+  },
+  {
+    "id": "shock",
+    "title": "Shock — Hypovolaemic / Cardiogenic / Neurogenic / Septic",
+    "scope": "ALL",
+    "summary": "Four shock categories, each with fluid resuscitation targets and adrenaline-infusion fallback (last resort, not for cardiogenic shock).",
+    "sections": [
+      {
+        "heading": "Primary Survey",
+        "lines": [
+          "Supplemental Oxygen.",
+          "Monitor ECG, SpO2.",
+          "Call ALS."
+        ]
+      },
+      {
+        "heading": "Then",
+        "lines": [
+          "Assess Vital Signs and History.",
+          "Initiate IV / IO access as indicated."
+        ]
+      },
+      {
+        "heading": "Hypovolaemic Shock",
+        "lines": [
+          "Initiate treatment of the cause of hypovolaemia (Haemorrhagic & or Metabolic).",
+          "IF SBP <80-90mmHg: IV Saline 0.9% or Ringer's Lactate Bolus 500ml.",
+          "REASSESS: Vital signs. Chest Exam. HGT. Treatment of the cause of fluid losses."
+        ]
+      },
+      {
+        "heading": "Cardiogenic Shock",
+        "lines": [
+          "Begin treating the cause. Request ALS as indicated.",
+          "IV Saline 0.9% TKVO (1ml/min).",
+          "Monitoring of ECG continuously."
+        ]
+      },
+      {
+        "heading": "Neurogenic Shock",
+        "lines": [
+          "Spinal immobilization as indicated. Request ALS as indicated.",
+          "IF BP <90 SYSTOLIC: IV Saline 0.9% or Ringer's Lactate Bolus 500ml.",
+          "REASSESS: Vital signs. Chest Exam. Treatment of the cause of fluid losses."
+        ]
+      },
+      {
+        "heading": "Septic Shock",
+        "lines": [
+          "IF BP <90 SYSTOLIC: IV Saline 0.9% or Ringer's Lactate Bolus 500ml.",
+          "Monitor ECG continuously.",
+          "REASSESS: Vital signs. Chest Exam. HGT."
+        ]
+      },
+      {
+        "heading": "All Four Categories",
+        "lines": [
+          "Consider adrenaline infusion (SBP <70mmHg & NO CONTRAINDICATION)."
+        ]
+      }
+    ],
+    "notes": [
+      "Adrenaline infusions are not well recommended for cardiogenic shock and as such should be a last resort.",
+      "Continue further management as indicated, continuously monitor BP and other Vital Signs.",
+      "Transport as early as possible, ALS to meet en route."
+    ],
+    "source": "Advanced Life Support (ALS) Protocols – Namibia, NECPA/HPCNA, Revised 2022, Clinical Treatment Guidelines & Emergency Care Technician (ECT) Protocols – Namibia, NECPA/HPCNA, Final draft, Clinical Treatment Guidelines"
+  },
+  {
+    "id": "seizures",
+    "title": "Seizures",
+    "scope": "ALL",
+    "summary": "Protect/position, treat hypoglycaemia if present, benzodiazepine during active convulsions only, or magnesium sulphate for eclamptic seizures.",
+    "sections": [
+      {
+        "heading": "Primary Survey",
+        "lines": [
+          "Protect head, prevent injury & keep lateral.",
+          "Supplemental Oxygen, Monitor ECG, SpO2."
+        ]
+      },
+      {
+        "heading": "Then",
+        "lines": [
+          "Assess Vital Signs and History.",
+          "Assess HGT & treat Hypoglycaemia if indicated.",
+          "Assess for and treat other causes of seizure."
+        ]
+      },
+      {
+        "heading": "Administer Diazepam (during active convulsions)",
+        "lines": [
+          "Ad = 5mg slow IVI, repeat as indicated every 2-5min (Max 20mg) OR Rectal 10mg (Max: 20mg).",
+          "Ch = 0.2mg/kg slow IVI, repeat as indicated every 2-5min (Max <5yrs = 5mg & >5yrs = 10mg) OR Rectal <3yrs — 5mg and >3yrs 10mg once."
+        ]
+      },
+      {
+        "heading": "Lorazepam Adults (ALS scope)",
+        "lines": [
+          "2-4mg IVI slowly. Additional 4mg if needed after 10 min.",
+          "Child (0.005-0.1mg/kg slowly IVI) in status epilepticus. Repeat after 10 min if needed."
+        ]
+      },
+      {
+        "heading": "Midazolam Adults (ALS scope)",
+        "lines": [
+          "0.15mg/kg IVI; max 0.3mg/kg.",
+          "Child: 0.15mg/kg IVI; 0.4-1mg/kg Rectally; 0.4mg/kg Nasally/Buccally."
+        ]
+      },
+      {
+        "heading": "Convulsions of Toxaemia of Pregnancy — Magnesium Sulphate (ECT dosing)",
+        "lines": [
+          "Bolus: 4g of a 20% solution (4g/8ml + 12ml sterile water for injection = 20% solution) administered SLOWLY IVI at 1ml/min.",
+          "Infusion: 1-2g per hour: add 2g/4ml in 200ml sodium chloride 0.9% administered at a rate NOT exceeding 3ml per minute."
+        ]
+      },
+      {
+        "heading": "Convulsions of Toxaemia of Pregnancy — Magnesium Sulphate (ALS dosing)",
+        "lines": [
+          "Bolus: 2-4g of a 10% solution (1g/2ml + 8ml sterile water for injection = 10% solution) administered SLOWLY IVI not exceeding 1.5ml per minute.",
+          "Infusion: 3g (3x1g/2ml) in 200ml sodium chloride 0.9% administered at a rate NOT exceeding 3ml per minute."
+        ]
+      }
+    ],
+    "notes": [
+      "Lorazepam and Midazolam for seizure control are ALS scope only — ECT uses Diazepam or Magnesium Sulphate (eclampsia)."
+    ],
+    "source": "Advanced Life Support (ALS) Protocols – Namibia, NECPA/HPCNA, Revised 2022, Clinical Treatment Guidelines & Emergency Care Technician (ECT) Protocols – Namibia, NECPA/HPCNA, Final draft, Clinical Treatment Guidelines"
+  },
+  {
+    "id": "massive-bleeding",
+    "title": "Massive Bleeding Management",
+    "scope": "ALS",
+    "summary": "Haemorrhage control, shock-index-guided resuscitation, and Tranexamic Acid (TXA) for qualifying traumatic/obstetric/GI/epistaxis bleeding.",
+    "sections": [
+      {
+        "heading": "Control Bleeding",
+        "lines": [
+          "Control visible extensive bleeding — conventional methods, wound packing, application of limb tourniquets & pelvic binder.",
+          "Assess ABC, establish degree of blood loss & shock stage.",
+          "Provide supplemental Oxygen as required.",
+          "Control bleeding non-invasive measures: PPH — attempt oxytocin or other uterotonics if available. Severe GI Bleeding — attempt fluid resuscitation. Severe epistaxis — rhino-rapid if available."
+        ]
+      },
+      {
+        "heading": "Access & Resuscitation",
+        "lines": [
+          "Establishment of IV or IO access — recommended larger bore IV cannula for fluid resuscitation as required.",
+          "Bolus Ringer's Lactate 500ml, maintain haemodynamic state — SBP 85 to 90mmHg, Tachycardia <110, SpO2 >95%, ETCO2 >35mmHg.",
+          "Prevent hypothermia at all costs, maintain normothermic temperature.",
+          "Inform receiving facility of need for blood transfusion. Whole blood & Plasma (1:1)."
+        ]
+      },
+      {
+        "heading": "TXA — If Invasive Measures Completed",
+        "lines": [
+          "If invasive (direct active haemorrhage control) & less invasive measures have been completed, administer TXA: 1g slowly over 10 minutes in Ringer's Lactate or Sodium Chloride.",
+          "Second dose ONLY if bleeding persists & after fluid resuscitation — 1g over 8 hours."
+        ]
+      },
+      {
+        "heading": "TXA Indications",
+        "lines": [
+          "Haemorrhagic Shock States — Shock Index Score > 1.0.",
+          "One or more amputations, penetrating/blunt torso or abdominal trauma & evidence of severe bleeding (<3 hours from injury), BP<90mmHg, HR>110bpm.",
+          "Severe post-partum haemorrhage (<3 hours of delivery).",
+          "Severe GI bleeding.",
+          "Severe epistaxis."
+        ]
+      }
+    ],
+    "notes": [
+      "Massive Bleeding Management / TXA appears only in the ALS document — outside ECT scope of practice."
+    ],
+    "source": "Advanced Life Support (ALS) Protocols – Namibia, NECPA/HPCNA, Revised 2022, Clinical Treatment Guidelines"
+  },
+  {
+    "id": "declaration-of-death",
+    "title": "Declaration of Death",
+    "scope": "ALL",
+    "summary": "Criteria for obvious death, criteria for declaration in its absence, and termination-of-resuscitation requirements (ALS practitioner only).",
+    "sections": [
+      {
+        "heading": "1. Obvious Death",
+        "lines": [
+          "Decapitation.",
+          "Mortal disfigurement.",
+          "Generalized, extensive full thickness burns illustrated by general charring of tissues.",
+          "Morbid Lividity.",
+          "Putrefaction (Decay).",
+          "Rigor Mortis."
+        ]
+      },
+      {
+        "heading": "2. Criteria for Declaration in Absence of Obvious Death",
+        "lines": [
+          "Death may be declared ONLY if ALL conditions below are found and have been considered in relation to hypothermia, poisoning and drug overdose:",
+          "No palpable pulses are present and;",
+          "No audible heart sounds are heard on auscultation and;",
+          "No spontaneous breathing has occurred in the last 5 minutes and;",
+          "Asystole is found in leads I, II, III AND has been recorded by printing a strip and;",
+          "Absence of the oculocephalic reflex and;",
+          "Bilateral fixed dilated pupils are present and;",
+          "Absent gag and corneal reflexes."
+        ]
+      },
+      {
+        "heading": "3. Termination of Resuscitation",
+        "lines": [
+          "Further, should the ALS practitioner wish to terminate cardiopulmonary resuscitative efforts, the following must be adhered to:",
+          "Intravenous therapy lines are correctly placed and;",
+          "If an advanced airway is used (ETT or extraglottic airway) it must be correctly placed and confirmed and;",
+          "There is NO hypothermia, poisoning or drug overdose and;",
+          "A minimum of two rounds of ACLS medications have been administered and;",
+          "ALL conditions laid out under point 2 have been met.",
+          "Should any of the above be present, the ALS practitioner may contact a MO to discuss the termination of resuscitation and declaration."
+        ]
+      }
+    ],
+    "notes": [
+      "A patient may be declared dead by an emergency care practitioner (ALS) under the above stated requirements.",
+      "IT IS HIGHLY RECOMMENDED THAT THE ALS PRACTITIONER CONTACTS ANOTHER PARAMEDIC OR MO PRIOR TO DECLARATION OF A PATIENT FOR CONSULTATION PURPOSES."
+    ],
+    "source": "Advanced Life Support (ALS) Protocols – Namibia, NECPA/HPCNA, Revised 2022, Clinical Treatment Guidelines & Emergency Care Technician (ECT) Protocols – Namibia, NECPA/HPCNA, Final draft, Clinical Treatment Guidelines"
+  },
+  {
+    "id": "ils-systematic-approach",
+    "title": "ILS Systematic Approach — Primary & Secondary Survey",
+    "scope": "ILS",
+    "summary": "The ILS Practitioner Guidelines' own general patient assessment framework. The order of evaluation and intervention may be modified and adapted as the situation demands; this approach is implied in all ILS protocols.",
+    "sections": [
+      {
+        "heading": "Primary Survey — Assessment & Management, Resuscitation & Reassessment",
+        "lines": [
+          "Assess scene safety",
+          "Assess responsiveness",
+          "Airway & alignment of c-spine prn",
+          "Breathing, ventilation & oxygenation",
+          "Circulation & external haemorrhage control",
+          "Defibrillation prn; disability assessment",
+          "Exposure"
+        ]
+      },
+      {
+        "heading": "Secondary Survey",
+        "lines": [
+          "Airway: adequate & protected?",
+          "Breathing: confirm breath sounds? Oxygenation?",
+          "Circulation: IV access & fluids prn; monitors",
+          "Differential diagnosis",
+          "History",
+          "Vital signs",
+          "Physical examination (head-to-toe survey)"
+        ]
+      }
+    ],
+    "notes": [
+      "This is the ILS Practitioner Guidelines' own systematic approach, kept separate from the ALS/ECT \"HHAABCDE\" Primary Survey above because the two scopes phrase and order the approach differently — both are real and in force for their respective qualifications."
+    ],
+    "source": "Health Professions Council of South Africa (HPCSA), Professional Board for Emergency Care Practitioners, Intermediate Life Support Practitioner Guidelines, 2006 update — used verbatim by HPCNA (Namibia) as its ILS standard."
+  },
+  {
+    "id": "ils-acute-asthma",
+    "title": "Treatment of Acute Asthma (Bronchial Asthma) — Adult & Child",
+    "scope": "ILS",
+    "summary": "ILS-scope treatment flow for acute bronchospasm.",
+    "sections": [
+      {
+        "heading": "Treatment flow",
+        "lines": [
+          "Assess severity.",
+          "Oxygenate.",
+          "Nebulise β2 agonist with Ipratropium Bromide.",
+          "Repeat β2 agonist nebs continuously, OR repeat MDI with spacer if available."
+        ]
+      }
+    ],
+    "source": "Health Professions Council of South Africa (HPCSA), Professional Board for Emergency Care Practitioners, Intermediate Life Support Practitioner Guidelines, 2006 update — used verbatim by HPCNA (Namibia) as its ILS standard."
+  },
+  {
+    "id": "ils-acute-coronary-syndromes",
+    "title": "Treatment of Acute Coronary Syndromes (ACS)",
+    "scope": "ILS",
+    "summary": "ILS-scope treatment flow for suspected ACS/chest pain of cardiac origin.",
+    "sections": [
+      {
+        "heading": "Treatment flow",
+        "lines": [
+          "Clinically assess chest pain.",
+          "Position patient comfortably & appropriately; oxygenate; calm & reassure.",
+          "Give 150–300mg Aspirin (orally/crushed/chewed).",
+          "Carefully monitor ECG & vital signs. Be prepared to defibrillate if necessary, should the patient arrest.",
+          "Transport to nearest appropriate facility."
+        ]
+      }
+    ],
+    "notes": [
+      "Proposed amendment to ILS capability (as published in this guideline): defibrillation for children from one year of age who present with ventricular fibrillation/pulseless ventricular tachycardia is advised."
+    ],
+    "source": "Health Professions Council of South Africa (HPCSA), Professional Board for Emergency Care Practitioners, Intermediate Life Support Practitioner Guidelines, 2006 update — used verbatim by HPCNA (Namibia) as its ILS standard."
+  },
+  {
+    "id": "ils-bls-algorithm",
+    "title": "Life Support for Healthcare Providers (Adult & Child) — BLS Algorithm",
+    "scope": "ILS",
+    "summary": "Adapted from the Resuscitation Council of Southern Africa BLS Algorithm, as published in the 2006 ILS Practitioner Guidelines.",
+    "sections": [
+      {
+        "heading": "Hazards → Hello → Help",
+        "lines": [
+          "Hazards? Ensure the scene is safe.",
+          "Hello? Check responsiveness. If responsive: if safe to do so, treat illnesses/injuries as necessary (consider aspirin/inhaler/auto-injector), get assistance if needed, reassess continuously.",
+          "Unresponsive → Help! Call for assistance and a defibrillator/AED."
+        ]
+      },
+      {
+        "heading": "A — Open Airway",
+        "lines": [
+          "Open airway, remove visible foreign material, look for adequate breathing.",
+          "Breathing adequately → place in recovery position, check for continued breathing, reassess continuously.",
+          "Not breathing adequately → proceed to Breathe."
+        ]
+      },
+      {
+        "heading": "B — Breathe",
+        "lines": [
+          "Give 2 effective (chest-rising) breaths at 1 breath/second, with O2 if available.",
+          "Feel for a pulse for up to 10 seconds.",
+          "Definite pulse present → continue rescue breaths (adult 10/min, child 12–20/min), reassess continuously.",
+          "No pulse or don't know → proceed to Compressions."
+        ]
+      },
+      {
+        "heading": "C — Compressions",
+        "lines": [
+          "Compress chest at a rate of 100/min (almost 2 compressions/second). Push hard, push fast, ensure full chest recoil, minimise interruptions.",
+          "CPR ratios (until airway protected): 1 rescuer = 30:2; 2 rescuers (child) = 15:2.",
+          "Continue until defibrillator/AED available and ready.",
+          "If time from collapse is more than 5 minutes without CPR, perform 2 minutes of CPR before analysing rhythm."
+        ]
+      },
+      {
+        "heading": "D — Analyse Rhythm / Defibrillation",
+        "lines": [
+          "Shockable (VF/pulseless VT): give 1 shock (biphasic 120–360J or 4J/kg; monophasic 360J or 4J/kg), then immediately resume CPR for 2 minutes.",
+          "Non-shockable (PEA/asystole): immediately resume CPR for 2 minutes.",
+          "During CPR: check electrode/paddle position and contact, attempt adjuncts and vascular access, correct contributing causes, do not interrupt compressions unless absolutely necessary.",
+          "After 2 minutes of CPR, if organised electrical activity returns, check pulse: if present, provide post-resuscitation care; if absent, continue CPR."
+        ]
+      },
+      {
+        "heading": "Identify & correct contributing causes",
+        "lines": [
+          "Hypoxia",
+          "Hypovolaemia",
+          "H — Acidosis",
+          "Hypothermia",
+          "Hyper/hypoglycaemia",
+          "Tamponade",
+          "Tension pneumothorax",
+          "Toxins",
+          "Trauma",
+          "Thrombosis (coronary)",
+          "Thrombosis (pulmonary)"
+        ]
+      }
+    ],
+    "source": "Health Professions Council of South Africa (HPCSA), Professional Board for Emergency Care Practitioners, Intermediate Life Support Practitioner Guidelines, 2006 update — used verbatim by HPCNA (Namibia) as its ILS standard."
+  },
+  {
+    "id": "ils-declaration-of-death",
+    "title": "Declaration of Death — ILS Scope",
+    "scope": "ILS",
+    "summary": "Criteria under which a registered ILS Provider may declare that death has occurred. Narrower in some respects than the ALS-scope criteria — both are kept separate since they genuinely differ by qualification.",
+    "sections": [
+      {
+        "heading": "A — Obvious death",
+        "lines": [
+          "Decapitation or mortal disfigurement",
+          "Rigor mortis",
+          "Putrefaction",
+          "Post mortem lividity"
+        ]
+      },
+      {
+        "heading": "B — OR, all of the following",
+        "lines": [
+          "No evidence of cardiac electrical activity on electrocardiogram in all 3 leads for 30 seconds or more (if ECG available)",
+          "No palpable central pulses, AND",
+          "No audible heart sounds, AND",
+          "Bilateral fixed dilated pupils are present, AND",
+          "No spontaneous breathing for the past 5 minutes, AND",
+          "Absent oculo-cephalic reflex, AND",
+          "Absent gag and corneal reflexes"
+        ]
+      }
+    ],
+    "notes": [
+      "Provided that: signs B1–7 have been considered in terms of hypothermia or possible drug effects.",
+      "If the above guidelines are adhered to, ILS Providers may declare death and hence further declaration by a medical practitioner would not be necessary before removing the patient from the scene."
+    ],
+    "source": "Health Professions Council of South Africa (HPCSA), Professional Board for Emergency Care Practitioners, Intermediate Life Support Practitioner Guidelines, 2006 update — used verbatim by HPCNA (Namibia) as its ILS standard."
+  }
+]

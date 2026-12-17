@@ -4,7 +4,7 @@ import { useRouter } from 'expo-router';
 import { useAppTheme } from '@/theme/ThemeContext';
 import { PROTOCOLS } from '@/data/protocols';
 
-type ScopeFilter = 'ALL' | 'ALS' | 'ECT';
+type ScopeFilter = 'ALL' | 'ALS' | 'ECT' | 'ILS';
 
 export default function ProtocolsScreen() {
   const { colors } = useAppTheme();
@@ -43,6 +43,7 @@ export default function ProtocolsScreen() {
         {chip('All', 'ALL')}
         {chip('ALS', 'ALS')}
         {chip('ECT', 'ECT')}
+        {chip('ILS', 'ILS')}
       </View>
       <TextInput
         placeholder="Search protocols..."

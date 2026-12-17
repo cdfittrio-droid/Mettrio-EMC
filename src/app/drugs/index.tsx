@@ -4,7 +4,7 @@ import { useRouter } from 'expo-router';
 import { useAppTheme } from '@/theme/ThemeContext';
 import { MEDICATIONS } from '@/data/medications';
 
-type ScopeFilter = 'ALL' | 'ALS' | 'ECT';
+type ScopeFilter = 'ALL' | 'ALS' | 'ECT' | 'ILS';
 
 export default function DrugsScreen() {
   const { colors } = useAppTheme();
@@ -39,6 +39,7 @@ export default function DrugsScreen() {
 
   const alsCount = MEDICATIONS.filter((m) => m.scope === 'ALS').length;
   const ectCount = MEDICATIONS.filter((m) => m.scope === 'ECT').length;
+  const ilsCount = MEDICATIONS.filter((m) => m.scope === 'ILS').length;
 
   return (
     <View style={[styles.screen, { backgroundColor: colors.background }]}>
@@ -46,6 +47,7 @@ export default function DrugsScreen() {
         {chip('All', 'ALL', MEDICATIONS.length)}
         {chip('ALS', 'ALS', alsCount)}
         {chip('ECT', 'ECT', ectCount)}
+        {chip('ILS', 'ILS', ilsCount)}
       </View>
       <TextInput
         placeholder="Search drugs..."
