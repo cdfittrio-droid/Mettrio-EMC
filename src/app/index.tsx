@@ -3,7 +3,6 @@ import { View, Text, StyleSheet, Pressable, ScrollView, Image } from 'react-nati
 import { useRouter } from 'expo-router';
 import { useAppTheme } from '@/theme/ThemeContext';
 import { countsByYear } from '@/data/studyLibrary';
-import { RED } from '@/theme/theme';
 import { PROTOCOLS } from '@/data/protocols';
 import { MEDICATIONS } from '@/data/medications';
 import { OSCE_STATIONS } from '@/data/osceStations';
@@ -199,7 +198,7 @@ export default function HomeScreen() {
                 },
               ]}
             >
-              <View style={[styles.cardAccent, { backgroundColor: item.enabled ? RED : colors.border }]} />
+              <View style={[styles.cardAccent, { backgroundColor: item.enabled ? colors.accent : colors.border }]} />
               <View style={styles.cardBody}>
                 <Text style={[styles.cardTitle, { color: colors.text }]}>{item.title}</Text>
                 <Text style={[styles.cardSubtitle, { color: colors.textMuted }]}>{item.subtitle}</Text>
