@@ -3,6 +3,7 @@ import { ScrollView, View, Text, StyleSheet, Pressable } from 'react-native';
 import { useLocalSearchParams } from 'expo-router';
 import { useAppTheme } from '@/theme/ThemeContext';
 import { OSCE_STATIONS } from '@/data/osceStations';
+import { recordEvent, type RecordEventResult } from '@/data/gamification';
 
 export default function OsceDetailScreen() {
   const { id } = useLocalSearchParams<{ id: string }>();
@@ -10,6 +11,8 @@ export default function OsceDetailScreen() {
   const station = OSCE_STATIONS.find((s) => s.id === id);
   const [variantIdx, setVariantIdx] = useState(0);
   const [checked, setChecked] = useState<Record<number, boolean>>({});
+  const [finished, setFinished] = useState(false);
+  const [gamifyResult, setGamifyResult] = useState<RecordEventResult | null>(null);
 
   if (!station) {
     return (
@@ -85,6 +88,35 @@ export default function OsceDetailScreen() {
           );
         })}
       </View>
+
+      {!finished ? (
+        <Pressable
+          onPress={async () => {
+            setFinished(true);
+            const result = await recordEvent({ type: 'osce-complete', passed: pct >= station.passMarkPct });
+            setGamifyResult(result);
+          }}
+          style={[styles.finishBtn, { backgroundColor: colors.accent }]}
+        >
+          <Text style={styles.finishBtnText}>Finish station</Text>
+        </Pressable>
+      ) : (
+        gamifyResult && (
+          <View style={[styles.card, { backgroundColor: colors.card, borderColor: colors.border }]}>
+            <Text style={[styles.heading, { color: colors.accent }]}>
+              {pct >= station.passMarkPct ? 'Passed' : 'Not yet a pass'} — +{gamifyResult.xpGained} XP
+            </Text>
+            <Text style={[styles.body, { color: colors.textMuted }]}>
+              Level {gamifyResult.level.level} — {gamifyResult.level.title}
+            </Text>
+            {gamifyResult.newBadges.map((b) => (
+              <Text key={b.id} style={[styles.body, { color: colors.accent }]}>
+                🏅 New badge: {b.title}
+              </Text>
+            ))}
+          </View>
+        )
+      )}
     </ScrollView>
   );
 }
@@ -103,4 +135,6 @@ const styles = StyleSheet.create({
   checkbox: { width: 22, height: 22, borderRadius: 6, borderWidth: 2, alignItems: 'center', justifyContent: 'center', marginTop: 2 },
   stepText: { fontSize: 14, lineHeight: 19 },
   stepMarks: { fontSize: 11, marginTop: 2 },
+  finishBtn: { paddingVertical: 14, borderRadius: 10, alignItems: 'center', marginTop: 4, marginBottom: 20 },
+  finishBtnText: { color: '#FFFFFF', fontWeight: '700', fontSize: 15 },
 });

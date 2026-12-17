@@ -87,10 +87,42 @@ export default function HomeScreen() {
       enabled: true,
       onPress: () => router.push('/technical-rescue'),
     },
-    { title: 'Flashcards & Quizzes', subtitle: 'Coming back soon', enabled: false },
-    { title: 'Daily Review', subtitle: 'Coming back soon', enabled: false },
-    { title: 'Protocol Sequencing Drill', subtitle: 'Coming back soon', enabled: false },
-    { title: 'Gamification (XP, badges)', subtitle: 'Coming back soon', enabled: false },
+    {
+      title: 'Paediatrics',
+      subtitle: 'Vitals, calculations, GCS, FLACC, WAFFLES MD',
+      enabled: true,
+      onPress: () => router.push('/paediatrics'),
+    },
+    {
+      title: 'Flashcards',
+      subtitle: 'Flip through drugs, protocols, mnemonics & notes',
+      enabled: true,
+      onPress: () => router.push('/flashcards'),
+    },
+    {
+      title: 'Quiz',
+      subtitle: '10-question rounds, scored, by scope',
+      enabled: true,
+      onPress: () => router.push('/quiz'),
+    },
+    {
+      title: 'Daily Review',
+      subtitle: 'Spaced repetition — never lose your streak',
+      enabled: true,
+      onPress: () => router.push('/review'),
+    },
+    {
+      title: 'Protocol Sequencing Drill',
+      subtitle: 'Put the real steps back in the right order',
+      enabled: true,
+      onPress: () => router.push('/sequencing'),
+    },
+    {
+      title: 'Achievements',
+      subtitle: 'Level, XP and badges',
+      enabled: true,
+      onPress: () => router.push('/achievements'),
+    },
   ];
 
   return (
@@ -142,9 +174,8 @@ export default function HomeScreen() {
       ))}
 
       <Text style={[styles.footerNote, { color: colors.textMuted }]}>
-        This app is being rebuilt module by module after the previous project's source
-        code was lost. Flashcards/Quizzes, Daily Review, Protocol Sequencing, and
-        Gamification are still on the way.
+        Every module from the original app is back, including Flashcards, Daily Review,
+        Protocol Sequencing, Paediatrics and XP/badges.
       </Text>
     </ScrollView>
   );

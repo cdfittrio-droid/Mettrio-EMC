@@ -33,6 +33,12 @@ function StackWithTheme() {
         <Stack.Screen name="calculators/[id]" options={{ title: 'Calculator' }} />
         <Stack.Screen name="memory-aids/index" options={{ title: 'Memory Aids' }} />
         <Stack.Screen name="technical-rescue/index" options={{ title: 'Technical Rescue' }} />
+        <Stack.Screen name="paediatrics/index" options={{ title: 'Paediatrics' }} />
+        <Stack.Screen name="flashcards/index" options={{ title: 'Flashcards' }} />
+        <Stack.Screen name="quiz/index" options={{ title: 'Quiz' }} />
+        <Stack.Screen name="review/index" options={{ title: 'Daily Review' }} />
+        <Stack.Screen name="sequencing/index" options={{ title: 'Protocol Sequencing' }} />
+        <Stack.Screen name="achievements/index" options={{ title: 'Achievements' }} />
       </Stack>
     </>
   );

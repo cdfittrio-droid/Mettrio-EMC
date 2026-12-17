@@ -1,8 +1,9 @@
-import React, { useState } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import { ScrollView, View, Text, StyleSheet, Pressable } from 'react-native';
 import { useLocalSearchParams } from 'expo-router';
 import { useAppTheme } from '@/theme/ThemeContext';
 import { findScenario } from '@/data/scenarios';
+import { recordEvent, type RecordEventResult } from '@/data/gamification';
 
 export default function ScenarioDetailScreen() {
   const { id } = useLocalSearchParams<{ id: string }>();
@@ -11,6 +12,18 @@ export default function ScenarioDetailScreen() {
   const [stepIdx, setStepIdx] = useState(0);
   const [feedback, setFeedback] = useState<{ correct: boolean; text: string } | null>(null);
   const [retryChoiceIdx, setRetryChoiceIdx] = useState<number | null>(null);
+  const [hadWrongAttempt, setHadWrongAttempt] = useState(false);
+  const [gamifyResult, setGamifyResult] = useState<RecordEventResult | null>(null);
+  const completeRecordedRef = useRef(false);
+
+  const done = !!scenario && stepIdx >= scenario.steps.length;
+
+  useEffect(() => {
+    if (done && !completeRecordedRef.current) {
+      completeRecordedRef.current = true;
+      recordEvent({ type: 'scenario-complete', clean: !hadWrongAttempt }).then(setGamifyResult);
+    }
+  }, [done, hadWrongAttempt]);
 
   if (!scenario) {
     return (
@@ -20,13 +33,17 @@ export default function ScenarioDetailScreen() {
     );
   }
 
-  const done = stepIdx >= scenario.steps.length;
   const step = !done ? scenario.steps[stepIdx] : null;
 
   const choose = (choiceIdx: number) => {
     const choice = step!.choices[choiceIdx];
     setFeedback({ correct: choice.correct, text: choice.feedback });
     setRetryChoiceIdx(choiceIdx);
+    if (choice.correct) {
+      recordEvent({ type: 'scenario-step-correct' }).catch(() => {});
+    } else {
+      setHadWrongAttempt(true);
+    }
   };
 
   const next = () => {
@@ -48,8 +65,21 @@ export default function ScenarioDetailScreen() {
         <View style={[styles.card, { backgroundColor: colors.card, borderColor: colors.border }]}>
           <Text style={[styles.heading, { color: colors.accent }]}>Case complete</Text>
           <Text style={[styles.body, { color: colors.text }]}>
-            You've worked through every decision point in this case.
+            You&apos;ve worked through every decision point in this case
+            {hadWrongAttempt ? '.' : ' — every decision correct first try!'}
           </Text>
+          {gamifyResult && (
+            <>
+              <Text style={[styles.body, { color: colors.textMuted, marginTop: 8 }]}>
+                +{gamifyResult.xpGained} XP · Level {gamifyResult.level.level} — {gamifyResult.level.title}
+              </Text>
+              {gamifyResult.newBadges.map((b) => (
+                <Text key={b.id} style={[styles.body, { color: colors.accent }]}>
+                  🏅 New badge: {b.title}
+                </Text>
+              ))}
+            </>
+          )}
         </View>
       ) : (
         <View style={[styles.card, { backgroundColor: colors.card, borderColor: colors.border }]}>
