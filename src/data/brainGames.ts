@@ -14,7 +14,6 @@
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { MEDICATIONS } from './medications';
 import { MEMORY_AIDS } from './memoryAids';
-import { PROTOCOLS } from './protocols';
 import type { Scope } from './flashcards';
 
 export const MAX_LEVEL = 2000;
@@ -86,7 +85,7 @@ export interface WordEntry {
   answer: string; // letters only, uppercase, 3-12 chars
   clue: string;
   scope: Scope;
-  source: 'medication' | 'classification' | 'mnemonic' | 'protocol';
+  source: 'medication' | 'classification' | 'mnemonic';
 }
 
 function cleanToken(raw: string): string {
@@ -130,22 +129,21 @@ function buildBank(): WordEntry[] {
   }
 
   for (const aid of MEMORY_AIDS) {
-    const tokens = aid.mnemonic.split(/[\s/\-,]+/).filter(Boolean);
-    const meanings = aid.meaning.split('/').map((m) => m.trim());
-    tokens.forEach((tok, i) => {
-      const clue = meanings[i] ?? meanings[0] ?? aid.meaning;
-      add(tok, `Mnemonic: ${clue}`, 'ALL', 'mnemonic');
+    // Mnemonics are only split into separate puzzle answers where the
+    // source data itself lists more than one standalone mnemonic, joined
+    // with "/" (e.g. "BM / LLF"), with its meaning split the same way so
+    // each piece keeps its own real definition as the clue. A single
+    // mnemonic (even a multi-word one like "Hs and Ts" or a hyphenated one
+    // like "AEIOU-TIPS") stays one answer with its full meaning as the clue
+    // — splitting it on whitespace produced meaningless fragments (and a
+    // stray "AND") with no matching definition.
+    const mnemonicParts = aid.mnemonic.split('/').map((m) => m.trim()).filter(Boolean);
+    const meaningParts = aid.meaning.split('/').map((m) => m.trim()).filter(Boolean);
+    mnemonicParts.forEach((part, i) => {
+      const clue = meaningParts.length === mnemonicParts.length ? meaningParts[i] : aid.meaning;
+      const answer = part.replace(/\band\b/gi, '').trim();
+      add(answer, `Mnemonic: ${clue}`, 'ALL', 'mnemonic');
     });
-  }
-
-  for (const protocol of PROTOCOLS) {
-    for (const section of protocol.sections) {
-      const heading = section.heading || '';
-      const tokens = heading.split(/[\s/\-,]+/).filter((t) => /^[A-Za-z]+$/.test(t) && t.length >= 3 && t.length <= 12);
-      for (const tok of tokens) {
-        add(tok, `Approach used in "${protocol.title}"`, protocol.scope, 'protocol');
-      }
-    }
   }
 
   return entries;
