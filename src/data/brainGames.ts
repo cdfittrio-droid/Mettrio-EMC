@@ -92,14 +92,48 @@ function cleanToken(raw: string): string {
   return raw.replace(/[^a-zA-Z]/g, '').toUpperCase();
 }
 
+// Generic qualifiers that precede the actual drug name in a few entries
+// ("Medical Oxygen", "Activated Charcoal", "Oral Glucose Powder / Gel") —
+// taking the literal first word there produces a meaningless puzzle answer
+// ("MEDICAL") instead of the drug itself, so these are skipped in favour of
+// the next word. For every other multi-word name (e.g. "Morphine Sulphate",
+// "Atropine Sulphate") the first word already is the active drug, with the
+// second word just naming its salt form, so the default (first word) stands.
+const GENERIC_QUALIFIERS = new Set(['MEDICAL', 'ORAL', 'ACTIVATED', 'INTRAVENOUS', 'NEBULISED', 'INHALED', 'TOPICAL']);
+
 function medicationAnswer(name: string): string {
   const alias = name.match(/\(([^)]+)\)/);
   if (alias) {
-    const cleaned = cleanToken(alias[1]);
-    if (cleaned.length >= 3 && cleaned.length <= 12) return cleaned;
+    // A parenthetical can itself list several alternative drug names
+    // ("Fenoterol/Salbutamol") rather than one alias — cleaning the whole
+    // thing concatenates them into an over-length, meaningless string, so
+    // each alternative is tried on its own first.
+    for (const part of alias[1].split(/[\/,]/)) {
+      const cleaned = cleanToken(part);
+      if (cleaned.length >= 3 && cleaned.length <= 12) return cleaned;
+    }
   }
-  const firstWord = name.split(/[\s(]/)[0];
-  return cleanToken(firstWord);
+  const words = name.split(/[\s(]/).filter(Boolean);
+  for (const word of words) {
+    const cleaned = cleanToken(word);
+    if (cleaned.length >= 3 && !GENERIC_QUALIFIERS.has(cleaned)) return cleaned;
+  }
+  return cleanToken(words[0] || name);
+}
+
+// Splits text at the first top-level "/" or "," — one that isn't inside
+// parentheses — so a classification like "Peripherally-acting muscle
+// relaxant (non-depolarising, aminosteroid)" keeps its parenthetical whole
+// instead of being cut off mid-bracket by the comma inside it.
+function firstSegment(text: string): string {
+  let depth = 0;
+  for (let i = 0; i < text.length; i++) {
+    const ch = text[i];
+    if (ch === '(') depth++;
+    else if (ch === ')') depth--;
+    else if ((ch === '/' || ch === ',') && depth <= 0) return text.slice(0, i);
+  }
+  return text;
 }
 
 function buildBank(): WordEntry[] {
@@ -119,10 +153,10 @@ function buildBank(): WordEntry[] {
   for (const med of MEDICATIONS) {
     const answer = medicationAnswer(med.name);
     if (answer) {
-      const clue = `Medication: ${med.classification.split(/[\/,]/)[0].trim()}`;
+      const clue = `Medication: ${firstSegment(med.classification).trim()}`;
       add(answer, clue, med.scope, 'medication');
     }
-    const classification = med.classification.split(/[\/,]/)[0].trim();
+    const classification = firstSegment(med.classification).trim();
     if (classification) {
       add(classification, `Drug classification (e.g. ${med.name.split('(')[0].trim()})`, med.scope, 'classification');
     }
