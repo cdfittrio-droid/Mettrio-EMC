@@ -20,6 +20,8 @@ export const XP_AWARDS = {
   sequencePerfectBonus: 15,
   osceAttempt: 10,
   oscePassBonus: 25,
+  brainGameComplete: 12,
+  brainGamePerfectBonus: 10,
 };
 
 export const LEVEL_TITLES = [
@@ -87,6 +89,7 @@ export const BADGES: Badge[] = [
   { id: 'sequence-master', title: 'Sequence Master', description: 'Get a Protocol Sequencing drill perfectly in order.', icon: 'list', color: 'purple' },
   { id: 'osce-ready', title: 'OSCE Ready', description: 'Pass your first OSCE Station.', icon: 'clipboard', color: 'blue' },
   { id: 'station-sweep', title: 'Station Sweep', description: 'Pass 5 different OSCE Stations.', icon: 'checkmark-done-circle', color: 'blue' },
+  { id: 'puzzle-master', title: 'Puzzle Master', description: 'Complete 10 Brain Games puzzles.', icon: 'extension-puzzle', color: 'gold' },
   { id: 'all-rounder', title: 'All-Rounder', description: 'Try Daily Review, Case Simulations, Protocol Sequencing, and an OSCE Station at least once each.', icon: 'apps', color: 'gold' },
 ];
 
@@ -98,6 +101,8 @@ interface GamifyStats {
   sequencesPerfect: number;
   oscesAttempted: number;
   oscesPassed: number;
+  brainGamesCompleted: number;
+  brainGamesPerfect: number;
   distinctModesUsed: string[];
 }
 
@@ -109,6 +114,8 @@ const EMPTY_STATS: GamifyStats = {
   sequencesPerfect: 0,
   oscesAttempted: 0,
   oscesPassed: 0,
+  brainGamesCompleted: 0,
+  brainGamesPerfect: 0,
   distinctModesUsed: [],
 };
 
@@ -179,6 +186,7 @@ async function checkNewBadges(stats: GamifyStats): Promise<Badge[]> {
     'sequence-master': stats.sequencesPerfect >= 1,
     'osce-ready': stats.oscesPassed >= 1,
     'station-sweep': stats.oscesPassed >= 5,
+    'puzzle-master': stats.brainGamesCompleted >= 10,
     'all-rounder':
       stats.distinctModesUsed.includes('review') &&
       stats.distinctModesUsed.includes('scenario') &&
@@ -201,7 +209,8 @@ export type GamifyEvent =
   | { type: 'scenario-step-correct' }
   | { type: 'scenario-complete'; clean: boolean }
   | { type: 'sequence-check'; correctCount: number; totalCount: number }
-  | { type: 'osce-complete'; passed: boolean };
+  | { type: 'osce-complete'; passed: boolean }
+  | { type: 'brain-game-complete'; game: string; level: number; perfect: boolean };
 
 export interface RecordEventResult {
   xpGained: number;
@@ -239,6 +248,11 @@ export async function recordEvent(event: GamifyEvent): Promise<RecordEventResult
     stats.oscesAttempted += 1;
     if (event.passed) stats.oscesPassed += 1;
     if (!stats.distinctModesUsed.includes('osce')) stats.distinctModesUsed.push('osce');
+  } else if (event.type === 'brain-game-complete') {
+    xp += XP_AWARDS.brainGameComplete + (event.perfect ? XP_AWARDS.brainGamePerfectBonus : 0);
+    stats.brainGamesCompleted += 1;
+    if (event.perfect) stats.brainGamesPerfect += 1;
+    if (!stats.distinctModesUsed.includes('brain-game')) stats.distinctModesUsed.push('brain-game');
   }
   await setStats(stats);
   const { total, before } = await addXp(xp);

@@ -39,6 +39,10 @@ function StackWithTheme() {
         <Stack.Screen name="review/index" options={{ title: 'Daily Review' }} />
         <Stack.Screen name="sequencing/index" options={{ title: 'Protocol Sequencing' }} />
         <Stack.Screen name="achievements/index" options={{ title: 'Achievements' }} />
+        <Stack.Screen name="brain-games/index" options={{ title: 'Brain Games' }} />
+        <Stack.Screen name="brain-games/word-search" options={{ title: 'Word Search' }} />
+        <Stack.Screen name="brain-games/match" options={{ title: 'Memory Match' }} />
+        <Stack.Screen name="brain-games/crossword" options={{ title: 'Crossword' }} />
       </Stack>
     </>
   );

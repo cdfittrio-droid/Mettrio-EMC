@@ -107,6 +107,12 @@ export default function HomeScreen() {
           enabled: true,
           onPress: () => router.push('/osce'),
         },
+        {
+          title: 'Brain Games',
+          subtitle: 'Word search, memory match & crossword — 2000 levels each',
+          enabled: true,
+          onPress: () => router.push('/brain-games'),
+        },
       ],
     },
     {
