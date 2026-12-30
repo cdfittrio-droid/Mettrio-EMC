@@ -174,7 +174,14 @@ function buildBank(): WordEntry[] {
     const mnemonicParts = aid.mnemonic.split('/').map((m) => m.trim()).filter(Boolean);
     const meaningParts = aid.meaning.split('/').map((m) => m.trim()).filter(Boolean);
     mnemonicParts.forEach((part, i) => {
-      const clue = meaningParts.length === mnemonicParts.length ? meaningParts[i] : aid.meaning;
+      let clue = meaningParts.length === mnemonicParts.length ? meaningParts[i] : aid.meaning;
+      // A couple of meanings lead with a scenario sentence before the actual
+      // letter-by-letter expansion ("Newborn chest not moving: Mask,
+      // Obstruction, ..."), which spells the answer ("MOVING") right there
+      // in its own clue. Keep only the part after that colon — the real
+      // expansion — when one is present.
+      const colonIndex = clue.indexOf(':');
+      if (colonIndex !== -1) clue = clue.slice(colonIndex + 1).trim();
       const answer = part.replace(/\band\b/gi, '').trim();
       add(answer, `Mnemonic: ${clue}`, 'ALL', 'mnemonic');
     });
